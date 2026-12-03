@@ -13,45 +13,47 @@ The fundamental principle is:
 However, I would make some adjustments to your proposed workflow, particularly regarding testing, code review and communication between models.
 
 ## **1. Recommended multi-model development workflow**
-
+```
+---start---
 You — Project owner
 
 Business objectives and final approval
-
+|||
 Requirements analyst
 
 ChatGPT
 
 Business requirements · Scope · Acceptance criteria
-
+|||
 Software architect & technical lead
 
 GPT Astra / Gemini Neon
 
 Architecture · Database · API · Detailed design · Tasks
-
+|||
 Software developers
 
 Claude Sonnet / GLM / GPT Sol / Gemini Carbon
 
 Implementation · Refactoring · Unit tests
-
+|||
 Testing assistants
 
 Haiku / GLM Flash / OpenCode free models
 
 Execute tests · Collect logs · Reproduce bugs
-
+|||
 Independent technical reviewer
 
 GPT Astra / Gemini Neon
 
 Code review · Security · Architecture compliance
-
+|||
 Your acceptance and approval
 
 Git commit → Next implementation slice
-
+---end---
+```
 This approach is particularly suitable for the Java enterprise management systems you have been developing, such as your construction contract management, financial accounting, marine construction and customer support systems.
 
 ## **2. How to allocate your five AI coding tools**
@@ -77,37 +79,47 @@ I recommend choosing one primary architect, one primary developer, one independe
 ## **3. Allocate model resources according to task complexity**
 
 Suggested allocation by task — not benchmark scores
-
+```
 Business requirements analysis
+++++++++***
 
 System architecture
+++++++++**
 
 Detailed design
++++++++***
 
 Database and API design
++++++++***
 
 Complex business logic
+++++******
 
 Routine CRUD implementation
++*******--
 
 Frontend implementation
+++******--
 
 Test case design
+++++*****-
 
 Test execution
+**---------
 
 Complex debugging
+++++++****
 
 Security and final review
+++++++++**
 
 Documentation
++****------
 
-Advanced models
-
-Standard models
-
-Fast/free models
-
+Advanced models +++
+Standard models ***
+Fast/free models ---
+```
 The percentages are illustrative recommendations rather than measured token consumption.
 
 The underlying principle is that **the more consequential and difficult to reverse a decision is, the more powerful the model you should use.**
@@ -201,58 +213,34 @@ For example, suppose you are developing your construction contract management sy
 
 ### **Project development roadmap**
 
-00
 
-**Project foundation**
-
+1. **Project foundation**
 Spring Boot, database, frontend, configuration
 
-01
 
-**Authentication and authorization**
-
+2. **Authentication and authorization**
 Users, roles, permissions, login
 
-02
 
-**Organization management**
-
+3. **Organization management**
 Departments, employees, contractors
 
-03
-
-**Project management**
-
+4. **Project management**
 Project creation, status and lifecycle
 
-04
-
-**Contract management**
-
+5. **Contract management**
 Contracts, versions, approval workflow
 
-05
-
-**Payment management**
-
+6. **Payment management**
 Payment applications and records
 
-06
-
-**Document management**
-
+7. **Document management**
 Attachments, storage and permissions
 
-07
-
-**Reports and dashboards**
-
+8. **Reports and dashboards**
 Statistics, analysis and export
 
-08
-
-**Production readiness**
-
+9. **Production readiness**
 Security, performance, backup and deployment
 
 For each slice, repeat the following development cycle.
@@ -322,7 +310,7 @@ However, you may need an advanced model to understand why a transaction rollback
 I recommend establishing reusable role prompts instead of writing a completely new prompt every time you switch models.
 
 ### **Role A: Requirements analyst — ChatGPT**
-
+```
 You are a senior business analyst and product manager.
 
 Help me analyze the business requirements of the proposed software system.
@@ -344,9 +332,9 @@ Produce a PRD, SRS, business rules document and prioritized feature list.
 Do not write implementation code. Do not silently invent business requirements.
 
 The approved output will be transferred to a separate AI software architect.
-
+```
 ### **Role B: Software architect — Astra or Neon**
-
+```
 You are a senior enterprise software architect and technical lead specializing in Java.
 
 Read the approved project requirements and inspect the existing repository and development environment.
@@ -373,9 +361,9 @@ The implementation will be performed by another AI coding model. Therefore, inst
 Avoid unnecessary complexity and premature optimization.
 
 Do not implement business features during the architecture phase. Stop and wait for my approval before proceeding.
-
+```
 ### **Role C: Software developer — Sonnet, GLM or other standard models**
-
+```
 You are a software implementation engineer working under an established software architecture.
 
 Before writing code, read AGENTS.md, the approved requirements, architecture documents, coding standards, TASKS.md, PROGRESS.md and HANDOVER.md.
@@ -404,9 +392,9 @@ Restrictions:
 After implementation, report changed files, completed tasks, test results, known issues and remaining work.
 
 Stop and wait for my review before starting the next slice.
-
+```
 ### **Role D: Testing assistant — fast or free models**
-
+```
 You are a software testing and quality assurance assistant.
 
 Read the approved requirements, current implementation task, testing strategy and test cases.
@@ -437,9 +425,9 @@ Classify each test as PASS, FAIL, BLOCKED or NOT RUN.
 Report defects with reproduction steps and supporting evidence.
 
 Stop after producing the test report.
-
+```
 ### **Role E: Independent reviewer — Astra or Neon**
-
+```
 You are an independent senior software engineer, architecture reviewer and security reviewer.
 
 Review the implementation produced by another AI coding model.
@@ -468,7 +456,7 @@ Do not rewrite the entire system. Do not modify source code during the review.
 Provide a final review recommendation of APPROVE, APPROVE WITH CONDITIONS or REQUEST CHANGES.
 
 Human approval is required before merging the implementation or starting the next development slice.
-
+```
 ## **8. When should you switch to an advanced model?**
 
 A useful strategy is **model escalation**. Start with an economical model when the task is well understood, and escalate when necessary.
@@ -547,12 +535,7 @@ Open-source specification-driven development toolkit
 
 [GitHub repository](https://github.com/github/spec-kit?utm_source=chatgpt.com) · [Official documentation](https://github.github.com/spec-kit/?utm_source=chatgpt.com)
 
-GitHub Spec Kit is particularly relevant to your proposed approach. It provides structured specifications, technical plans, implementation tasks and verification stages, with support for multiple coding agents.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://github.github.com\&sz=32)
-
-Spec Kit Documentation+1
-
+GitHub Spec Kit is particularly relevant to your proposed approach. It provides structured specifications, technical plans, implementation tasks and verification stages, with support for multiple coding agents.
 
 
 Its development process is broadly similar to what you are proposing:
@@ -568,12 +551,7 @@ Its development process is broadly similar to what you are proposing:
 | Implement    | Generate working code                 |
 | Converge     | Verify implementation completeness    |
 
-These stages can be performed incrementally, with reviews between stages.&#x20;
-
-[image](https://www.google.com/s2/favicons?domain=https://github.github.com\&sz=32)
-
-Spec Kit Documentation+1
-
+These stages can be performed incrementally, with reviews between stages.
 
 
 You can study Spec Kit even if you ultimately prefer to establish your own model-independent development workflow.
@@ -583,52 +561,31 @@ You can study Spec Kit even if you ultimately prefer to establish your own model
 If I were organizing your available tools into a virtual software development department, I would start with this configuration.
 
 ## **Your AI software engineering team**
-
-**You**
-
+```
+**You** 
 Project owner · Product manager · Final authority
 
-**Business analyst**
-
-ChatGPT
-
+**Business analyst** ChatGPT 
 Requirements and scope
 
-**Chief architect**
-
-GPT Astra
-
+**Chief architect** GPT Astra 
 Architecture and design
 
-**Senior developer**
-
-Claude Sonnet
-
+**Senior developer** Claude Sonnet 
 Complex implementation
 
-**Developer**
-
-GLM 5.4 / GPT Sol
-
+**Developer** GLM 5.4 / GPT Sol 
 Business modules and fixes
 
-**Junior developer**
-
-GLM Flash / Haiku
-
+**Junior developer** GLM Flash / Haiku 
 Routine coding
 
-**QA assistant**
-
-OpenCode free models
-
+**QA assistant** OpenCode free models 
 Test execution and reports
 
-**Independent technical reviewer**
-
-Gemini Neon
-
+**Independent technical reviewer** Gemini Neon 
 Architecture compliance, code quality and security
+```
 
 You can exchange the architect and reviewer roles between GPT Astra and Gemini Neon. Gemini Carbon can also substitute for your standard implementation models.
 
