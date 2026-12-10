@@ -1,0 +1,25 @@
+Yes — several manufacturers produce non-Intel, non-AMD CPUs capable of running full desktop PC operating systems (Windows, macOS, and Linux), though the exact options depend on the CPU architecture and OS you want to run.
+
+ARM Processors (Windows, macOS, and Linux)
+
+Modern desktop operating systems widely support the ARM64 architecture, making ARM chipmakers the most practical mainstream alternatives to Intel and AMD:
+• Apple (M-series). Apple designs its own ARM-based M-series processors (such as the M3, M4, and M5 families) to run macOS natively on Mac desktops and laptops. They can also run ARM versions of Linux (such as Asahi Linux) and virtualized Windows. [1] (https://www.facebook.com/fb-answers/are-there-any-other-cpu-manufacturers-besides-amd-and-intel/)
+• Qualcomm (Snapdragon X series). Qualcomm produces the Snapdragon X Elite and X Plus processors for Windows on Arm laptops and mini-PCs, which run standard Windows 11 with a built-in translation layer (Prism) for traditional x86 apps. [1] (https://www.nextmsc.com/blogs/arm-based-pc-processors-market-why-windows-pcs-now-run-on-arm-nextmsc?srsltid=AY6E963Jh6crYDlCSRrOo9XF0HjLF_f9rMu1wlvFPCNYh4yZ_lKhvCW2), [2] (https://www.facebook.com/fb-answers/are-there-any-other-cpu-manufacturers-besides-amd-and-intel/)
+• NVIDIA & MediaTek (N1 / RTX Spark). NVIDIA and MediaTek collaborate on ARM-based PC system-on-chips (such as the N1/N1X and RTX Spark platforms) that run Windows on Arm and Linux (such as Ubuntu on DGX Spark) in consumer laptops and compact desktops. [1] (https://www.tomshardware.com/laptops/nvidia-and-microsoft-tease-a-new-era-of-pc-ahead-of-computex-2026-coordinated-social-media-posts-could-indicate-that-rumored-n1x-laptops-will-be-windows-on-arm-systems), [2] (https://www.forbes.com/sites/jonmarkman/2026/03/16/the-arm-invasion-nvidia-targets-200-billion-pc-market-with-n1x-chips/), [3] (https://www.nextmsc.com/blogs/arm-based-pc-processors-market-why-windows-pcs-now-run-on-arm-nextmsc?srsltid=AY6E963Jh6crYDlCSRrOo9XF0HjLF_f9rMu1wlvFPCNYh4yZ_lKhvCW2)
+• Ampere Computing. Ampere manufactures high-core-count ARM server and workstation processors (such as Ampere Altra) used in desktop developer workstations running Linux and Windows on Arm.
+
+Alternative x86 Processors (Windows and Linux)
+
+Because Intel and AMD hold strict cross-licensing patents over the x86-64 instruction set, almost no other company is legally permitted to build standard x86 PC processors: [1] (https://www.reddit.com/r/buildapc/comments/1m3faig/is_there_another_cpu_manufacturer_besides_intel/), [2] (https://www.facebook.com/fb-answers/are-there-any-other-cpu-manufacturers-besides-amd-and-intel/)
+Zhaoxin (VIA Technologies). Taiwanese chipmaker VIA Technologies holds a legacy x86 license and operates a joint venture called Zhaoxin. Zhaoxin produces x86-64 desktop processors (such as the KaiXian KX-6000 and KX-7000 series) that natively run Windows and Linux, though they are sold primarily in China and trail Intel and AMD in gaming and single-core performance. [1] (https://www.youtube.com/watch?v=QKAWaqLAe1I), [2] (https://www.techspot.com/article/2271-the-other-cpu-makers/)
+DM&P Electronics. Produces low-power Vortex86 processors based on older x86 designs, limited to industrial and embedded PCs rather than modern consumer desktops. [1] (https://www.techspot.com/article/2271-the-other-cpu-makers/)
+
+RISC-V and Other Architectures (Linux)
+
+If you use Linux (such as Ubuntu, Debian, or Fedora), open-source and specialized architectures can also power desktop workstations:
+• RISC-V (SiFive, SpacemiT, Sophgo). RISC-V is an open-standard instruction set architecture. Manufacturers like Sophgo (used in the Milk-V Pioneer desktop workstation), SiFive, and SpacemiT build multi-core RISC-V processors capable of running desktop Linux distributions (including official Ubuntu and Fedora RISC-V builds), though Windows does not support RISC-V.
+• IBM (POWER) & Loongson (LoongArch). IBM builds POWER processors (used in Raptor Computing's Talos II open-source desktop workstations) for Linux. Chinese chipmaker Loongson builds desktop CPUs using its proprietary LoongArch architecture for domestic Linux distributions. [1] (https://www.reddit.com/r/RISCV/comments/1we3wie/how_far_are_we_from_a_practical_riscv_linux/), [2] (https://www.quora.com/Are-there-other-CPU-manufacturers-apart-from-Intel-and-AMD), [3] (https://www.quora.com/Are-there-any-processors-other-than-Intel-and-AMD-that-are-used-in-computers-nowadays), [4] (https://www.sic-components.com/ranking-of-chinese-cpu-companies/), [5] (https://lucaberton.com/blog/risc-v-development-boards-2026-guide/), [6] (https://www.omgubuntu.co.uk/2026/10/ubuntu-desktop-riscv-iso)
+If you're looking to build or buy a non-Intel/AMD system, let me know:
+• Which operating system you plan to run (Windows, Linux, or macOS)
+• Your primary use case (everyday productivity, AI development, Linux tinkering, or gaming)
+I can narrow down the specific hardware platforms and compatibility trade-offs.
