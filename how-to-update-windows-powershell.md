@@ -47,7 +47,7 @@ The `PSVersion` should now display `7.x.x`, and `PSEdition` should display `Core
 
 If `winget` is unavailable or the installation fails, you can manually download PowerShell from GitHub.
 
-Official download page: [PowerShell GitHub Releases](https://github.com/PowerShell/PowerShell/releases/latest?utm_source=chatgpt.com)
+Official download page: [PowerShell GitHub Releases](https://github.com/PowerShell/PowerShell/releases/latest)
 
 For your Lenovo ThinkPad T470, choose the **Windows x64 MSI installer**, which has a filename similar to:
 
@@ -55,7 +55,7 @@ For your Lenovo ThinkPad T470, choose the **Windows x64 MSI installer**, which h
 PowerShell-7.6.6-win-x64.msi
 ```
 
-Microsoft's installation documentation currently lists PowerShell 7.6.6. [Microsoft Learn](https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell-on-windows?view=powershell-7.6\&utm_source=chatgpt.com)
+Microsoft's installation documentation currently lists PowerShell 7.6.6. [Microsoft Learn](https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell-on-windows?view=powershell-7.6\)
 
 During installation, I recommend enabling the following options:
 
@@ -79,7 +79,7 @@ winget install --id Microsoft.WindowsTerminal -e
 Then:
 
 1. Open Windows Terminal.
-2. Press `Ctrl + ,` to open Settings.
+2. Press `Ctrl +,` to open Settings.
 3. Select **Startup**.
 4. Find **Default profile**.
 5. Select **PowerShell** (the PowerShell 7 profile, not Windows PowerShell).
@@ -188,4 +188,4 @@ Since you are working with Java development, Docker, Git, AI coding tools and sy
 
 **Keep Windows PowerShell 5.1 installed** for backward compatibility with older Windows administration scripts and modules, but use PowerShell 7 for your daily development and new automation scripts.
 
-Official documentation: [Microsoft – Installing PowerShell on Windows](https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell-on-windows?view=powershell-7.6&utm_source=chatgpt.com).
+Official documentation: [Microsoft – Installing PowerShell on Windows](https://learn.microsoft.com/en-us/powershell/scripting/install/install-powershell-on-windows?view=powershell-7.6).

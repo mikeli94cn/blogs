@@ -172,7 +172,7 @@ You might expect:
 x = 20
 ```
 
-to mean "change x."
+## To mean "change x."
 
 But Elixir's model is more functional.
 
@@ -182,7 +182,7 @@ You can rebind:
 x = 20
 ```
 
-but you're creating a new binding rather than mutating an existing object in the traditional imperative sense.
+But you're creating a new binding rather than mutating an existing object in the traditional imperative sense.
 
 This is similar to the functional style of:
 
@@ -209,7 +209,7 @@ Now:
 value
 ```
 
-is:
+Is:
 
 ```text
 42
@@ -221,7 +221,7 @@ But:
 {:ok, value} = {:error, "failed"}
 ```
 
-fails because the structure doesn't match.
+Fails because the structure doesn't match.
 
 This is much more than ordinary assignment.
 
@@ -231,7 +231,7 @@ Think of:
 pattern = value
 ```
 
-as:
+As:
 
 > **Does this value have this structure? If so, extract the pieces.**
 
@@ -253,19 +253,19 @@ Then:
 describe(0)
 ```
 
-returns:
+Returns:
 
 ```text
 "zero"
 ```
 
-and:
+And:
 
 ```elixir
 describe(10)
 ```
 
-returns:
+Returns:
 
 ```text
 "something else"
@@ -310,7 +310,7 @@ car
 cdr
 ```
 
-and ML/Haskell's list pattern matching.
+And ML/Haskell's list pattern matching.
 
 ---
 
@@ -349,7 +349,7 @@ Tuples are also fundamental:
 {:ok, "Alice"}
 ```
 
-or:
+Or:
 
 ```elixir
 {:error, "User not found"}
@@ -484,7 +484,7 @@ filter
 reduce
 ```
 
-are central functional-programming concepts.
+Are central functional-programming concepts.
 
 ---
 
@@ -523,7 +523,7 @@ This is very similar to F#'s:
 |>
 ```
 
-although the exact semantics and syntax differ.
+Although the exact semantics and syntax differ.
 
 It makes data-processing pipelines very readable.
 
@@ -537,7 +537,7 @@ Elixir uses:
 fn x -> x * 2 end
 ```
 
-for anonymous functions.
+For anonymous functions.
 
 For example:
 
@@ -850,7 +850,7 @@ The:
 :crypto
 ```
 
-module is an Erlang module.
+Module is an Erlang module.
 
 So Elixir doesn't replace Erlang's ecosystem.
 
@@ -1065,7 +1065,7 @@ partial failures
 long-running services
 ```
 
-are normal.
+Are normal.
 
 That is very different from the original design goals of many programming languages.
 
@@ -1150,7 +1150,7 @@ For example:
 mix new my_app
 ```
 
-creates a project.
+Creates a project.
 
 You can then use commands such as:
 
@@ -1345,7 +1345,7 @@ JVM
 shared-memory concurrency
 ```
 
-versus:
+Versus:
 
 ```text
 Elixir backend

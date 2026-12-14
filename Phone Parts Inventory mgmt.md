@@ -1,4 +1,5 @@
 # Phone Parts Inventory Management System
+
 ## Complete Java Development Roadmap + AI Coding Tools Prompt
 
 You want to develop a **Phone Parts Inventory Management System** for a mobile phone repair shop, using the Java technology stack.
@@ -30,7 +31,7 @@ Suggested name:
 
 **Phone Parts Inventory Management System (PPIMS)**
 
-Alternative commercial name: **RepairStock**
+## Alternative commercial name: **RepairStock**
 
 ## 1.2 Target Users
 
@@ -156,12 +157,12 @@ I recommend the following stack.
 
 Official references:
 
-- [Spring Boot](https://spring.io/projects/spring-boot?utm_source=chatgpt.com)
-- [Spring Data JPA](https://spring.io/projects/spring-data-jpa?utm_source=chatgpt.com)
-- [Hibernate ORM](https://hibernate.org/orm/?utm_source=chatgpt.com)
-- [MySQL](https://dev.mysql.com/doc/?utm_source=chatgpt.com)
-- [Vue.js](https://vuejs.org/?utm_source=chatgpt.com)
-- [Element Plus](https://element-plus.org/?utm_source=chatgpt.com)
+- [Spring Boot](https://spring.io/projects/spring-boot)
+- [Spring Data JPA](https://spring.io/projects/spring-data-jpa)
+- [Hibernate ORM](https://hibernate.org/orm/)
+- [MySQL](https://dev.mysql.com/doc/)
+- [Vue.js](https://vuejs.org/)
+- [Element Plus](https://element-plus.org/)
 
 ### Why Vue instead of React?
 
@@ -1518,9 +1519,9 @@ You mentioned using AI coding tools in your previous projects.
 
 For this project, I recommend:
 
-- [Claude Code](https://www.anthropic.com/claude-code?utm_source=chatgpt.com) — Architecture implementation, complex business logic, and refactoring.
-- [Cursor](https://cursor.com/?utm_source=chatgpt.com) — Interactive development, frontend implementation, and debugging.
-- [OpenAI Codex](https://openai.com/codex/?utm_source=chatgpt.com) — Repository-level implementation, testing, code review, and bug fixing.
+- [Claude Code](https://www.anthropic.com/claude-code) — Architecture implementation, complex business logic, and refactoring.
+- [Cursor](https://cursor.com/) — Interactive development, frontend implementation, and debugging.
+- [OpenAI Codex](https://openai.com/codex/) — Repository-level implementation, testing, code review, and bug fixing.
 
 All three can assist with backend and frontend development. Their effectiveness depends more on task definition, repository context, and verification than on a rigid division of responsibilities.
 
@@ -1590,7 +1591,7 @@ However, avoid unnecessary complexity, premature optimization, and microservices
 
 Project name:
 
-Phone Parts Inventory Management System (PPIMS)
+## Phone Parts Inventory Management System (PPIMS)
 
 Purpose:
 
@@ -1699,7 +1700,7 @@ Use RESTful API conventions.
 
 Use the API prefix:
 
-/api/v1
+## /api/v1
 
 Use consistent error responses based on RFC 9457 Problem Details where appropriate.
 
@@ -2015,29 +2016,29 @@ Design REST APIs for all implemented modules.
 
 Examples:
 
-GET /api/v1/products
+## GET /api/v1/products
 
-POST /api/v1/products
+## POST /api/v1/products
 
-GET /api/v1/inventory/balances
+## GET /api/v1/inventory/balances
 
-GET /api/v1/inventory/transactions
+## GET /api/v1/inventory/transactions
 
-POST /api/v1/inventory/adjustments
+## POST /api/v1/inventory/adjustments
 
-POST /api/v1/purchase-orders
+## POST /api/v1/purchase-orders
 
-POST /api/v1/purchase-orders/{id}/approve
+## POST /api/v1/purchase-orders/{id}/approve
 
-POST /api/v1/purchase-orders/{id}/receipts
+## POST /api/v1/purchase-orders/{id}/receipts
 
-POST /api/v1/repairs
+## POST /api/v1/repairs
 
-POST /api/v1/repairs/{id}/reserve-parts
+## POST /api/v1/repairs/{id}/reserve-parts
 
-POST /api/v1/repairs/{id}/consume-parts
+## POST /api/v1/repairs/{id}/consume-parts
 
-POST /api/v1/repairs/{id}/complete
+## POST /api/v1/repairs/{id}/complete
 
 Document APIs using OpenAPI.
 
@@ -2155,7 +2156,7 @@ Document local development and production deployment.
 
 Create:
 
-README.md
+## README.md
 
 docs/requirements.md
 
@@ -2197,33 +2198,43 @@ Use incremental development.
 Follow this order:
 
 Phase 1:
+
 Requirements analysis and architecture design.
 
 Phase 2:
+
 Backend and frontend project initialization.
 
 Phase 3:
+
 Authentication and authorization.
 
 Phase 4:
+
 Product catalog.
 
 Phase 5:
+
 Inventory management.
 
 Phase 6:
+
 Supplier and purchasing management.
 
 Phase 7:
+
 Customer and repair management.
 
 Phase 8:
+
 Sales management.
 
 Phase 9:
+
 Reporting.
 
 Phase 10:
+
 Testing, security review, and deployment.
 
 For each phase:

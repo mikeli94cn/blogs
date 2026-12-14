@@ -1,5 +1,7 @@
-with chatgpt
+## With chatgpt
+
 # what is software engineering?
+
 Software engineering is the discipline of designing, building, testing, deploying, and maintaining software in a systematic and reliable way. It applies engineering principles to software development so that programs are efficient, secure, scalable, and easy to maintain.
 
 Instead of just writing code, software engineers work through the entire software lifecycle:
@@ -96,7 +98,7 @@ The central problem therefore changes from:
 
 > "How do I make this program work?"
 
-to:
+To:
 
 > **"How do I keep a huge, changing system understandable and correct?"**
 
@@ -114,7 +116,7 @@ Instead of:
 Huge Software System
 ```
 
-we create:
+We create:
 
 ```text
                     Software
@@ -184,7 +186,7 @@ We expose:
 What something does
 ```
 
-while hiding:
+While hiding:
 
 ```text
 How it does it
@@ -335,7 +337,7 @@ A system might start as:
 Version 1
 ```
 
-then become:
+Then become:
 
 ```text
 Version 2
@@ -459,7 +461,7 @@ Instead of assuming:
 Everything always works
 ```
 
-we design for:
+We design for:
 
 ```text
 Failure → detection → recovery → graceful degradation
@@ -576,7 +578,7 @@ For example:
 Arrays.sort(array);
 ```
 
-or implementing merge sort yourself.
+Or implementing merge sort yourself.
 
 ### Software engineering
 
@@ -641,6 +643,7 @@ That second question is essentially the heart of software engineering.
 And this connects strongly with the topics you've been asking about—**system programming, application programming, client/server programming, networking, security, and AI**. Those are largely *technical domains* in which software is built; **software engineering is the set of principles used to organize and control the construction of that software**.
 
 # how to learn software engineering systematically?
+
 Yes. Given the way you've been studying **system programming, application programming, client/server programming, networking, security, and AI**, I would learn software engineering as the **layer that connects all of those subjects together**, rather than treating it as another programming language or framework.
 
 A good systematic path is:
@@ -773,7 +776,7 @@ This is where you move from:
 
 > "How do I write code?"
 
-to:
+To:
 
 > "How should I organize code?"
 
@@ -855,7 +858,7 @@ class OrderService {
 }
 ```
 
-over hard-coding everything inside one enormous class.
+Over hard-coding everything inside one enormous class.
 
 Then study:
 
@@ -924,7 +927,7 @@ For Java:
 JUnit
 ```
 
-is an excellent place to start.
+Is an excellent place to start.
 
 Learn concepts such as:
 
@@ -934,7 +937,7 @@ Act
 Assert
 ```
 
-and:
+And:
 
 ```text
 Test isolation

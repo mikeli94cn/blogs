@@ -1,5 +1,7 @@
-with chatgpt
+## With chatgpt
+
 # what is operating system?
+
 An **operating system (OS)** is the main software that manages a computer or mobile device. It acts as a bridge between the **user**, the **applications**, and the **hardware**.
 
 ### What does an operating system do?
@@ -41,6 +43,7 @@ Imagine a computer is like a **car**:
 Without an operating system, a computer or smartphone would not be able to run programs or respond to your commands.
 
 # what is the history of operating system?
+
 ![Image](https://images.openai.com/static-rsc-4/m5iZcGDQh5_JVqSbKoP-PLDiHN4yNEz73y4Zx_4yq7FFYQ3HlV0arzz3UgvnBEIrsdHrfHApwILzyKWHRkNuqqP09hSSuYv689dT-fvlh_og4zwmCKox8TBut3kGWZbcRk_27L5lChVdROGsMW6CIkFE2XtReFDTCrHysxCMrpw8gNng94O8X4KMk5iqiaGy?purpose=fullsize)
 
 ![Image](https://images.openai.com/static-rsc-4/wjypgm4YAxv99edfeQMqTSuagcjj9c6Z5MPmRlj_2gLnmyOikoX8AQK8Cw6BuzomUaVNerPGajtaZP2BIdmRtPhv1GcbNR2eIxYo4oyqBaWwtNrdjqgw80RCcSiw3wPJgj7dLYJ8NlEBeghFlwhqyAB1Ju9aMI4zWimF4rV4fljnKt8KHx_CjmHHh0_cCHvs?purpose=fullsize)
@@ -252,9 +255,9 @@ This introduced:
 
 One of the most important events in OS history was the creation of:
 
-Unix
+## Unix
 
-in 1969 at Bell Labs.
+In 1969 at Bell Labs.
 
 Unix introduced many ideas that still exist today:
 
@@ -315,7 +318,7 @@ Important systems:
 
 ## MS-DOS
 
-MS-DOS
+## MS-DOS
 
 Features:
 
@@ -333,7 +336,7 @@ C:\> program.exe
 
 ## Windows
 
-Microsoft Windows
+## Microsoft Windows
 
 Windows introduced:
 
@@ -348,7 +351,7 @@ The computer became easier for ordinary people.
 
 ## Macintosh System
 
-Classic Mac OS
+## Classic Mac OS
 
 Important innovations:
 
@@ -373,7 +376,7 @@ Major systems:
 
 ## Linux
 
-Linux
+## Linux
 
 Used in:
 
@@ -418,7 +421,7 @@ Modern Windows provides:
 
 ### Android
 
-Android
+## Android
 
 Built on Linux.
 
@@ -506,6 +509,7 @@ Every major OS innovation answered a new challenge:
 So the operating system evolved from a simple **program loader** into a sophisticated **resource manager and abstraction layer** between humans and machines.
 
 # what is the underlying principle of operating system?
+
 The **underlying principle of an operating system (OS)** is:
 
 > **An operating system is a resource manager and abstraction layer that allows programs and humans to use computer hardware efficiently, safely, and conveniently.**
@@ -555,7 +559,7 @@ Instead of thinking:
 "Write bytes to disk sector 53291"
 ```
 
-a programmer thinks:
+A programmer thinks:
 
 ```
 "Open file report.txt"
@@ -632,7 +636,7 @@ A program:
 chrome.exe
 ```
 
-becomes:
+Becomes:
 
 ```
 Chrome Process
@@ -668,7 +672,7 @@ Suppose:
 RAM = 16 GB
 ```
 
-but programs need:
+But programs need:
 
 ```
 Chrome     8 GB
@@ -835,7 +839,7 @@ Application:
 open("data.txt")
 ```
 
-becomes:
+Becomes:
 
 ```
 System Call
@@ -1080,7 +1084,7 @@ Editor
 Game
 ```
 
-simultaneously because the OS manages processes.
+Simultaneously because the OS manages processes.
 
 ---
 
@@ -1119,7 +1123,7 @@ Important languages emerged:
 * C++
 * Rust
 
-especially because they can interact closely with hardware.
+Especially because they can interact closely with hardware.
 
 ---
 
@@ -1289,7 +1293,7 @@ A Java program:
 File file = new File("data.txt");
 ```
 
-depends on:
+Depends on:
 
 ```
 Java Library
@@ -1538,7 +1542,7 @@ int add(int a, int b)
 }
 ```
 
-becomes machine instructions:
+Becomes machine instructions:
 
 ```
 LOAD a
@@ -1603,7 +1607,7 @@ exec();
 wait();
 ```
 
-on Linux.
+On Linux.
 
 ---
 
@@ -1954,7 +1958,7 @@ Learn:
 
 Source:
 
-Linux kernel
+## Linux kernel
 
 ---
 
@@ -2049,7 +2053,7 @@ Add:
 
 ## Beginner
 
-Operating System Concepts
+## Operating System Concepts
 
 Good for:
 
@@ -2060,7 +2064,7 @@ Good for:
 
 ## Deep Understanding
 
-Operating Systems: Three Easy Pieces
+## Operating Systems: Three Easy Pieces
 
 Excellent because it explains:
 
@@ -2074,7 +2078,7 @@ Free online.
 
 ## Implementation
 
-The Design and Implementation of the FreeBSD Operating System
+## The Design and Implementation of the FreeBSD Operating System
 
 Good for understanding real systems.
 
@@ -2166,19 +2170,19 @@ The whole OS field can be summarized as four questions:
 
 ### 1. How do we run programs?
 
-→ Processes and scheduling
+## → Processes and scheduling
 
 ### 2. How do we share memory?
 
-→ Virtual memory
+## → Virtual memory
 
 ### 3. How do we store information?
 
-→ File systems
+## → File systems
 
 ### 4. How do we control hardware safely?
 
-→ Kernel and drivers
+## → Kernel and drivers
 
 If you understand these four ideas deeply, you understand the foundation of operating systems.
 

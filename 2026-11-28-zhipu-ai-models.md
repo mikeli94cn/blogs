@@ -2,7 +2,7 @@
 
 ## 1. Introduction to Zhipu AI
 
-[Zhipu AI (智谱华章)](https://www.zhipuai.cn/?utm_source=chatgpt.com) is a leading Chinese artificial intelligence company founded in 2019, originating from research at Tsinghua University.
+[Zhipu AI (智谱华章)](https://www.zhipuai.cn/) is a leading Chinese artificial intelligence company founded in 2019, originating from research at Tsinghua University.
 
 Zhipu AI develops the **GLM (General Language Model)** family of foundation models. Internationally, it also operates under the **Z.ai** brand.
 
@@ -40,7 +40,7 @@ The GLM-5 family represents Zhipu AI's current flagship generation, while the GL
 | **GLM-4.5 Air** | July 2025 | Efficient open-weight model | 128K |
 | **GLM-4.5** | July 2025 | Hybrid reasoning model | 128K |
 
-GLM-5.4 was reportedly released on November 23, 2026. It is the newest addition to the GLM family. [AI Model Directory](https://www.aimodel.directory/labs/zhipuai?utm_source=chatgpt.com)
+GLM-5.4 was reportedly released on November 23, 2026. It is the newest addition to the GLM family. [AI Model Directory](https://www.aimodel.directory/labs/zhipuai)
 
 ## 3. GLM-5 series — Current flagship generation
 
@@ -82,9 +82,9 @@ Its major application areas include software engineering, game development, mech
 
 One acknowledged limitation is excessive reasoning time on some tasks.
 
-Official technical introduction: [GLM-5.4 Technical Blog](https://z.ai/blog/glm-5.4?lang=en&utm_source=chatgpt.com)
+Official technical introduction: [GLM-5.4 Technical Blog](https://z.ai/blog/glm-5.4?lang=en)
 
-As of November 28, GLM-5.4 is confirmed to be available through the GLM Coding Plan, ZCode and Z.ai Chat. Its general-purpose API and public model weights were still listed as forthcoming in the official launch announcement. [z.ai](https://z.ai/blog/glm-5.4?lang=en\&utm_source=chatgpt.com)
+As of November 28, GLM-5.4 is confirmed to be available through the GLM Coding Plan, ZCode and Z.ai Chat. Its general-purpose API and public model weights were still listed as forthcoming in the official launch announcement. [z.ai](https://z.ai/blog/glm-5.4?lang=en\)
 
 ### 3.2 GLM-5.3 — Advanced reasoning and software engineering
 
@@ -116,7 +116,7 @@ GLM-5.3 Flash is designed to balance intelligence, inference speed and operating
 | Multimodal | Supported |
 | Weight licence | MIT |
 
-It is the first natively multimodal model in the GLM-5 family, according to Z.ai. [AutoClaw](https://autoclaw.z.ai/en/blog/model/?utm_source=chatgpt.com)
+It is the first natively multimodal model in the GLM-5 family, according to Z.ai. [AutoClaw](https://autoclaw.z.ai/en/blog/model/)
 
 Its name includes **Flash**, but it is still a very large model. Efficient cloud inference does not necessarily mean it can run on ordinary personal computers.
 
@@ -176,9 +176,9 @@ GLM-4.5 was an important milestone because it unified reasoning, programming and
 | Non-thinking mode | Yes | Yes |
 | Licence | MIT | MIT |
 
-Both models support hybrid reasoning: they can perform extended reasoning for difficult problems or respond immediately to straightforward requests. [Hugging Face](https://huggingface.co/zai-org/GLM-4.5?utm_source=chatgpt.com)
+Both models support hybrid reasoning: they can perform extended reasoning for difficult problems or respond immediately to straightforward requests. [Hugging Face](https://huggingface.co/zai-org/GLM-4.5)
 
-Official model repositories: [GLM-4.5 on Hugging Face](https://huggingface.co/zai-org/GLM-4.5?utm_source=chatgpt.com)
+Official model repositories: [GLM-4.5 on Hugging Face](https://huggingface.co/zai-org/GLM-4.5)
 
 ---
 
@@ -200,7 +200,7 @@ Zhipu AI also develops several specialized model families beyond general-purpose
 | **GLM-Legal** | Legal intelligence | Contract and legal document analysis |
 | **AutoGLM Phone 9B** | Computer-use agent | Mobile application operation |
 
-These models allow developers to construct comprehensive AI applications that combine language, images, speech, documents and automated actions. [GLM Chat](https://glm-ai.chat/docs/zhipu-ai/?utm_source=chatgpt.com)
+These models allow developers to construct comprehensive AI applications that combine language, images, speech, documents and automated actions. [GLM Chat](https://glm-ai.chat/docs/zhipu-ai/)
 
 ---
 
@@ -303,13 +303,13 @@ This enables local deployment, fine-tuning, research and private enterprise appl
 
 | Company | Main model family | Major characteristics | Open-weight strategy |
 |---|---|---|---|
-| [OpenAI](https://openai.com/?utm_source=chatgpt.com) | GPT | General intelligence, reasoning, coding | Selected models |
-| [Anthropic](https://www.anthropic.com/?utm_source=chatgpt.com) | Claude | Reasoning, coding, agentic tasks | Primarily proprietary |
-| [Google DeepMind](https://deepmind.google/?utm_source=chatgpt.com) | Gemini, Gemma | Multimodal intelligence and research | Hybrid |
-| [DeepSeek](https://www.deepseek.com/?utm_source=chatgpt.com) | DeepSeek | Reasoning and inference efficiency | Strong open-weight focus |
-| [Zhipu AI](https://z.ai/?utm_source=chatgpt.com) | GLM | Coding, agents, reasoning and enterprise AI | Hybrid |
-| [Alibaba Qwen](https://qwen.ai/?utm_source=chatgpt.com) | Qwen | Multilingual and multimodal AI | Strong open-weight focus |
-| [Moonshot AI](https://www.moonshot.ai/?utm_source=chatgpt.com) | Kimi | Long-context reasoning and agents | Hybrid |
+| [OpenAI](https://openai.com/) | GPT | General intelligence, reasoning, coding | Selected models |
+| [Anthropic](https://www.anthropic.com/) | Claude | Reasoning, coding, agentic tasks | Primarily proprietary |
+| [Google DeepMind](https://deepmind.google/) | Gemini, Gemma | Multimodal intelligence and research | Hybrid |
+| [DeepSeek](https://www.deepseek.com/) | DeepSeek | Reasoning and inference efficiency | Strong open-weight focus |
+| [Zhipu AI](https://z.ai/) | GLM | Coding, agents, reasoning and enterprise AI | Hybrid |
+| [Alibaba Qwen](https://qwen.ai/) | Qwen | Multilingual and multimodal AI | Strong open-weight focus |
+| [Moonshot AI](https://www.moonshot.ai/) | Kimi | Long-context reasoning and agents | Hybrid |
 
 Zhipu AI's main competitive characteristics are its emphasis on AI-assisted software engineering, open-weight model availability, Chinese-language capabilities and autonomous agents.
 
@@ -321,16 +321,16 @@ This comparison describes strategic positioning rather than a benchmark-based in
 
 | Product | Purpose |
 |---|---|
-| [Z.ai Chat](https://chat.z.ai/?utm_source=chatgpt.com) | General-purpose AI assistant |
-| [智谱清言](https://chatglm.cn/?utm_source=chatgpt.com) | Chinese-language AI assistant |
-| [Z.ai API](https://z.ai/model-api?utm_source=chatgpt.com) | International developer platform |
-| [BigModel 开放平台](https://bigmodel.cn/?utm_source=chatgpt.com) | Chinese developer platform |
-| [GLM Coding Plan](https://z.ai/subscribe?utm_source=chatgpt.com) | AI programming subscription |
-| [ZCode](https://zcode.z.ai/en?utm_source=chatgpt.com) | Agentic software development environment |
-| [AutoClaw](https://autoclaw.z.ai/en/?utm_source=chatgpt.com) | Autonomous AI agent |
-| [GitHub repositories](https://github.com/zai-org?utm_source=chatgpt.com) | Open-source projects |
-| [Hugging Face repositories](https://huggingface.co/zai-org?utm_source=chatgpt.com) | Downloadable model weights |
-| [Developer documentation](https://docs.z.ai/?utm_source=chatgpt.com) | API integration documentation |
+| [Z.ai Chat](https://chat.z.ai/) | General-purpose AI assistant |
+| [智谱清言](https://chatglm.cn/) | Chinese-language AI assistant |
+| [Z.ai API](https://z.ai/model-api) | International developer platform |
+| [BigModel 开放平台](https://bigmodel.cn/) | Chinese developer platform |
+| [GLM Coding Plan](https://z.ai/subscribe) | AI programming subscription |
+| [ZCode](https://zcode.z.ai/en) | Agentic software development environment |
+| [AutoClaw](https://autoclaw.z.ai/en/) | Autonomous AI agent |
+| [GitHub repositories](https://github.com/zai-org) | Open-source projects |
+| [Hugging Face repositories](https://huggingface.co/zai-org) | Downloadable model weights |
+| [Developer documentation](https://docs.z.ai/) | API integration documentation |
 
 ---
 
@@ -360,7 +360,7 @@ The GLM Coding Plan is especially interesting because it supports integration wi
 glm-5.4[1m]
 ```
 
-See [ZCode and GLM Coding Plan FAQ](https://zcode.z.ai/en/docs/qa?utm_source=chatgpt.com).
+See [ZCode and GLM Coding Plan FAQ](https://zcode.z.ai/en/docs/qa).
 
 For your existing Debian server equipped with a Core 2 Duo E8400 and GTX 750 Ti, I would recommend accessing flagship GLM models through cloud APIs rather than attempting local deployment. Even quantized 9B models would be challenging on that hardware.
 

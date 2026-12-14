@@ -1,5 +1,7 @@
-with chatgpt
+## With chatgpt
+
 # what is network?
+
 A **network** is a system of interconnected devices that can **exchange data and share resources** with each other.
 
 In computer science, a **computer network** is:
@@ -561,7 +563,8 @@ The entire field of computer networking is about answering:
 
 Those principles are the foundation of the Internet, Web, and modern distributed computing.
 
-# what is the history of network? why does it exist? how did it become today's shape? 
+# what is the history of network? why does it exist? how did it become today's shape?
+
 # History of Computer Networks: Why They Exist and How They Became Today's Internet
 
 The history of computer networks is the story of solving one fundamental human problem:
@@ -742,7 +745,7 @@ Important pioneers:
 
 The first important packet-switched network was:
 
-ARPANET
+## ARPANET
 
 Created by the U.S. Department of Defense's research agency.
 
@@ -807,8 +810,9 @@ The solution:
 
 Developed by:
 
-Vint Cerf
-Bob Kahn
+## Vint Cerf
+
+## Bob Kahn
 
 ---
 
@@ -882,7 +886,7 @@ Computer
 
 The most important technology:
 
-Ethernet
+## Ethernet
 
 Developed at Xerox PARC.
 
@@ -1091,7 +1095,7 @@ A network should grow from:
 10 computers
 ```
 
-to:
+To:
 
 ```text
 10 billion devices
@@ -1170,19 +1174,19 @@ The network evolved from:
 One computer
 ```
 
-to:
+To:
 
 ```text
 Many computers connected
 ```
 
-to:
+To:
 
 ```text
 Networks connected together
 ```
 
-to:
+To:
 
 ```text
 A global communication and computing platform
@@ -1194,14 +1198,15 @@ The deepest idea behind the entire history is:
 
 That transformation is what made possible:
 
-* the Web,
-* cloud computing,
-* online services,
-* distributed databases,
-* modern AI systems,
+* the Web
+* cloud computing
+* online services
+* distributed databases
+* modern AI systems
 * and today's digital society.
 
 # what is the underlying principle of network?
+
 The **underlying principle of a computer network** is:
 
 > **Enable independent devices to communicate and cooperate by exchanging messages through shared rules over physical communication channels.**
@@ -1265,7 +1270,7 @@ Used across networks:
 192.168.1.100
 ```
 
-or:
+Or:
 
 ```text
 2001:db8::1234
@@ -1305,7 +1310,7 @@ Original message:
 HELLO WORLD
 ```
 
-becomes:
+Becomes:
 
 ```text
 Packet 1: HEL
@@ -1338,7 +1343,7 @@ Dedicated line
 Computer B
 ```
 
-many users share the same network:
+Many users share the same network:
 
 ```text
 Computer A
@@ -1694,6 +1699,7 @@ The fundamental achievement of networks is:
 > **They transformed computers from isolated machines into a connected global system where computation, storage, and information can be shared across distance.**
 
 # what has network brought to programming?
+
 Networks have fundamentally changed programming by transforming software from **a program running on one computer** into **a system of cooperating programs running across many computers**.
 
 Before networks:
@@ -1977,7 +1983,7 @@ Modern applications:
 SELECT * FROM users;
 ```
 
-from a remote database.
+From a remote database.
 
 ---
 
@@ -1991,7 +1997,7 @@ One process
 One memory space
 ```
 
-is already complicated.
+Is already complicated.
 
 A network system:
 
@@ -2005,7 +2011,7 @@ Computer B
 Computer C
 ```
 
-creates new problems:
+Creates new problems:
 
 ## Partial failure
 
@@ -2032,7 +2038,7 @@ Message A
 Message B
 ```
 
-may arrive:
+May arrive:
 
 ```
 Message B
@@ -2332,6 +2338,7 @@ In short:
 This is why modern areas like **Web development, cloud computing, databases, AI platforms, and distributed systems** all depend fundamentally on networking.
 
 # how to learn network systematically?
+
 To learn **computer networks systematically**, you should learn it from the bottom up:
 
 ```text
@@ -3183,7 +3190,7 @@ Learn:
 
 ## Beginner → Intermediate
 
-Computer Networking: A Top-Down Approach
+## Computer Networking: A Top-Down Approach
 
 Good because it starts from applications and explains why protocols exist.
 
@@ -3191,7 +3198,7 @@ Good because it starts from applications and explains why protocols exist.
 
 ## Deep understanding
 
-Computer Networks
+## Computer Networks
 
 More detailed and theoretical.
 
@@ -3199,7 +3206,7 @@ More detailed and theoretical.
 
 ## Systems programming perspective
 
-UNIX Network Programming
+## UNIX Network Programming
 
 Excellent for socket programming.
 
@@ -3238,4 +3245,4 @@ Since you have already studied **operating systems, system programming, and the 
 
 **TCP/IP deeply → socket programming → HTTP server implementation → distributed systems**
 
-because this connects networking theory directly with programming practice.
+Because this connects networking theory directly with programming practice.

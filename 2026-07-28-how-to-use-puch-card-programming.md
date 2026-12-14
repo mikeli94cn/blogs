@@ -62,7 +62,7 @@ Column:
   H E L L O
 ```
 
-means:
+Means:
 
 ```
 Column 1 -> H
@@ -116,7 +116,7 @@ For example, the letter:
 A
 ```
 
-might be represented by:
+Might be represented by:
 
 ```
 12
@@ -153,7 +153,7 @@ hole pattern:
 1-row punched
 ```
 
-and translates that into:
+And translates that into:
 
 ```
 binary code
@@ -167,7 +167,7 @@ They used a machine called a **keypunch**.
 
 Example:
 
-IBM 029 Card Punch
+## IBM 029 Card Punch
 
 The programmer typed:
 
@@ -175,7 +175,7 @@ The programmer typed:
       MOVE X TO Y.
 ```
 
-on the keypunch keyboard.
+On the keypunch keyboard.
 
 The machine punched:
 
@@ -348,7 +348,7 @@ FORTRAN
 
 ```
 
-into machine instructions:
+Into machine instructions:
 
 ```
 LOAD B
@@ -400,7 +400,7 @@ Card 11
 Card 12
 ```
 
-became:
+Became:
 
 ```
 Card 10
@@ -420,7 +420,7 @@ One wrong punch:
 ADD X
 ```
 
-became:
+Became:
 
 ```
 ADD Y
@@ -446,7 +446,7 @@ Today:
 hello.java
 ```
 
-contains:
+Contains:
 
 ```
 public class Hello {
@@ -507,7 +507,7 @@ ADD ONE
 STA RESULT
 ```
 
-might originally have been typed onto cards:
+Might originally have been typed onto cards:
 
 ```
 Card 1:

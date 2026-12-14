@@ -1,4 +1,5 @@
-with chatgpt
+## With chatgpt
+
 # What is Computer Vision?
 
 **Computer vision** is a field of computer science and artificial intelligence that enables computers to **understand and interpret visual information from the real world**.
@@ -192,7 +193,7 @@ Example:
 (255,0,0)
 ```
 
-means red.
+Means red.
 
 ---
 
@@ -641,7 +642,7 @@ The computer observes:
 Pixels
 ```
 
-and tries to infer:
+And tries to infer:
 
 ```text
 Objects
@@ -840,7 +841,7 @@ An image:
 Face
 ```
 
-contains millions of pixel values.
+Contains millions of pixel values.
 
 Useful information:
 
@@ -952,7 +953,9 @@ Therefore:
 Mathematically:
 
 [
-P(Object | Image)
+
+## P(Object | Image)
+
 ]
 
 Meaning:
@@ -1428,13 +1431,17 @@ Example:
 A pixel position:
 
 [
-P=(x,y)
+
+## P=(x,y)
+
 ]
 
 A 3D point:
 
 [
-P=(x,y,z)
+
+## P=(x,y,z)
+
 ]
 
 Used for:
@@ -1459,7 +1466,9 @@ Example:
 Camera transformation:
 
 [
-P'=M P
+
+## P'=M P
+
 ]
 
 Used everywhere in vision.
@@ -1548,7 +1557,9 @@ Example:
 Brightness:
 
 [
+
 newPixel = oldPixel + value
+
 ]
 
 ---
@@ -1613,7 +1624,7 @@ Learn:
 
 The most important computer vision library:
 
-OpenCV
+## OpenCV
 
 Learn:
 
@@ -2082,7 +2093,7 @@ Learn:
 
 ## Foundations
 
-Computer Vision: Algorithms and Applications — Richard Szeliski
+## Computer Vision: Algorithms and Applications — Richard Szeliski
 
 Excellent for:
 
@@ -2092,7 +2103,7 @@ Excellent for:
 
 ## Deep Learning Vision
 
-Deep Learning for Computer Vision with Python
+## Deep Learning for Computer Vision with Python
 
 Focus:
 
@@ -2101,7 +2112,7 @@ Focus:
 
 ## Mathematics
 
-Linear Algebra Done Right
+## Linear Algebra Done Right
 
 Focus:
 

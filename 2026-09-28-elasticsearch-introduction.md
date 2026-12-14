@@ -34,7 +34,7 @@ You might want to find books containing:
 * `backend`
 * `development`
 
-and rank them according to relevance.
+And rank them according to relevance.
 
 A relational database can do:
 
@@ -94,7 +94,7 @@ Payments
 System of record
 ```
 
-while:
+While:
 
 ```text
 Elasticsearch
@@ -154,7 +154,7 @@ CREATE TABLE users (
 );
 ```
 
-might correspond conceptually to Elasticsearch documents:
+Might correspond conceptually to Elasticsearch documents:
 
 ```json
 {
@@ -164,7 +164,7 @@ might correspond conceptually to Elasticsearch documents:
 }
 ```
 
-and:
+And:
 
 ```json
 {
@@ -342,7 +342,7 @@ This is much more sophisticated than:
 LIKE '%spring%'
 ```
 
-because Elasticsearch can perform things such as:
+Because Elasticsearch can perform things such as:
 
 * tokenization
 * text analysis
@@ -385,14 +385,14 @@ Document B    score = 3.2
 Document C    score = 0
 ```
 
-and return:
+And return:
 
 ```text
 Document A
 Document B
 ```
 
-with the most relevant documents first.
+With the most relevant documents first.
 
 This is extremely important for:
 
@@ -559,7 +559,7 @@ Filter
 Aggregation
 ```
 
-can power a product-search page:
+Can power a product-search page:
 
 ```text
                 Search
@@ -587,7 +587,7 @@ Instead of:
 One Elasticsearch server
 ```
 
-you can have:
+You can have:
 
 ```text
               Elasticsearch Cluster
@@ -658,7 +658,7 @@ For example:
 GET /products/_search
 ```
 
-with a request body:
+With a request body:
 
 ```json
 {
@@ -735,7 +735,7 @@ When a user searches:
 "spring boot"
 ```
 
-the application asks Elasticsearch.
+The application asks Elasticsearch.
 
 When the user purchases a book, the transaction is handled by the transactional database.
 
@@ -747,7 +747,7 @@ In the Spring ecosystem, you may encounter:
 
 **Spring Data Elasticsearch**
 
-which provides integration between Spring applications and Elasticsearch.
+Which provides integration between Spring applications and Elasticsearch.
 
 Conceptually:
 
@@ -779,7 +779,7 @@ public class Product {
 }
 ```
 
-and then use a repository:
+And then use a repository:
 
 ```java
 public interface ProductRepository
@@ -827,7 +827,7 @@ Often called:
 
 > **ELK Stack**
 
-although the Elastic ecosystem has evolved beyond the original ELK terminology.
+Although the Elastic ecosystem has evolved beyond the original ELK terminology.
 
 ### Elasticsearch
 
@@ -935,7 +935,7 @@ Update
 Delete
 ```
 
-using the REST API.
+Using the REST API.
 
 ### Phase 3 — Search
 
@@ -1126,14 +1126,14 @@ So if you remember only one sentence:
 
 > **Elasticsearch is a distributed search and analytics engine, built on Apache Lucene, that indexes documents so applications can perform fast, sophisticated searches and aggregations.**
 
-For your **Java backend learning path**, I would learn **PostgreSQL → Redis → Elasticsearch** after you have the basic Spring Boot REST/API and persistence concepts down. 
+For your **Java backend learning path**, I would learn **PostgreSQL → Redis → Elasticsearch** after you have the basic Spring Boot REST/API and persistence concepts down.
 
 Elasticsearch is especially worth learning once you understand what problem a normal relational database solves and why an application needs a separate search engine.
 
-
-
 ## elasticsearch query demos
+
 ### query case-insensitive
+
 To make an Elasticsearch wildcard query case-insensitive, you need to add the "case_insensitive": true parameter inside the wildcard clause.
 
 Here is your modified query:
@@ -1147,7 +1147,8 @@ Here is your modified query:
   }
 }
 ```
-💡 Key Alternative (Best Practice)
+
+## 💡 Key Alternative (Best Practice)
 
 If your message field is mapped as a text field (which uses a standard analyzer that converts text to lowercase), a wildcard query might fail because it looks at the exact raw tokens.
 
@@ -1161,13 +1162,9 @@ If the above doesn't work, use a match_phrase query instead. It is automatically
   }
 }
 ```
-If this doesn't return the results you expect, let me know:
-* What is the mapping type of your message field (text or keyword)?
-* Do you need to match partial words (like "ultimate x7") or just the exact phrase "mate x7"?
-I can help you optimize the query based on your index structure!
-
 
 ### how to make elasticsearch only return certain fields?
+
 Use a better option [source filter](https://www.elastic.co/guide/en/elasticsearch/reference/7.0/search-request-source-filtering.html). If you're searching with JSON it'll look something like this:
 ```json
 {

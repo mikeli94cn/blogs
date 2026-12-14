@@ -1,5 +1,7 @@
-with chatgpt
+## With chatgpt
+
 # what is the internet
+
 The **internet** is a global network of interconnected computers and devices that communicate with one another using standardized protocols (mainly TCP/IP). It allows people and systems around the world to share information and access services.
 
 Some of the most common things the internet enables include:
@@ -26,8 +28,8 @@ When you type a website address into your browser:
 
 In short, the internet is the global infrastructure that connects billions of devices, making communication and information sharing possible across the world.
 
-
 # underlying principle of the internet
+
 The **underlying principle of the internet** is **distributed communication between independent computer networks using common rules (protocols)**.
 
 At its deepest level, the internet is based on a few fundamental ideas:
@@ -149,7 +151,7 @@ Example:
 192.168.1.20
 ```
 
-or modern IPv6:
+Or modern IPv6:
 
 ```
 2001:0db8:85a3::8a2e:0370:7334
@@ -284,7 +286,7 @@ One of the most important design principles:
 
 > No single computer controls the internet.
 
-There is no "Internet Headquarters."
+## There is no "Internet Headquarters."
 
 Instead:
 
@@ -452,8 +454,8 @@ The internet is based on this idea:
 
 The genius of the internet is not that computers are connected. Networks existed before it. The breakthrough was creating a **simple, universal, decentralized system that allows any network and any device to communicate with any other device.**
 
-
 # how to learn the internet systematically
+
 Learning the internet systematically is similar to learning computer architecture: you should move from **physical foundations → communication principles → protocols → applications → large-scale systems**.
 
 A good learning path is:
@@ -502,7 +504,7 @@ A fiber cable does not send "web pages". It sends:
 0101010101010101
 ```
 
-as pulses of light.
+As pulses of light.
 
 ---
 
@@ -527,7 +529,7 @@ Questions to answer:
 
 Book:
 
-Computer Networks
+## Computer Networks
 
 This is one of the classic computer networking textbooks.
 

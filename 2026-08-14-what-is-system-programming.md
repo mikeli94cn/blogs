@@ -1,5 +1,7 @@
-with chatgpt
+## With chatgpt
+
 # what is system programming?
+
 System programming is the branch of programming that focuses on creating software that interacts directly with a computer's hardware or provides core services for other software. Instead of building end-user applications (like a note-taking app or game), system programmers build the foundation that applications run on.
 
 Examples of system software include:
@@ -58,6 +60,7 @@ If you're interested in learning system programming, a good path is:
 System programming is considered one of the more challenging areas of software development because it requires understanding both software and computer hardware, but it's also one of the most rewarding if you're interested in how computers work under the hood.
 
 # what is the underlying principle of system programming?
+
 The **underlying principle of system programming** is:
 
 > **Control and manage the computer's fundamental resources—CPU, memory, storage, and I/O—through software, while providing abstractions and services for higher-level programs.**
@@ -319,7 +322,7 @@ If every application could directly manipulate:
 * disks
 * network hardware
 
-then one buggy program could destroy the entire system.
+Then one buggy program could destroy the entire system.
 
 Therefore:
 
@@ -692,6 +695,7 @@ That path gives you something more valuable than memorizing APIs:
 And that is probably the most important underlying principle of system programming: **understanding and controlling the boundary between software and the physical machine.**
 
 # how to learn system programming systematically?
+
 Yes. If your goal is to **really understand system programming**, rather than just learn a collection of Linux APIs, I recommend learning it **bottom-up**.
 
 The key idea is:
@@ -782,7 +786,7 @@ int *p = &x;
 *p = 20;
 ```
 
-and visualize:
+And visualize:
 
 ```text
         memory
@@ -802,7 +806,7 @@ char *str;
 struct Node *node;
 ```
 
-and:
+And:
 
 ```c
 int arr[10];
@@ -918,7 +922,7 @@ fg
 bg
 ```
 
-and:
+And:
 
 ```bash
 chmod
@@ -1018,7 +1022,7 @@ For example:
 printf("hello\n");
 ```
 
-may eventually result in a system call such as:
+May eventually result in a system call such as:
 
 ```text
 write()
@@ -1144,7 +1148,7 @@ terminal
 socket
 ```
 
-can all be represented through file descriptors.
+Can all be represented through file descriptors.
 
 This is one of the foundational ideas of Unix system programming.
 
@@ -1253,7 +1257,7 @@ And understand why two processes can both have:
 0x400000
 ```
 
-but that address can refer to different physical memory.
+But that address can refer to different physical memory.
 
 This is a major conceptual milestone.
 
@@ -1598,7 +1602,7 @@ For example:
 fork()
 ```
 
-makes much more sense after you understand:
+Makes much more sense after you understand:
 
 ```text
 CPU
@@ -1616,7 +1620,7 @@ And:
 socket()
 ```
 
-makes much more sense after:
+Makes much more sense after:
 
 ```text
 file descriptor
@@ -1710,7 +1714,7 @@ int main(void)
 }
 ```
 
-and mentally see something like:
+And mentally see something like:
 
 ```text
 C source

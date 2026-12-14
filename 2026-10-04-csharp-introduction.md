@@ -109,7 +109,7 @@ C#
 Applications
 ```
 
-is conceptually similar to:
+Is conceptually similar to:
 
 ```text
 Java
@@ -205,7 +205,7 @@ dotnet build
 dotnet run
 ```
 
-rather than manually invoking the compiler.
+Rather than manually invoking the compiler.
 
 ---
 
@@ -646,7 +646,7 @@ Task
 async / await
 ```
 
-rather than manually creating threads for every operation.
+Rather than manually creating threads for every operation.
 
 ---
 
@@ -660,7 +660,7 @@ You can create objects:
 var user = new User();
 ```
 
-without manually freeing them.
+Without manually freeing them.
 
 The .NET runtime manages managed memory:
 
@@ -687,7 +687,7 @@ malloc(...)
 free(...)
 ```
 
-with:
+With:
 
 ```csharp
 var user = new User();
@@ -854,7 +854,7 @@ REST API
 Database
 ```
 
-versus:
+Versus:
 
 ```text
 C#

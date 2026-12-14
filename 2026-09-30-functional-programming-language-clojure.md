@@ -45,7 +45,7 @@ For example:
 (System/currentTimeMillis)
 ```
 
-is calling a Java method.
+Is calling a Java method.
 
 You can also create Java objects:
 
@@ -91,7 +91,7 @@ For example:
 (+ 1 2)
 ```
 
-means:
+Means:
 
 ```text
 call + with 1 and 2
@@ -103,7 +103,7 @@ And:
 (* 3 4)
 ```
 
-means:
+Means:
 
 ```text
 call * with 3 and 4
@@ -133,7 +133,7 @@ Likewise:
 (print "Hello")
 ```
 
-is also a list-like expression.
+Is also a list-like expression.
 
 This gives Lisp languages an extremely powerful property:
 
@@ -160,7 +160,7 @@ Then:
 (square 5)
 ```
 
-produces:
+Produces:
 
 ```text
 25
@@ -245,7 +245,7 @@ Here:
 #(...)
 ```
 
-creates an anonymous function.
+Creates an anonymous function.
 
 `%` represents the first argument.
 
@@ -319,7 +319,7 @@ Therefore:
 (def b (conj a 4))
 ```
 
-can efficiently maintain both:
+Can efficiently maintain both:
 
 ```text
 a → [1 2 3]
@@ -369,13 +369,13 @@ A Clojure map:
  :age 25}
 ```
 
-is conceptually similar to a Java:
+Is conceptually similar to a Java:
 
 ```java
 Map<String, Object>
 ```
 
-but Clojure's data-oriented style is much more fundamental to the language.
+But Clojure's data-oriented style is much more fundamental to the language.
 
 ---
 
@@ -503,7 +503,7 @@ Now:
 @counter
 ```
 
-returns:
+Returns:
 
 ```text
 1
@@ -602,7 +602,7 @@ int
 int
 ```
 
-type declaration.
+Type declaration.
 
 Clojure determines the types at runtime.
 
@@ -615,7 +615,7 @@ Python
 JavaScript
 ```
 
-than:
+Than:
 
 ```text
 Java
@@ -624,7 +624,7 @@ Haskell
 Rust
 ```
 
-in its default typing philosophy.
+In its default typing philosophy.
 
 ---
 
@@ -643,7 +643,7 @@ Here:
 ^String
 ```
 
-is a type hint.
+Is a type hint.
 
 This can help with Java interoperation and performance.
 
@@ -677,7 +677,7 @@ For example:
 (take 5 (range))
 ```
 
-produces:
+Produces:
 
 ```text
 (0 1 2 3 4)
@@ -689,7 +689,7 @@ Even though:
 (range)
 ```
 
-represents an unbounded sequence.
+Represents an unbounded sequence.
 
 So Clojure gives you laziness where useful without making the entire language lazy.
 
@@ -714,7 +714,7 @@ Then:
 (+ 1 2)
 ```
 
-and immediately get:
+And immediately get:
 
 ```text
 3
@@ -726,7 +726,7 @@ Try:
 (map #(* % %) [1 2 3 4])
 ```
 
-and immediately get:
+And immediately get:
 
 ```text
 (1 4 9 16)
@@ -746,7 +746,7 @@ run
 debug
 ```
 
-you can develop incrementally:
+You can develop incrementally:
 
 ```text
 write expression

@@ -44,7 +44,9 @@ calculate the factorial of n
 Mathematically:
 
 $$
-n! = n(n-1)(n-2)\cdots1
+
+## N! = n(n-1)(n-2)\cdots1
+
 $$
 
 ALGOL was designed to make algorithms like this easy to describe.
@@ -53,7 +55,7 @@ The emphasis was not just:
 
 > "How can I make this particular computer execute a program?"
 
-but:
+But:
 
 > **"How can we precisely describe an algorithm?"**
 
@@ -159,7 +161,7 @@ begin
 end
 ```
 
-and:
+And:
 
 ```text
 for ...
@@ -243,7 +245,7 @@ inner
 can see outer variables
 ```
 
-but the outer block cannot see variables declared only inside the inner block.
+But the outer block cannot see variables declared only inside the inner block.
 
 This gives us:
 
@@ -279,13 +281,17 @@ ALGOL also helped establish **recursive procedures** as an important programming
 Consider factorial:
 
 $$
+
 factorial(n) = n \times factorial(n-1)
-$$
-
-with:
 
 $$
+
+With:
+
+$$
+
 factorial(0)=1
+
 $$
 
 Conceptually:
@@ -333,7 +339,7 @@ jump somewhere else
 ...
 ```
 
-programs could be constructed from structured control mechanisms:
+Programs could be constructed from structured control mechanisms:
 
 ```text
 sequence
@@ -443,7 +449,7 @@ Instead of saying:
 
 > "The syntax looks approximately like this."
 
-we can mathematically specify:
+We can mathematically specify:
 
 > **"These are the rules that define valid programs."**
 
@@ -691,7 +697,7 @@ ALGOL
     end
 ```
 
-with:
+With:
 
 ```c
 {
@@ -712,7 +718,7 @@ for (...)
     ...
 ```
 
-and functions with local variables.
+And functions with local variables.
 
 So the modern C-family style of structured programming belongs to the broader historical movement that ALGOL helped establish.
 
@@ -736,7 +742,7 @@ public class Hello {
 }
 ```
 
-there are many concepts here that fit comfortably into the ALGOL tradition:
+There are many concepts here that fit comfortably into the ALGOL tradition:
 
 ```text
 block structure
@@ -799,7 +805,7 @@ It introduced ideas such as:
 * inheritance
 * polymorphism
 
-which eventually became central to object-oriented programming.
+Which eventually became central to object-oriented programming.
 
 So there is a fascinating historical chain:
 

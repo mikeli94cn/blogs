@@ -8,9 +8,8 @@
 |internet era|90-2010|java, javascript, php, c#|
 |data and ai era|2010-2020|python|
 
-
-
 ---
+
 I generally agree with your idea, and I think you are doing something valuable: trying to understand the history of computing by dividing it into major eras rather than memorizing a list of technologies.
 
 This is similar to the way you've been thinking about programming-language history. Instead of studying C, C++, Java, JavaScript, and Python as unrelated languages, you're looking for the underlying forces that made each generation important.
@@ -23,11 +22,11 @@ I would keep your overall structure, but make two adjustments:
 
 ## 1. My proposed classification of computer eras
 
-![ENIAC, the First General-Purpose Digital Computer, Turns 80  - Telkom University Official Employee Blog](https://images.openai.com/static-rsc-4/kIYvZBmY9BN2rwbCSD_pc0lq1G9cRK35Q1McOcuVyVuljdB8ZGHIO-SCnIHpd2l81vYW3R1JHff5w7hzdw91jIbJdfSzVFRpo6XhQeVcHjNjo3ulWImuXqaQCHfxyU2CWhXa0hCMGRqJfD5rKHJwABpJnmOdb2Te02XdXQenNV8?purpose=inline)
+![ENIAC, the First General-Purpose Digital Computer, Turns 80 - Telkom University Official Employee Blog](https://images.openai.com/static-rsc-4/kIYvZBmY9BN2rwbCSD_pc0lq1G9cRK35Q1McOcuVyVuljdB8ZGHIO-SCnIHpd2l81vYW3R1JHff5w7hzdw91jIbJdfSzVFRpo6XhQeVcHjNjo3ulWImuXqaQCHfxyU2CWhXa0hCMGRqJfD5rKHJwABpJnmOdb2Te02XdXQenNV8?purpose=inline)
 
 ### 1. Early computing era
 
-Approximately 1940s–1950s
+## Approximately 1940s–1950s
 
 Core idea: Make machines calculate.
 
@@ -43,7 +42,7 @@ Representative systems: ENIAC, UNIVAC I. Languages: machine code, assembly, earl
 
 ### 2. Mainframe era
 
-Approximately 1950s–1970s, with a much longer legacy
+## Approximately 1950s–1970s, with a much longer legacy
 
 Core idea: Centralize computing for organizations.
 
@@ -59,7 +58,7 @@ Representative system: IBM System/360.
 
 ### 3. Minicomputer era
 
-Approximately 1960s–1980s
+## Approximately 1960s–1980s
 
 Core idea: Bring computing to smaller organizations and laboratories.
 
@@ -75,7 +74,7 @@ Representative systems: DEC PDP-8, PDP-11, and VAX.
 
 ### 4. Personal computer (PC) era
 
-Approximately 1970s–1990s onward
+## Approximately 1970s–1990s onward
 
 Core idea: Put computing in the hands of individuals.
 
@@ -91,7 +90,7 @@ Representative systems: Apple II, IBM PC, Macintosh.
 
 ### 5. Internet and network era
 
-Approximately 1990s–2010s, continuing today
+## Approximately 1990s–2010s, continuing today
 
 Core idea: Connect computers and people.
 
@@ -107,7 +106,7 @@ Representative technologies: TCP/IP, HTTP, web browsers, web servers, Java, and 
 
 ### 6. Data and AI era
 
-Approximately 2010s onward
+## Approximately 2010s onward
 
 Core idea: Extract knowledge and generate outputs from data.
 
@@ -120,7 +119,6 @@ Core idea: Extract knowledge and generate outputs from data.
 Representative technologies: distributed data platforms, deep-learning frameworks, GPUs, and large language models.
 
 These dates are approximate. They indicate when each model became influential, not when the previous one disappeared.
-
 
 ## 2. The most important improvement: your eras represent different dimensions
 
@@ -181,27 +179,27 @@ For instance, AI became much more practical partly because of advances in comput
 
 I would summarize the long-term development of computing in six broad trends.
 
-1. More computation
+### 1. More computation
 
 Computers become capable of performing more calculations, at greater speed and scale.
 
-2. More accessibility
+### 2. More accessibility
 
 Computing moves from specialized institutions toward businesses, homes, and individuals.
 
-3. More connectivity
+### 3. More connectivity
 
 Computers evolve from isolated machines into components of global networks.
 
-4. More information
+### 4. More information
 
 Computers increasingly store, process, organize, and analyze enormous amounts of data.
 
-5. More learned capabilities
+### 5. More learned capabilities
 
 Rather than programming every rule explicitly, we increasingly train models to learn patterns from data.
 
-6. More automation and delegation
+### 6. More automation and delegation
 
 Software evolves from executing individual instructions toward coordinating complex workflows and AI agents.
 
@@ -245,8 +243,8 @@ The history of computing is not just a sequence of machines. It is the combined 
 
 That broader model will help you understand not only computer history, but also why operating systems, programming languages, databases, networks, distributed systems, and AI developed as they did.
 
-
 ---
+
 **I think your approach is very useful**, especially because you are trying to connect **computer history + programming-language history** rather than studying languages as isolated inventions.
 
 I would keep your six eras, but I would make a few important corrections. The biggest one is that **hardware eras and programming-language eras don't line up perfectly**. A language can become important slightly before or after the computer era that enabled it.
@@ -282,7 +280,7 @@ This is the era where programming was still very close to the hardware.
 
 Your languages are reasonable, but I'd add **ALGOL**.
 
-The important distinction is that there wasn't one single "mainframe language."
+## The important distinction is that there wasn't one single "mainframe language."
 
 Different problems produced different languages:
 
@@ -339,7 +337,7 @@ So I would describe this era as:
 
 > **Personal computing + graphical user interfaces + desktop software**
 
-rather than simply "PC hardware."
+## Rather than simply "PC hardware."
 
 This is also the period where **event-driven programming** becomes extremely important.
 
@@ -365,13 +363,13 @@ The programming model changes from:
 program → computer
 ```
 
-toward:
+Toward:
 
 ```text
 browser → web server → application → database
 ```
 
-and eventually:
+And eventually:
 
 ```text
 client
@@ -405,7 +403,7 @@ I'd instead write:
 
 **Python + SQL + R + C++ + JavaScript/TypeScript**
 
-with **Rust** as an important emerging systems language.
+With **Rust** as an important emerging systems language.
 
 The fundamental change is:
 

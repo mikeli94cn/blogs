@@ -1,4 +1,5 @@
 # how to use network in linux
+
 - how to install firewall in linux
 
 - how to show ip address information
@@ -11,11 +12,13 @@
   - bmon
 
 ## common tools: curl, wget, lynx
+
 ### curl
 ```bash
 curl -I https://github.com
 ```
 ### wget
+
 ### lynx
 ```bash
 lynx cs.stanford.edu/~knuth

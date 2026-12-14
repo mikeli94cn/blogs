@@ -9,7 +9,7 @@ tar -xzf personal-workbench-debian13.tar.gz
 
 The purpose is to **restrict access to the extracted files and directories so that other users on your Debian 13 server cannot read them**.
 
-## **1. Understanding&#x20;**`umask 077`
+## **1. Understanding **`umask 077`
 
 `umask` stands for **user file-creation mode mask**.
 
@@ -38,27 +38,27 @@ Means:
 - **Group:** Remove all permissions.
 - **Others:** Remove all permissions.
 
-## **2. How&#x20;**`umask 077`**&#x20;affects file permissions**
+## **2. How **`umask 077`** affects file permissions**
 
 Linux programs typically create regular files with a maximum permission mode of `666` and directories with `777`, before applying the umask.
 
-Default permissions after applying the mask
+## Default permissions after applying the mask
 
-New regular files
+## New regular files
 
 # **600**
 
 `rw-------`
 
-Only owner can read/write
+## Only owner can read/write
 
-New directories
+## New directories
 
 # **700**
 
 `rwx------`
 
-Only owner can access
+## Only owner can access
 
 For comparison:
 
@@ -82,7 +82,7 @@ The first command restricts the default permissions in the current shell and pro
 
 The second command extracts the archive.
 
-However, there is an important detail: `tar`**&#x20;may preserve permissions stored inside the archive.** GNU tar normally applies the umask when extracting as an ordinary user, but extracting as root with permission preservation can produce different results.
+However, there is an important detail: `tar`** may preserve permissions stored inside the archive.** GNU tar normally applies the umask when extracting as an ordinary user, but extracting as root with permission preservation can produce different results.
 
 If the archive contains sensitive information, you can inspect the resulting permissions with:
 
@@ -98,7 +98,7 @@ chmod 700 personal-workbench
 
 This changes the directory itself, not the permissions of all files inside it.
 
-## **4. Does&#x20;**`umask 077`**&#x20;affect the whole system?**
+## **4. Does **`umask 077`** affect the whole system?**
 
 No. It affects the current shell process and its child processes, not other users or existing sessions.
 

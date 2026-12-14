@@ -110,7 +110,7 @@ Then:
 perl hello.pl
 ```
 
-or, if executable:
+Or, if executable:
 
 ```bash
 ./hello.pl
@@ -284,7 +284,7 @@ Ruby
 PHP
 ```
 
-rather than:
+Rather than:
 
 ```text
 C
@@ -293,7 +293,7 @@ Java
 C#
 ```
 
-where types are much more explicit.
+Where types are much more explicit.
 
 ---
 
@@ -369,7 +369,7 @@ macOS
 Windows
 ```
 
-with little modification.
+With little modification.
 
 This was valuable during an era when Unix systems were highly diverse.
 
@@ -400,7 +400,7 @@ For example, instead of:
 cat file.txt | grep ERROR | sed ...
 ```
 
-you could write a Perl program that performs the entire operation with variables, loops, conditions, functions, regular expressions, and data structures.
+You could write a Perl program that performs the entire operation with variables, loops, conditions, functions, regular expressions, and data structures.
 
 So Perl became a kind of:
 
@@ -763,4 +763,4 @@ So if your historical chain is:
 
 **Unix → Shell → Perl → Internet/Web → PHP/JavaScript/Python**
 
-that's a very reasonable way to understand Perl's position in computing history.
+That's a very reasonable way to understand Perl's position in computing history.

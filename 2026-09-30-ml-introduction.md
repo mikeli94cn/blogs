@@ -123,7 +123,7 @@ The compiler can infer:
 square : int -> int
 ```
 
-without you explicitly declaring the type.
+Without you explicitly declaring the type.
 
 That's a major idea.
 
@@ -283,7 +283,7 @@ So:
 add 10
 ```
 
-produces a new function:
+Produces a new function:
 
 ```text
 y → 10 + y
@@ -295,7 +295,7 @@ Then:
 (add 10) 20
 ```
 
-produces:
+Produces:
 
 ```text
 30
@@ -333,7 +333,7 @@ fun first x =
     #1 x;
 ```
 
-can work with different types of pairs.
+Can work with different types of pairs.
 
 The compiler can infer something like:
 
@@ -348,7 +348,7 @@ Here:
 'b
 ```
 
-represent type variables.
+Represent type variables.
 
 This is **parametric polymorphism**.
 
@@ -379,19 +379,19 @@ So:
 first (10, "hello")
 ```
 
-returns:
+Returns:
 
 ```text
 10
 ```
 
-while:
+While:
 
 ```ml
 first ("hello", true)
 ```
 
-returns:
+Returns:
 
 ```text
 "hello"
@@ -449,7 +449,7 @@ For example:
 fn x => x * 2
 ```
 
-means:
+Means:
 
 ```text
 function x → x × 2
@@ -513,7 +513,7 @@ Now `shape` can be:
 Circle radius
 ```
 
-or:
+Or:
 
 ```text
 Rectangle(width, height)
@@ -692,7 +692,7 @@ You could summarize the philosophical difference as:
 
 > **Scheme asks: "What can we build from a very small and flexible language?"**
 
-while:
+While:
 
 > **ML asks: "How can we combine functional programming with strong static typing and abstraction?"**
 
@@ -839,7 +839,7 @@ enum Option<T> {
 }
 ```
 
-and:
+And:
 
 ```rust
 enum Result<T, E> {

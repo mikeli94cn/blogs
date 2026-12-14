@@ -314,7 +314,7 @@ So Delphi moved Pascal from primarily:
 procedural programming
 ```
 
-toward:
+Toward:
 
 ```text
 object-oriented programming
@@ -397,7 +397,7 @@ Then the caller can write:
 Person.Name := 'Mike';
 ```
 
-while the implementation can control what happens internally.
+While the implementation can control what happens internally.
 
 Conceptually:
 
@@ -447,7 +447,7 @@ Button1.Caption := 'Save';
 Button1.Enabled := True;
 ```
 
-and respond to:
+And respond to:
 
 ```pascal
 procedure TForm1.Button1Click(Sender: TObject);
@@ -607,7 +607,7 @@ C++    ──→ native executable
 C      ──→ native executable
 ```
 
-while:
+While:
 
 ```text
 Java ──→ bytecode ──→ JVM
@@ -802,7 +802,7 @@ C
       └── OOP + native systems programming
 ```
 
-and:
+And:
 
 ```text
 BASIC
@@ -991,7 +991,7 @@ C++
  └── systems programming
 ```
 
-while:
+While:
 
 ```text
 BASIC

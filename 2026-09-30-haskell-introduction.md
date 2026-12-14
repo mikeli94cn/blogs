@@ -112,7 +112,7 @@ Then:
 square 5
 ```
 
-produces:
+Produces:
 
 ```text
 25
@@ -159,13 +159,13 @@ You can call:
 add 10 20
 ```
 
-but something like:
+But something like:
 
 ```haskell
 add "hello" 20
 ```
 
-will be rejected by the type system.
+Will be rejected by the type system.
 
 The important point is that Haskell can catch many errors **before the program runs**.
 
@@ -207,7 +207,7 @@ strong static typing
 type inference
 ```
 
-is one of Haskell's major strengths.
+Is one of Haskell's major strengths.
 
 ---
 
@@ -221,7 +221,7 @@ x = 20
 x = 30
 ```
 
-where the variable represents changing state.
+Where the variable represents changing state.
 
 Haskell instead strongly favors immutable values.
 
@@ -231,7 +231,7 @@ For example:
 x = 10
 ```
 
-means that `x` is associated with a value.
+Means that `x` is associated with a value.
 
 You don't normally think:
 
@@ -265,7 +265,7 @@ same input
 same output
 ```
 
-and does not have uncontrolled side effects.
+And does not have uncontrolled side effects.
 
 For example:
 
@@ -273,7 +273,7 @@ For example:
 square x = x * x
 ```
 
-is pure.
+Is pure.
 
 If:
 
@@ -281,7 +281,7 @@ If:
 square 5
 ```
 
-returns `25` today, it must return `25` tomorrow.
+Returns `25` today, it must return `25` tomorrow.
 
 There isn't some hidden global state that changes the answer.
 
@@ -297,13 +297,13 @@ For example:
 square 5
 ```
 
-can be replaced with:
+Can be replaced with:
 
 ```haskell
 25
 ```
 
-without changing the meaning of the program.
+Without changing the meaning of the program.
 
 This property is called **referential transparency**.
 
@@ -342,13 +342,13 @@ Then:
 applyTwice (+1) 5
 ```
 
-gives:
+Gives:
 
 ```text
 7
 ```
 
-because:
+Because:
 
 ```text
 5
@@ -405,7 +405,7 @@ numbers = [1, 2, 3, 4, 5]
 map (*2) numbers
 ```
 
-produces:
+Produces:
 
 ```text
 [2,4,6,8,10]
@@ -417,7 +417,7 @@ produces:
 filter (>2) numbers
 ```
 
-produces:
+Produces:
 
 ```text
 [3,4,5]
@@ -429,7 +429,7 @@ produces:
 sum numbers
 ```
 
-conceptually reduces:
+Conceptually reduces:
 
 ```text
 [1,2,3,4,5]
@@ -470,7 +470,7 @@ else
     ...
 ```
 
-you define different cases based on the input pattern.
+You define different cases based on the input pattern.
 
 Another example:
 
@@ -500,7 +500,7 @@ Strings are actually lists of characters in traditional Haskell:
 "hello"
 ```
 
-is conceptually related to:
+Is conceptually related to:
 
 ```haskell
 ['h','e','l','l','o']
@@ -512,7 +512,7 @@ You can write:
 map (*2) [1,2,3,4]
 ```
 
-and get:
+And get:
 
 ```text
 [2,4,6,8]
@@ -540,7 +540,7 @@ Now `Shape` can be:
 Circle radius
 ```
 
-or:
+Or:
 
 ```text
 Rectangle width height
@@ -627,7 +627,7 @@ For example, conceptually:
 numbers = [1..]
 ```
 
-represents:
+Represents:
 
 ```text
 1, 2, 3, 4, 5, 6, ...
@@ -641,7 +641,7 @@ You can ask:
 take 5 numbers
 ```
 
-and get:
+And get:
 
 ```text
 [1,2,3,4,5]
@@ -669,7 +669,7 @@ Then:
 take 10 naturals
 ```
 
-produces:
+Produces:
 
 ```text
 [1,2,3,4,5,6,7,8,9,10]
@@ -755,7 +755,7 @@ You will often hear jokes like:
 
 > "A monad is just a monoid in the category of endofunctors..."
 
-Don't start there. 😄
+## Don't start there. 😄
 
 For practical understanding, think of a monad as a mechanism for **composing computations that have some context or effect**.
 
@@ -774,7 +774,7 @@ For example:
 safeDivide :: Double -> Double -> Maybe Double
 ```
 
-could represent:
+Could represent:
 
 ```text
 division
@@ -815,7 +815,7 @@ Java interface
 Haskell type class
 ```
 
-is a useful beginner analogy, but **not an exact equivalence**.
+Is a useful beginner analogy, but **not an exact equivalence**.
 
 Haskell type classes support powerful forms of generic programming.
 
@@ -853,7 +853,7 @@ You can relate this to Java generics:
 <T> int length(List<T> list)
 ```
 
-but Haskell's type system goes much further.
+But Haskell's type system goes much further.
 
 ---
 

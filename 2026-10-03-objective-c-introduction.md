@@ -207,7 +207,7 @@ Objective-C uses:
 @interface
 ```
 
-to declare a class.
+To declare a class.
 
 For example:
 
@@ -215,7 +215,7 @@ For example:
 @interface Person : NSObject
 ```
 
-means approximately:
+Means approximately:
 
 ```text
 Person
@@ -229,7 +229,7 @@ Then:
 @implementation Person
 ```
 
-provides the implementation.
+Provides the implementation.
 
 So:
 
@@ -438,7 +438,7 @@ Then:
 person.name = @"Mike";
 ```
 
-and:
+And:
 
 ```objc
 NSLog(@"%@", person.name);
@@ -600,7 +600,7 @@ ARC
 automatic retain/release management
 ```
 
-rather than programmers manually writing every `retain` and `release`.
+Rather than programmers manually writing every `retain` and `release`.
 
 ---
 
@@ -633,7 +633,7 @@ For iPhone/iPad development, Apple introduced:
 Cocoa Touch
 ```
 
-with frameworks for mobile applications.
+With frameworks for mobile applications.
 
 So:
 

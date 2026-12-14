@@ -1,4 +1,5 @@
-with chatgpt
+## With chatgpt
+
 # What is GUI?
 
 **GUI (Graphical User Interface)** is a way for humans to interact with computers using **visual elements** such as windows, icons, buttons, menus, and pictures instead of typing text commands.
@@ -420,7 +421,7 @@ This is one reason languages such as:
 * Java
 * C#
 
-became popular for GUI programming.
+Became popular for GUI programming.
 
 ---
 
@@ -537,8 +538,6 @@ GUI represents a major shift:
 
 The core idea of GUI is not graphics itself; it is **human-computer interaction through visual objects and events**. This is why GUI programming naturally connects to concepts like **objects, events, inheritance, and design patterns**.
 
-
-
 # The Underlying Principle of GUI
 
 The deepest principle behind **GUI (Graphical User Interface)** is:
@@ -563,7 +562,7 @@ Instead of telling the computer:
 delete file /home/user/test.txt
 ```
 
-the user does:
+The user does:
 
 ```
 Select file → Drag to trash → Release mouse
@@ -732,7 +731,7 @@ Data
 Behavior
 ```
 
-which matches the OOP philosophy.
+Which matches the OOP philosophy.
 
 ---
 
@@ -1004,7 +1003,6 @@ GUI was one of the strongest examples where OOP's ideas became practical.
 ## In one sentence:
 
 **The underlying principle of GUI is the combination of visual abstraction, direct manipulation, and event-driven interaction, where users control software by interacting with visual objects rather than issuing textual commands.**
-
 
 # How to Learn GUI Systematically
 
@@ -1324,15 +1322,15 @@ Important:
 * GridLayout
 * BoxLayout
 
-(Java Swing)
+## (Java Swing)
 
-or:
+Or:
 
 * VBox
 * HBox
 * GridPane
 
-(JavaFX)
+## (JavaFX)
 
 ---
 
@@ -1659,18 +1657,18 @@ A complete roadmap:
 
 ## Java GUI
 
-* Java: The Complete Reference — Herbert Schildt (Java GUI sections)
+* **Java:** The Complete Reference — Herbert Schildt (Java GUI sections)
 * Official JavaFX documentation
 
 ## Computer Graphics
 
-* Computer Graphics: Principles and Practice — John Hughes et al.
+* **Computer Graphics:** Principles and Practice — John Hughes et al.
 
 ---
 
 # The Big Picture
 
-GUI is not just "drawing buttons."
+## GUI is not just "drawing buttons."
 
 A mature understanding looks like this:
 

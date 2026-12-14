@@ -23,33 +23,33 @@ The business architecture, database design, REST APIs, and security architecture
 
 **Web Browser**
 
-[http://localhost:8080](http://localhost:8080?utm_source=chatgpt.com)
+[http://localhost:8080](http://localhost:8080)
 
 **Windows Computer**
 
 **Spring Boot Application**
 
-Java 21 · Executable JAR · Port 8080
+## Java 21 · Executable JAR · Port 8080
 
 **Vue 3 Production Build**
 
-HTML · CSS · JavaScript
+## HTML · CSS · JavaScript
 
 **Java Backend**
 
-REST APIs · Security · Business Modules
+## REST APIs · Security · Business Modules
 
 **MySQL 8.4**
 
-Windows Service
+## Windows Service
 
-Port 3306
+## Port 3306
 
 **NTFS File Storage**
 
-Contract documents
+## Contract documents
 
-Local data directory
+## Local data directory
 
 **PowerShell Deployment Scripts**
 

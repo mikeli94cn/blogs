@@ -85,9 +85,13 @@ You could type the program directly into a computer and run it.
 The name itself tells us something:
 
 **B**eginner's
+
 **A**ll-purpose
+
 **S**ymbolic
+
 **I**nstruction
+
 **C**ode
 
 The language tried to make programming concepts simple.
@@ -562,7 +566,7 @@ main()
  └── ...
 ```
 
-you can define handlers:
+You can define handlers:
 
 ```text
 Button_Click()

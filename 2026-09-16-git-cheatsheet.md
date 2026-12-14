@@ -26,8 +26,6 @@ GitHub, GitLab, or another Git server
 ```
 The most important commands to remember:
 
-
-
 ```Bash
 git status
 git add .
@@ -40,16 +38,12 @@ git pull
 
 Configure your identity (usually once per machine):
 
-
-
 ```Bash
 git config --global user.name "Your Name"
 git config --global user.email "you@example.com"
 ```
 
 Check configuration:
-
-
 
 ```Bash
 git config --list
@@ -58,8 +52,6 @@ git config --global --get user.email
 ```
 
 Useful configuration:
-
-
 
 ```Bash
 # Default branch name for new repositories
@@ -81,8 +73,6 @@ git config --global color.ui auto
 
 Example:
 
-
-
 ```Bash
 mkdir my-web-project
 cd my-web-project
@@ -91,8 +81,6 @@ git init
 ```
 
 Or clone an existing project:
-
-
 
 ```Bash
 git clone https://github.com/user/project.git
@@ -124,8 +112,6 @@ View a compact history graph.
 ```
 ### Example: your first commit
 
-
-
 ```Bash
 git status
 git add index.html style.css app.js
@@ -134,7 +120,6 @@ git commit -m "Create initial web page"
 ```
 
 Remember: `git add` stages a snapshot of the file's current contents. If you edit the file again after staging, you may need to stage it again.
-
 
 ## 5. Branches
 
@@ -151,8 +136,6 @@ Branches let you develop features or fix bugs separately from your main code.
 |`git branch -D feature/login`|Force-delete a branch|
 
 ### Typical feature workflow
-
-
 
 ```Bash
 # Start from main
@@ -210,15 +193,11 @@ Be careful: `git restore` and `git reset --hard` can discard work. Check `git st
 
 ### Undo the last commit but keep your work
 
-
-
 ```Bash
 git reset --soft HEAD~1
 ```
 
 ### Undo a commit that has already been shared
-
-
 
 ```Bash
 git revert <commit-hash>
@@ -239,16 +218,12 @@ For shared history, `revert` is generally safer than rewriting commits that othe
 
 ### Merge workflow
 
-
-
 ```Bash
 git switch main
 git merge feature/login
 ```
 
 ### Rebase workflow
-
-
 
 ```Bash
 git switch feature/login
@@ -284,23 +259,17 @@ How to resolve:
 
 5. Finish the merge or rebase.
 
-
-
 ```Bash
 git add style.js
 ```
 
 For a merge:
 
-
-
 ```Bash
 git merge --continue
 ```
 
 For a rebase:
-
-
 
 ```Bash
 git rebase --continue
@@ -317,7 +286,7 @@ VS Code provides buttons such as Accept Current, Accept Incoming, and Accept Bot
 |`git log --graph --all --oneline`|Branch graph|
 |`git show <commit>`|Inspect a commit|
 |`git show --stat <commit>`|Show files changed|
-|`git diff main..feature/login`|Compare branches|
+|`git diff main. feature/login`|Compare branches|
 |`git blame app.ts`|Show who last changed each line|
 
 Useful for tracking down when a bug or change was introduced.
@@ -325,8 +294,6 @@ Useful for tracking down when a bug or change was introduced.
 ## 11. Stash temporary work
 
 Use stash when you need to switch branches but aren't ready to commit your current changes.
-
-
 
 ```Bash
 # Save tracked and staged changes
@@ -350,14 +317,13 @@ git stash drop
 
 Stash is temporary storage, not a replacement for commits or backups.
 
-
 ## 12. `.gitignore`
 
 A `.gitignore` file tells Git which untracked files to ignore.
 
 Example for a Java + web project:
 
-gitignore
+## Gitignore
 
 ```
 # Java
@@ -386,16 +352,12 @@ Important: `.gitignore` does not automatically untrack files already committed.
 
 To stop tracking a file while keeping it on your computer:
 
-
-
 ```Bash
 git rm --cached .env
 git commit -m "Stop tracking environment file"
 ```
 
 To remove a tracked directory from the index:
-
-
 
 ```Bash
 git rm -r --cached node_modules/
@@ -404,8 +366,6 @@ git rm -r --cached node_modules/
 ## 13. Tags and releases
 
 Tags identify specific commits, often used for releases.
-
-
 
 ```Bash
 # List tags
@@ -428,11 +388,9 @@ Annotated tags are generally useful for marking releases.
 
 ## 14. Troubleshooting common problems
 
-Problem: `git pull` refuses because of local changes
+## Problem: `git pull` refuses because of local changes
 
 Inspect and save your work first:
-
-
 
 ```Bash
 git status
@@ -444,21 +402,17 @@ git stash pop
 
 Resolve any conflicts if they occur.
 
-Problem: A local extra file wasn't deleted by `git pull`
+## Problem: A local extra file wasn't deleted by `git pull`
 
 Git generally does not delete untracked files just because they are absent from the remote branch.
 
 Check:
-
-
 
 ```Bash
 git status --short
 ```
 
 If the file is genuinely unnecessary, delete it manually. For a preview of untracked and ignored files that a clean could remove:
-
-
 
 ```Bash
 git clean -nd
@@ -467,11 +421,9 @@ git clean -ndX
 
 `git clean -fd` removes untracked files; `git clean -fdX` removes ignored files. Review carefully before running either.
 
-Problem: I committed to the wrong branch
+## Problem: I committed to the wrong branch
 
 If the commit is local and you have not pushed it, you can create a branch at that commit:
-
-
 
 ```Bash
 git branch feature/my-work
@@ -479,9 +431,7 @@ git branch feature/my-work
 
 Then switch to that branch. If you need to remove the commit from the original branch, inspect the history and use an appropriate reset or revert.
 
-Problem: I accidentally staged a file
-
-
+## Problem: I accidentally staged a file
 
 ```Bash
 git restore --staged file.js
@@ -589,8 +539,6 @@ Stash incl. untracked files
 
 For your HTML/CSS/JS/TS projects, a common feature-branch workflow looks like this:
 
-
-
 ```Bash
 # 1. Start from an updated main branch
 git switch main
@@ -637,8 +585,8 @@ Next
 ```
 My advice: For now, become comfortable with `status`, `add`, `commit`, `switch`, `pull`, `push`, `diff`, and `log`. Then practice branches, merge conflicts, and undo operations in a test repository before using destructive commands on important projects.
 
-
 ## issue handling
+
 ### why intellij idea can push to github but when push in terminal occuring error?
 
 This error happens because GitHub discontinued password authentication for command-line Git operations, meaning you cannot use your standard account password in the terminal.
@@ -658,7 +606,7 @@ Instead of your password, you generate a temporary secret token on GitHub and pa
 3. Click Personal access tokens -> Tokens (classic).
 4. Click Generate new token -> Generate new token (classic).
 5. Give it a name (e.g., "Linux Terminal"), set an expiration, and check the box for repo (this allows pushing/pulling code).
-6. Click Generate token at the bottom. Copy the token immediately—you won't be able to see it again.
+6. **Click Generate token at the bottom.** Copy the token immediately—you won't be able to see it again.
 
 #### Step 2: Use it in your Linux terminal
 
@@ -708,7 +656,9 @@ Now, when you type git push, your terminal will instantly authenticate using you
 Would you prefer to stick with Method 1 (Token) and want to know how to save the token so you don't have to paste it every single time, or did you hit any permission blocks while running Method 2 (SSH)?
 
 ---
+
 ## git installation and configuration
+
 ## How to Install Git on Ubuntu
 
 Git is a **free, open-source distributed version control system** widely used in software development.
@@ -975,7 +925,7 @@ Here is a quick Git cheatsheet.
 | `git init` | Create a repository |
 | `git clone URL` | Clone an existing repository |
 | `git status` | Show working tree status |
-| `git add .` | Stage changes |
+| `git add.` | Stage changes |
 | `git commit -m "message"` | Create a commit |
 | `git log` | View commit history |
 | `git diff` | View unstaged changes |
@@ -991,7 +941,7 @@ Here is a quick Git cheatsheet.
 
 ## 7. Connect Git to GitHub using SSH (Optional)
 
-Git is the version control software, while [GitHub](https://github.com?utm_source=chatgpt.com) is a platform for hosting Git repositories.
+Git is the version control software, while [GitHub](https://github.com) is a platform for hosting Git repositories.
 
 You can use Git locally without GitHub.
 
@@ -1038,7 +988,7 @@ Copy the displayed public key.
 
 Open:
 
-[GitHub SSH key settings](https://github.com/settings/keys?utm_source=chatgpt.com)
+[GitHub SSH key settings](https://github.com/settings/keys)
 
 Choose **New SSH key**, paste your public key, and save it.
 
@@ -1057,7 +1007,7 @@ Hi username! You've successfully authenticated,
 but GitHub does not provide shell access.
 ```
 
-For more details, see the [official GitHub SSH documentation](https://docs.github.com/en/authentication/connecting-to-github-with-ssh?utm_source=chatgpt.com).
+For more details, see the [official GitHub SSH documentation](https://docs.github.com/en/authentication/connecting-to-github-with-ssh).
 
 ---
 
@@ -1121,7 +1071,7 @@ dist/
 
 These rules help prevent generated files, dependencies, and sensitive configuration from being accidentally committed.
 
-You can find language-specific templates in the [official GitHub gitignore repository](https://github.com/github/gitignore?utm_source=chatgpt.com).
+You can find language-specific templates in the [official GitHub gitignore repository](https://github.com/github/gitignore).
 
 ---
 
@@ -1156,6 +1106,3 @@ git config --global init.defaultBranch main
 ```
 
 **One additional suggestion:** Since you are learning Java backend development, I recommend practicing Git with your Spring Boot Student Management System project. It is a good opportunity to learn branching, committing, merging, and pushing code to GitHub.
-
-
-

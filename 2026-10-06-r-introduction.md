@@ -52,7 +52,7 @@ You can also simply write:
 "Hello, World!"
 ```
 
-and R will display the value.
+And R will display the value.
 
 Arithmetic is straightforward:
 
@@ -80,7 +80,7 @@ You will also see `=`:
 age = 25
 ```
 
-but `<-` is traditionally idiomatic R.
+But `<-` is traditionally idiomatic R.
 
 For example:
 
@@ -122,7 +122,7 @@ x <- 10
 class(x)
 ```
 
-produces something like:
+Produces something like:
 
 ```text
 "numeric"
@@ -158,7 +158,7 @@ You can perform operations on the entire vector:
 scores + 5
 ```
 
-producing:
+Producing:
 
 ```text
 95 90 83 97 93
@@ -184,7 +184,7 @@ You can write:
 x * 2
 ```
 
-and get:
+And get:
 
 ```text
 2 4 6 8 10
@@ -200,7 +200,7 @@ mean(x)
 3
 ```
 
-and:
+And:
 
 ```r
 sum(x)
@@ -261,7 +261,7 @@ You can access columns:
 students$name
 ```
 
-or:
+Or:
 
 ```r
 students$score
@@ -323,7 +323,7 @@ Then:
 add(10, 20)
 ```
 
-returns:
+Returns:
 
 ```text
 30
@@ -339,7 +339,7 @@ add <- function(a, b) {
 }
 ```
 
-but explicit `return()` isn't always necessary.
+But explicit `return()` isn't always necessary.
 
 ---
 
@@ -451,7 +451,7 @@ ggplot(data, aes(x = age, y = score)) +
     geom_point()
 ```
 
-means roughly:
+Means roughly:
 
 > Take this data, map age to the x-axis and score to the y-axis, and draw points.
 
@@ -616,7 +616,7 @@ modules
 classes
 ```
 
-while R's fundamental abstraction is much more oriented toward:
+While R's fundamental abstraction is much more oriented toward:
 
 ```text
 vectors
@@ -644,7 +644,7 @@ But then R naturally encourages:
 numbers * 2
 ```
 
-to mean:
+To mean:
 
 ```text
 [1,2,3,4,5] × 2
@@ -680,7 +680,7 @@ So you can think of:
 S → R
 ```
 
-as somewhat analogous to a language lineage rather than R being an unrelated new language.
+As somewhat analogous to a language lineage rather than R being an unrelated new language.
 
 ---
 
@@ -765,7 +765,7 @@ charts
 tables
 ```
 
-into a single document.
+Into a single document.
 
 For example:
 

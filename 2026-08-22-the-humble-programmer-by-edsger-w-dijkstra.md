@@ -1,11 +1,10 @@
-The Humble Programmer
+# The Humble Programmer
 
-by
+## By
 
-Edsger W. Dijkstra
+## Edsger W. Dijkstra
 
-ACM Turing Lecture 1972	
-
+## ACM Turing Lecture 1972
 
 As a result of a long sequence of coincidences I entered the programming profession officially on the first spring morning of 1952 and as far as I have been able to trace, I was the first Dutchman to do so in my country. In retrospect the most amazing thing was the slowness with which, at least in my part of the world, the programming profession emerged, a slowness which is now hard to believe. But I am grateful for two vivid recollections from that period that establish that slowness beyond any doubt.
 
@@ -89,6 +88,6 @@ Let me conclude. Automatic computers have now been with us for a quarter of a ce
 
 It has already taught us a few lessons, and the one I have chosen to stress in this talk is the following. We shall do a much better programming job, provided that we approach the task with a full appreciation of its tremendous difficulty, provided that we stick to modest and elegant programming languages, provided that we respect the intrinsic limitations of the human mind and approach the task as Very Humble Programmers.
 
+## Transcribed by
 
-transcribed by
-revised 05-Feb-2013
+## Revised 05-Feb-2013

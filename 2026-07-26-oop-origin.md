@@ -1,8 +1,8 @@
-with chatgpt
+## With chatgpt
 
 ---
 
-Q: I have a feeling that OOP is grow with GUI (graphics user interface), because only the complexity of GUI programming can fully use the power of OOP paradigm. if only system programming, c has proved structure programming can complete the tasks very well, so i think the complexity of GUI is the important reason for OOP development. do you agree me ? or do you have a better opinion?
+Q: I have a feeling that OOP is grow with GUI (graphics user interface), because only the complexity of GUI programming can fully use the power of OOP paradigm. if only system programming, c has proved structure programming can complete the tasks very well, so i think the complexity of GUI is the important reason for OOP development. do you agree me? or do you have a better opinion?
 
 A: I think your intuition is **very insightful**, and I would say: **yes, GUI development was one of the major forces that pushed OOP into mainstream adoption**. However, I would refine the conclusion slightly:
 
@@ -78,7 +78,7 @@ The difficulty shifted from:
 How do I control hardware?
 ```
 
-to:
+To:
 
 ```
 How do I manage millions of interacting concepts?
@@ -209,7 +209,7 @@ This is very close to the original OOP idea:
 
 This idea came from:
 
-Smalltalk
+## Smalltalk
 
 ---
 
@@ -219,13 +219,13 @@ This is where history becomes fascinating.
 
 The Xerox PARC researchers created:
 
-Xerox Alto
+## Xerox Alto
 
-and:
+And:
 
-Smalltalk
+## Smalltalk
 
-in the 1970s.
+In the 1970s.
 
 They developed:
 
@@ -310,7 +310,7 @@ Early programs:
 10,000 lines
 ```
 
-could be managed procedurally.
+Could be managed procedurally.
 
 Modern applications:
 
@@ -318,7 +318,7 @@ Modern applications:
 10 million+ lines
 ```
 
-require stronger organization.
+Require stronger organization.
 
 OOP introduced:
 
@@ -330,7 +330,7 @@ Hide internal details:
 account.withdraw(100);
 ```
 
-instead of:
+Instead of:
 
 ```java
 balance -= 100;
@@ -399,7 +399,7 @@ stream()
 .collect()
 ```
 
-is heavily influenced by functional programming.
+Is heavily influenced by functional programming.
 
 ---
 

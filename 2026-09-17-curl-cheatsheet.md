@@ -1,10 +1,13 @@
 # why broswer is ok over a VPN but curl is time-out
-When your browser works normally over a VPN but curl times out, it is almost always because your browser is automatically picking up a system proxy configuration set by the VPN, whereas your command-line terminal (curl) does not inherit those proxy settings by default. [1, 2]
 
-When the VPN forces traffic through a specific local proxy port, curl tries to connect directly to the internet via the standard network interface and gets blocked or dropped by the VPN routing rules, resulting in a timeout. [3, 4, 5]
+When your browser works normally over a VPN but curl times out, it is almost always because your browser is automatically picking up a system proxy configuration set by the VPN, whereas your command-line terminal (curl) does not inherit those proxy settings by default.
+
+When the VPN forces traffic through a specific local proxy port, curl tries to connect directly to the internet via the standard network interface and gets blocked or dropped by the VPN routing rules, resulting in a timeout.
 
 ## How to Fix It
+
 ## 1. Pass the Proxy Manually to curl
+
 If your VPN uses a local proxy (common with shadow-socks, corporate VPNs, or secure web gateways), you need to tell curl explicitly where to look.
 
 First, find your system proxy settings (e.g., 127.0.0.1:7890 or 127.0.0.1:1080). Then run your command like this:
@@ -18,8 +21,8 @@ curl -x http://127.0.0.1:7890 -I https://example.com
 curl -x socks5://127.0.0.1:1080 -I https://example.com
 ```
 
-
 ## 2. Set Terminal Environment Variables
+
 Instead of typing the proxy flag every time, you can temporarily export the proxy settings to your current terminal session:
 ```bash
 export http_proxy="http://127.0.0.1:7890"
@@ -34,7 +37,8 @@ After exporting, try your standard command again:
 curl -I https://example.com
 ```
 ## 3. Check for MTU Size / Packet Dropping
-If your VPN uses a standard TUN/TAP adapter (like OpenVPN or WireGuard) rather than a proxy, the timeout might be caused by an MTU (Maximum Transmission Unit) mismatch. VPN headers make packets larger, and if they exceed the allowable size, they get dropped. Browsers naturally optimize for this, but curl does not. [3, 5]
+
+If your VPN uses a standard TUN/TAP adapter (like OpenVPN or WireGuard) rather than a proxy, the timeout might be caused by an MTU (Maximum Transmission Unit) mismatch. VPN headers make packets larger, and if they exceed the allowable size, they get dropped. Browsers naturally optimize for this, but curl does not.
 
 You can force curl to use a specific interface or resolve over IPv4 to rule out network mismatches:
 ```
@@ -42,11 +46,11 @@ curl -4 -I https://example.com
 ```
 
 ## How to Debug Further
-If it still fails, run curl in verbose mode to see exactly where the connection is hanging (DNS resolution, TCP handshake, or SSL negotiation): [4, 5, 6]
+
+If it still fails, run curl in verbose mode to see exactly where the connection is hanging (DNS resolution, TCP handshake, or SSL negotiation):
 ```
 curl -vI https://example.com
 ```
-To narrow down the exact issue, could you let me know:
 
 * What VPN client you are using (e.g., Clash, OpenVPN, Cisco, AnyConnect)?
 * What the verbose output (curl -vI ...) shows right before it hangs?
@@ -62,7 +66,9 @@ To download a web page's HTML using Git Bash, you can use either the curl or wge
 ## Method 1: Using curl (Best for just the HTML file)
 
 The curl command downloads the raw HTML source of the page. Use the -o or -O flag to save it to a file.
+
 * Save with a custom filename:bash
+
 curl -o homepage.html https://example.com
 ```
 * Save with the default filename (uses the name from the URL):bash
@@ -71,38 +77,36 @@ curl -O https://example.com
 
 ## Method 2: Using wget (Best for offline viewing)
 
-If you want to view the page offline, a single HTML file usually isn't enough because the CSS, JavaScript, and images will be missing. One point of agreement among users on SuperUser is that you can pass specific flags to wget to save the page along with its required assets. 
+If you want to view the page offline, a single HTML file usually isn't enough because the CSS, JavaScript, and images will be missing. One point of agreement among users on SuperUser is that you can pass specific flags to wget to save the page along with its required assets.
 
 * Download just the HTML file:bash
-wget https://example.com
+
+Wget https://example.com
 ```
 * Download the page and all assets (images, CSS, JS) for offline viewing:bash
 wget -E -H -k -p https://example.com
 ```
 
-	* -p (--page-requisites): Downloads all images, CSS, and scripts needed to display the page.
-	* -k (--convert-links): Converts links so they point to your local downloaded files.
-	* -E (--adjust-extension): Ensures files are properly saved with .html extensions.
-	* -H (--span-hosts): Grabs assets even if they are hosted on a different domain or CDN.
-	
-Are you trying to download just a single page, or do you need to recursively clone an entire website? Let me know if the page requires a login or cookies!
+    * **-p (--page-requisites):** Downloads all images, CSS, and scripts needed to display the page.
+    * **-k (--convert-links):** Converts links so they point to your local downloaded files.
+    * **-E (--adjust-extension):** Ensures files are properly saved with .html extensions.
+    * **-H (--span-hosts):** Grabs assets even if they are hosted on a different domain or CDN.
 
 ---
 
 # install wget
 
-
-To install wget for Git Bash on Windows, you have to manually add the Windows binary to Git Bash's folder, because Git Bash doesn't include it by default. 
+To install wget for Git Bash on Windows, you have to manually add the Windows binary to Git Bash's folder, because Git Bash doesn't include it by default.
 
 ## Step 1: Download the wget Binary
 
 1. Go to the Eternally Bored Wget for Windows page (the standard, trusted source for Windows wget builds).
 2. Download the 64-bit binary (or 32-bit if you have an older 32-bit system). You can download either the .exe directly or the .zip.
-3. If you downloaded the .zip, extract it. If the executable is named something like wget64.exe, rename it to wget.exe. 
+3. **If you downloaded the .zip, extract it.** If the executable is named something like wget64.exe, rename it to wget.exe.
 
 ## Step 2: Move wget.exe to Git Bash's Bin Folder
 
-You need to drop this file into Git's executable directory so Git Bash can see it. 
+You need to drop this file into Git's executable directory so Git Bash can see it.
 
 1. Open your Windows File Explorer and navigate to your Git installation path. By default, it is usually located at:
 
@@ -114,14 +118,14 @@ C:\Program Files\Git\mingw64\bin\
 
 3. Windows will likely ask for Administrator permission—click Continue.
 
-Step 3: Verify the Installation
+## Step 3: Verify the Installation
 
 Close any active Git Bash windows and open a fresh one, then type:
 ```bash
 wget --version
 ```
-If configured correctly, it will output the version number of wget instead of a "command not found" error! 
+If configured correctly, it will output the version number of wget instead of a "command not found" error!
 
-💡 Quick Alternative: Just use curl
+## 💡 Quick Alternative: Just use curl
 
-If you don't want to deal with moving files around, remember that Git Bash comes with curl pre-installed. You can achieve almost identical results for downloading web pages or files using curl -O. 
+If you don't want to deal with moving files around, remember that Git Bash comes with curl pre-installed. You can achieve almost identical results for downloading web pages or files using curl -O.

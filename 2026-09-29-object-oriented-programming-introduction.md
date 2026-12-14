@@ -50,7 +50,7 @@ transfer()
 calculateInterest()
 ```
 
-and separate data:
+And separate data:
 
 ```text
 accountNumber
@@ -97,7 +97,7 @@ Class
 Car
 ```
 
-creates:
+Creates:
 
 ```text
 Car
@@ -228,7 +228,7 @@ The outside world cannot directly do:
 account.balance = -100000;
 ```
 
-because:
+Because:
 
 ```java
 private double balance;
@@ -287,7 +287,7 @@ List
  └── size()
 ```
 
-rather than its implementation.
+Rather than its implementation.
 
 This is extremely important in large software systems.
 
@@ -372,20 +372,20 @@ Animal a = new Dog();
 a.speak();
 ```
 
-prints:
+Prints:
 
 ```text
 Woof
 ```
 
-while:
+While:
 
 ```java
 Animal a = new Cat();
 a.speak();
 ```
 
-prints:
+Prints:
 
 ```text
 Meow
@@ -397,7 +397,7 @@ The variable has type:
 Animal
 ```
 
-but the actual object determines the implementation.
+But the actual object determines the implementation.
 
 This is **runtime polymorphism / dynamic dispatch**.
 
@@ -481,7 +481,7 @@ For example, instead of:
 BankService.calculateEverythingForAccount(...)
 ```
 
-you might design:
+You might design:
 
 ```text
 BankAccount
@@ -571,7 +571,7 @@ But imagine:
 100,000 functions
 ```
 
-with many shared variables and dependencies.
+With many shared variables and dependencies.
 
 It becomes difficult to understand:
 
@@ -867,7 +867,7 @@ So when you eventually study Spring's:
 @Bean
 ```
 
-you are seeing a framework built around a large **object graph**.
+You are seeing a framework built around a large **object graph**.
 
 Spring's Dependency Injection essentially manages how these objects are created and connected.
 
@@ -893,7 +893,7 @@ Object
 └── behavior
 ```
 
-with:
+With:
 
 ```text
 encapsulation

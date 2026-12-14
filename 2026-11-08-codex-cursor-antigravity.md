@@ -1,6 +1,6 @@
 # How to Install and Use OpenAI Codex on Ubuntu
 
-**Codex** is an AI coding agent developed by [OpenAI](https://openai.com?utm_source=chatgpt.com). It can help you write, understand, debug, test, and modify code.
+**Codex** is an AI coding agent developed by [OpenAI](https://openai.com). It can help you write, understand, debug, test, and modify code.
 
 Unlike a traditional code editor, Codex can work directly with your project files, execute terminal commands, and help complete programming tasks.
 
@@ -193,7 +193,7 @@ code .
 
 You can now ask Codex to explain, modify, and debug code while working inside VS Code.
 
-The CLI and IDE extension can share Codex configuration, including configured MCP servers. [OpenAI Developers](https://developers.openai.com/learn/docs-mcp?utm_source=chatgpt.com)
+The CLI and IDE extension can share Codex configuration, including configured MCP servers. [OpenAI Developers](https://developers.openai.com/learn/docs-mcp)
 
 ---
 
@@ -225,7 +225,7 @@ This approach does not require an additional IDE plugin.
 
 Codex also has integrations for JetBrains IDEs, including IntelliJ IDEA. Check the available integration and setup instructions for your installed IDE version.
 
-[Codex documentation and JetBrains tutorials](https://developers.openai.com/learn/codex?utm_source=chatgpt.com)
+[Codex documentation and JetBrains tutorials](https://developers.openai.com/learn/codex)
 
 For your current workflow, I recommend starting with **IntelliJ IDEA + Codex CLI**.
 
@@ -248,7 +248,7 @@ For example, you can ask Codex to examine a project without opening an interacti
 codex exec "Explain the architecture of this project."
 ```
 
-Codex also supports more advanced workflows, including automated code review and iterative testing. [OpenAI Developers](https://developers.openai.com/cookbook/examples/codex/secure_quality_gitlab?utm_source=chatgpt.com)
+Codex also supports more advanced workflows, including automated code review and iterative testing. [OpenAI Developers](https://developers.openai.com/cookbook/examples/codex/secure_quality_gitlab)
 
 ---
 
@@ -268,7 +268,7 @@ Verify:
 codex --version
 ```
 
-This is the installation and update command used in OpenAI's official Codex examples. [OpenAI Developers](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex?utm_source=chatgpt.com)
+This is the installation and update command used in OpenAI's official Codex examples. [OpenAI Developers](https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex)
 
 ---
 
@@ -360,9 +360,7 @@ codex
 
 **My recommendation:** Begin by asking Codex to explain your existing Java project rather than immediately generating an entire application. This helps you learn Spring Boot architecture while gradually becoming comfortable with AI-assisted development.
 
-For more advanced usage, refer to the [official Codex documentation](https://developers.openai.com/codex?utm_source=chatgpt.com).
-
-
+For more advanced usage, refer to the [official Codex documentation](https://developers.openai.com/codex).
 
 ---
 
@@ -407,7 +405,7 @@ For Java backend development, you can use Cursor alongside IntelliJ IDEA rather 
 
 Cursor officially provides Linux `.deb`, RPM, and AppImage packages. It also offers an APT repository for Ubuntu and Debian.
 
-**I recommend the APT installation**, because it integrates with Ubuntu's package manager and makes updating easier. [Cursor](https://prod.cursor.com/docs/get-started/quickstart?utm_source=chatgpt.com)
+**I recommend the APT installation**, because it integrates with Ubuntu's package manager and makes updating easier. [Cursor](https://prod.cursor.com/docs/get-started/quickstart)
 
 ### Step 1: Install prerequisites
 
@@ -462,7 +460,7 @@ If you prefer not to add another APT repository, download Cursor's `.deb` packag
 
 Visit the official download page:
 
-[Download Cursor for Linux](https://cursor.com/en-US/download?utm_source=chatgpt.com)
+[Download Cursor for Linux](https://cursor.com/en-US/download)
 
 Choose **Linux .deb (x64)** for a typical Intel or AMD Ubuntu computer.
 
@@ -573,7 +571,7 @@ cd ~/JavaProjects/student-management
 cursor .
 ```
 
-The `cursor .` command opens the current directory in Cursor, provided its shell command is installed and available in your PATH.
+The `cursor.` command opens the current directory in Cursor, provided its shell command is installed and available in your PATH.
 
 You should see your project files:
 
@@ -624,7 +622,7 @@ Then enter:
 
 > Plan the implementation of a physical DVD rental website using Spring Boot, MySQL, and Hibernate. Identify the required database tables, REST endpoints, services, and business rules. Do not write code yet.
 
-Cursor can examine your project, prepare an implementation plan, and wait for your approval before proceeding. [Cursor](https://prod.cursor.com/docs/get-started/quickstart?utm_source=chatgpt.com)
+Cursor can examine your project, prepare an implementation plan, and wait for your approval before proceeding. [Cursor](https://prod.cursor.com/docs/get-started/quickstart)
 
 ### Feature D: Debug errors
 
@@ -694,7 +692,7 @@ agent --version
 agent
 ```
 
-The current official documentation uses the command **`agent`** for Cursor CLI. [Cursor](https://prod.cursor.com/docs/cli/installation?utm_source=chatgpt.com)
+The current official documentation uses the command **`agent`** for Cursor CLI. [Cursor](https://prod.cursor.com/docs/cli/installation)
 
 ### Step 5: Use Cursor Agent in your project
 
@@ -726,7 +724,7 @@ agent "Explain the structure of this Spring Boot project"
 | `agent resume` | Resume a previous session |
 | `agent update` | Update Cursor CLI |
 
-These commands are documented in the [Cursor CLI documentation](https://prod.cursor.com/docs/cli/overview?utm_source=chatgpt.com).
+These commands are documented in the [Cursor CLI documentation](https://prod.cursor.com/docs/cli/overview).
 
 ---
 
@@ -831,10 +829,10 @@ agent
 
 ### Official resources
 
-- [Cursor official website](https://cursor.com?utm_source=chatgpt.com)
-- [Cursor download page](https://cursor.com/en-US/download?utm_source=chatgpt.com)
-- [Cursor getting-started guide](https://prod.cursor.com/docs/get-started/quickstart?utm_source=chatgpt.com)
-- [Cursor CLI installation guide](https://prod.cursor.com/docs/cli/installation?utm_source=chatgpt.com)
+- [Cursor official website](https://cursor.com)
+- [Cursor download page](https://cursor.com/en-US/download)
+- [Cursor getting-started guide](https://prod.cursor.com/docs/get-started/quickstart)
+- [Cursor CLI installation guide](https://prod.cursor.com/docs/cli/installation)
 
 **My recommendation:** For your Java backend learning, keep **IntelliJ IDEA** as your primary Java IDE and try **Cursor GUI** for AI-assisted feature development. If you prefer the terminal workflow of Claude Code and Codex, install **Cursor CLI** as well.
 
@@ -842,7 +840,7 @@ agent
 
 # How to Install and Use Google Antigravity on Ubuntu
 
-**Google Antigravity** is an AI-powered development environment from [Google](https://www.google.com?utm_source=chatgpt.com). It is designed to help developers build, debug, test, and maintain software with AI coding agents.
+**Google Antigravity** is an AI-powered development environment from [Google](https://www.google.com). It is designed to help developers build, debug, test, and maintain software with AI coding agents.
 
 Since you have been exploring **OpenAI Codex, Claude Code, and Gemini**, Antigravity is another tool worth trying.
 
@@ -902,7 +900,7 @@ Google currently provides several ways to use Antigravity on Ubuntu.
 | Antigravity IDE | Standalone graphical development environment | GUI development |
 | IDE extension | Integration with VS Code or IntelliJ IDEA | Existing IDE users |
 
-All these options support Linux. Google's current documentation lists Ubuntu 20.04 and newer among supported systems. [Google Antigravity](https://antigravity.google/docs/getting-started?tab=cli\&utm_source=chatgpt.com)
+All these options support Linux. Google's current documentation lists Ubuntu 20.04 and newer among supported systems. [Google Antigravity](https://antigravity.google/docs/getting-started?tab=cli\)
 
 **For your development environment, I recommend starting with Antigravity CLI.** It is straightforward to install and can work alongside IntelliJ IDEA.
 
@@ -935,7 +933,7 @@ The default installation location is:
 ~/.local/bin/agy
 ```
 
-Unlike Gemini CLI, **Antigravity CLI does not require Node.js or npm**. [Google Antigravity](https://antigravity.google/docs/cli/install?authuser=01\&utm_source=chatgpt.com)
+Unlike Gemini CLI, **Antigravity CLI does not require Node.js or npm**. [Google Antigravity](https://antigravity.google/docs/cli/install?authuser=01\)
 
 ### Step 3: Configure PATH if necessary
 
@@ -977,7 +975,7 @@ You may be asked to configure your terminal appearance, rendering mode, and work
 
 Official guide:
 
-[Google Antigravity CLI installation](https://antigravity.google/docs/cli/install?authuser=01&utm_source=chatgpt.com)
+[Google Antigravity CLI installation](https://antigravity.google/docs/cli/install?authuser=01)
 
 ---
 
@@ -989,7 +987,7 @@ If you prefer a graphical interface, download the Linux application.
 
 Visit:
 
-[Google Antigravity Downloads](https://antigravity.google/download?utm_source=chatgpt.com)
+[Google Antigravity Downloads](https://antigravity.google/download)
 
 Choose the Linux x64 version for a typical Intel or AMD Ubuntu computer.
 
@@ -1012,7 +1010,7 @@ From the extracted directory containing the executable:
 ./Antigravity
 ```
 
-The official Linux instructions use this archive-based installation method. [Google Antigravity](https://antigravity.google/docs/getting-started?tab=cli\&utm_source=chatgpt.com)
+The official Linux instructions use this archive-based installation method. [Google Antigravity](https://antigravity.google/docs/getting-started?tab=cli\)
 
 ### Step 4: Sign in
 
@@ -1040,7 +1038,7 @@ Search for **Google Antigravity** and install the official extension.
 
 Follow the authentication instructions.
 
-The official extension requires VS Code 1.90 or later. [Google Antigravity](https://antigravity.google/docs/getting-started?tab=cli\&utm_source=chatgpt.com)
+The official extension requires VS Code 1.90 or later. [Google Antigravity](https://antigravity.google/docs/getting-started?tab=cli\)
 
 ---
 
@@ -1058,7 +1056,7 @@ For a supported IntelliJ IDEA version:
 4. Select Install.
 5. Complete authentication.
 
-Google's current documentation specifies IntelliJ-based IDE version 2026.2.1 or later. [Google Antigravity](https://antigravity.google/docs/getting-started?tab=cli\&utm_source=chatgpt.com)
+Google's current documentation specifies IntelliJ-based IDE version 2026.2.1 or later. [Google Antigravity](https://antigravity.google/docs/getting-started?tab=cli\)
 
 If your installed IntelliJ IDEA version is older, you can still use Antigravity CLI in IntelliJ's integrated terminal.
 
@@ -1191,4 +1189,4 @@ agy
 
 **One important distinction:** If you want an AI agent similar to Codex CLI or Claude Code, choose **Antigravity CLI**. If you want a complete graphical development environment, choose **Antigravity IDE**.
 
-For further instructions, see [Google's official Antigravity getting-started guide](https://antigravity.google/docs/getting-started?tab=cli&utm_source=chatgpt.com).
+For further instructions, see [Google's official Antigravity getting-started guide](https://antigravity.google/docs/getting-started?tab=cli).

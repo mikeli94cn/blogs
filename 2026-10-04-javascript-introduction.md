@@ -224,7 +224,7 @@ let
 const
 ```
 
-and historically:
+And historically:
 
 ```javascript
 var
@@ -275,7 +275,7 @@ const add = (a, b) => {
 };
 ```
 
-or:
+Or:
 
 ```javascript
 const add = (a, b) => a + b;
@@ -618,7 +618,7 @@ Understanding:
 * microtask queue
 * promises
 
-is essential for becoming strong in JavaScript.
+Is essential for becoming strong in JavaScript.
 
 ---
 

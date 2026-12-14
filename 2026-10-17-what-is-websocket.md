@@ -5,6 +5,7 @@
 The key idea is:
 
 > **HTTP:** client asks → server responds
+
 > **WebSocket:** client and server can send messages to each other at any time
 
 It is especially useful for applications where the server needs to **push information to the client immediately**.
@@ -107,7 +108,7 @@ Client  →  Server
 Client  ←  Server
 ```
 
-can happen simultaneously.
+Can happen simultaneously.
 
 This is different from the normal request/response model of HTTP.
 
@@ -159,7 +160,7 @@ WebSocket has its own URL schemes:
 ws://example.com/chat
 ```
 
-and:
+And:
 
 ```text
 wss://example.com/chat
@@ -185,7 +186,7 @@ In production, you normally use:
 wss://
 ```
 
-because it encrypts the communication.
+Because it encrypts the communication.
 
 ---
 
@@ -479,7 +480,7 @@ Then:
 socket.send(...)
 ```
 
-sends a message.
+Sends a message.
 
 And:
 
@@ -487,7 +488,7 @@ And:
 socket.onmessage
 ```
 
-receives messages.
+Receives messages.
 
 ---
 
@@ -593,7 +594,7 @@ REST API
 WebSocket
 ```
 
-in the same application.
+In the same application.
 
 For example:
 

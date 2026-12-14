@@ -26,12 +26,12 @@ sudo apt update && sudo apt install copyq
 ```
 2. Open CopyQ from your Applications menu to start the background service.
 3. To map it to Win + V:
-	* Open Ubuntu's Settings > Keyboard > View and Customize Shortcuts.
-	* Scroll down and click Custom Shortcuts, then click the + icon.
-	* Set the Name to CopyQ and the Command to copyq toggle.
-	* Set the Shortcut by pressing Super + V (the Windows key + V). 
+    * Open Ubuntu's Settings > Keyboard > View and Customize Shortcuts.
+    * Scroll down and click Custom Shortcuts, then click the + icon.
+    * Set the Name to CopyQ and the Command to copyq toggle.
+    * Set the Shortcut by pressing Super + V (the Windows key + V).
 
-Option 3: Pano (Modern Visual Style)
+## Option 3: Pano (Modern Visual Style)
 
 If you prefer a highly aesthetic, modern UI that pops up from the bottom of your screen with colored preview blocks for links, images, and text, you can look into the Pano GNOME extension via the Extension Manager app.
 

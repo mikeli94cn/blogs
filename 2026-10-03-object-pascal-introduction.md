@@ -94,7 +94,7 @@ Pascal
 procedures + records
 ```
 
-toward:
+Toward:
 
 ```text
 Object Pascal
@@ -233,7 +233,7 @@ account.Deposit(100);
 writeln(account.GetBalance);
 ```
 
-rather than directly modifying:
+Rather than directly modifying:
 
 ```pascal
 account.balance := -1000;
@@ -365,14 +365,14 @@ Although it looks like a simple field:
 person.Name
 ```
 
-it can actually call:
+It can actually call:
 
 ```text
 GetName()
 SetName()
 ```
 
-internally.
+Internally.
 
 This became extremely useful for GUI components.
 
@@ -569,7 +569,7 @@ Therefore, saying:
 
 > "Delphi is Object Pascal"
 
-is approximately understandable, but technically incomplete.
+Is approximately understandable, but technically incomplete.
 
 A better statement is:
 
@@ -602,7 +602,7 @@ Object Pascal
 Delphi
 ```
 
-This is why Object Pascal should not be viewed simply as "Pascal with classes."
+## This is why Object Pascal should not be viewed simply as "Pascal with classes."
 
 It evolved into a much larger programming ecosystem.
 

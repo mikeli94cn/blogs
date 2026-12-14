@@ -55,7 +55,7 @@ algebraic data types
 type inference
 ```
 
-but it also supports:
+But it also supports:
 
 ```text
 objects
@@ -117,7 +117,7 @@ The keyword:
 let
 ```
 
-is one of the most important things in F#.
+Is one of the most important things in F#.
 
 For example:
 
@@ -133,7 +133,7 @@ You can think of it roughly as:
 let name = ...
 ```
 
-meaning:
+Meaning:
 
 > Bind the name `name` to this value.
 
@@ -176,7 +176,7 @@ let square x =
     x * x
 ```
 
-without saying:
+Without saying:
 
 ```text
 int -> int
@@ -240,7 +240,7 @@ Then:
 apply square 5
 ```
 
-gives:
+Gives:
 
 ```text
 25
@@ -258,7 +258,7 @@ F# uses:
 fun x -> x * 2
 ```
 
-for an anonymous function.
+For an anonymous function.
 
 For example:
 
@@ -326,7 +326,7 @@ filter
 reduce/fold
 ```
 
-that you've already seen in Clojure and Haskell.
+That you've already seen in Clojure and Haskell.
 
 ---
 
@@ -345,7 +345,7 @@ List.map (fun x -> x * 2)
     (List.filter (fun x -> x % 2 = 0) numbers)
 ```
 
-you can write:
+You can write:
 
 ```fsharp
 numbers
@@ -387,7 +387,7 @@ Then:
 describe 0
 ```
 
-returns:
+Returns:
 
 ```text
 "zero"
@@ -509,13 +509,13 @@ F# has:
 Option<'T>
 ```
 
-which represents:
+Which represents:
 
 ```text
 Some value
 ```
 
-or:
+Or:
 
 ```text
 None
@@ -551,7 +551,7 @@ Some(value)
 None
 ```
 
-with Java:
+With Java:
 
 ```text
 Optional<T>
@@ -572,13 +572,13 @@ F# also has an extremely useful:
 Result<'T, 'Error>
 ```
 
-which represents either:
+Which represents either:
 
 ```text
 Ok value
 ```
 
-or:
+Or:
 
 ```text
 Error error
@@ -754,7 +754,7 @@ You can use:
 * GUI frameworks
 * cloud SDKs
 
-and many other .NET libraries.
+And many other .NET libraries.
 
 ---
 
@@ -846,7 +846,7 @@ F#
 practical ML + .NET
 ```
 
-while:
+While:
 
 ```text
 Haskell
@@ -1008,7 +1008,7 @@ Payment
     paypalEmail = ?
 ```
 
-where many combinations are invalid, F# lets you model:
+Where many combinations are invalid, F# lets you model:
 
 ```text
 Payment
@@ -1028,7 +1028,7 @@ This idea appears throughout:
 * Rust
 * modern typed programming
 
-and is increasingly visible in Java through:
+And is increasingly visible in Java through:
 
 * records
 * sealed classes/interfaces

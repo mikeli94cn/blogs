@@ -73,7 +73,7 @@ Pascal
 Object Pascal
 ```
 
-extension that immediately became the standard direction of the language.
+Extension that immediately became the standard direction of the language.
 
 ---
 

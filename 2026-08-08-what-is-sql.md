@@ -289,7 +289,7 @@ UPDATE students
 SET major = 'Computer Science';
 ```
 
-because it changes **every row**.
+Because it changes **every row**.
 
 ---
 
@@ -308,7 +308,7 @@ Again, this is dangerous:
 DELETE FROM students;
 ```
 
-because it deletes all rows.
+Because it deletes all rows.
 
 A good SQL developer learns to be extremely careful with:
 
@@ -317,7 +317,7 @@ UPDATE
 DELETE
 ```
 
-and their `WHERE` clauses.
+And their `WHERE` clauses.
 
 ---
 
@@ -445,7 +445,7 @@ students
 └────┴─────────┘
 ```
 
-and:
+And:
 
 ```text
 courses
@@ -529,7 +529,7 @@ Suppose:
 students
 ```
 
-contains:
+Contains:
 
 ```text
 id    name
@@ -537,13 +537,13 @@ id    name
 2     Bob
 ```
 
-and:
+And:
 
 ```text
 enrollments
 ```
 
-contains:
+Contains:
 
 ```text
 student_id    course
@@ -703,7 +703,7 @@ SELECT AVG(age)
 FROM students;
 ```
 
-or:
+Or:
 
 ```sql
 SELECT major, COUNT(*)
@@ -779,7 +779,7 @@ You describe:
 
 > **what you want**
 
-rather than precisely specifying:
+Rather than precisely specifying:
 
 > **how the database should obtain it.**
 
@@ -822,7 +822,7 @@ Database engine
 Result
 ```
 
-This is one of the reasons SQL is more than just "a language for tables."
+## This is one of the reasons SQL is more than just "a language for tables."
 
 ---
 
@@ -861,7 +861,7 @@ FROM students
 WHERE name = 'Alice';
 ```
 
-may be able to use the index.
+May be able to use the index.
 
 But indexes aren't free.
 
@@ -1074,7 +1074,7 @@ You may eventually see:
 studentRepository.findById(id);
 ```
 
-instead of writing:
+Instead of writing:
 
 ```sql
 SELECT *
@@ -1150,7 +1150,7 @@ wide-column
 graph
 ```
 
-Neither is universally "better."
+## Neither is universally "better."
 
 ---
 

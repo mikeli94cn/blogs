@@ -78,7 +78,7 @@ struct Student {
 };
 ```
 
-and functions:
+And functions:
 
 ```c
 void print_student(struct Student *s);
@@ -335,7 +335,7 @@ This is similar to Java:
 class Dog extends Animal
 ```
 
-but the syntax is different.
+But the syntax is different.
 
 ---
 
@@ -504,7 +504,7 @@ int max(int a, int b);
 double max(double a, double b);
 ```
 
-you can write:
+You can write:
 
 ```cpp
 template <typename T>
@@ -599,13 +599,13 @@ std::string name = "Mike";
 std::cout << name << '\n';
 ```
 
-or:
+Or:
 
 ```cpp
 std::vector<int> values{1, 2, 3, 4, 5};
 ```
 
-or:
+Or:
 
 ```cpp
 std::unique_ptr<Student> student =
@@ -626,7 +626,7 @@ Student* s = new Student();
 delete s;
 ```
 
-you can use:
+You can use:
 
 ```cpp
 auto s = std::make_unique<Student>();
@@ -673,7 +673,7 @@ For example:
 Student s;
 ```
 
-versus:
+Versus:
 
 ```cpp
 auto s = std::make_unique<Student>();
@@ -701,7 +701,7 @@ This resembles Java:
 (a, b) -> a + b
 ```
 
-and JavaScript:
+And JavaScript:
 
 ```javascript
 (a, b) => a + b
@@ -807,7 +807,7 @@ allocation
 concurrency
 ```
 
-while still providing high-level abstractions.
+While still providing high-level abstractions.
 
 ---
 

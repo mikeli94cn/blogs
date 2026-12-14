@@ -19,29 +19,29 @@ With virtualization, you can divide the computer's resources among several virtu
 
 **Physical computer**
 
-CPU · RAM · SSD · Network
+## CPU · RAM · SSD · Network
 
 **Hypervisor**
 
-Allocates and manages hardware resources
+## Allocates and manages hardware resources
 
 **VM 1**
 
-Ubuntu
+## Ubuntu
 
-Applications
+## Applications
 
 **VM 2**
 
-Debian
+## Debian
 
-Applications
+## Applications
 
 **VM 3**
 
-Windows
+## Windows
 
-Applications
+## Applications
 
 Conceptual illustration: several operating systems share one physical computer.
 
@@ -55,8 +55,6 @@ A **hypervisor**, also called a virtual machine monitor (VMM), is the software l
 
 There are two main types.
 
-
-
 **Type 1 — Bare-metal hypervisor**
 
 Runs directly on the physical hardware, without a general-purpose host operating system underneath it.
@@ -66,8 +64,6 @@ Examples: VMware ESXi, Microsoft Hyper-V, and Xen\.
 Common in enterprise servers, data centers, and cloud infrastructure.
 
 ---
-
-
 
 **Type 2 — Hosted hypervisor**
 
@@ -92,8 +88,6 @@ The distinction is useful, although some platforms blur the line between these c
 
 Virtualization is broader than running multiple operating systems. It can be applied to several layers of a computer system.
 
-
-
 **1\. Hardware virtualization**
 
 Simulates a computer's hardware so that a complete guest operating system can run.
@@ -101,8 +95,6 @@ Simulates a computer's hardware so that a complete guest operating system can ru
 Example: running Debian inside Windows using VirtualBox.
 
 ---
-
-
 
 **2\. Operating-system-level virtualization**
 
@@ -112,8 +104,6 @@ Example: Docker containers.
 
 ---
 
-
-
 **3\. Network virtualization**
 
 Creates logical networks, switches, routers, and isolated network segments using software.
@@ -121,8 +111,6 @@ Creates logical networks, switches, routers, and isolated network segments using
 Example: virtual networks in cloud platforms.
 
 ---
-
-
 
 **4\. Storage virtualization**
 
@@ -138,13 +126,13 @@ This is one of the most important distinctions in modern backend development and
 
 ## Virtual machines
 
-Applications
+## Applications
 
-Guest OS A
+## Guest OS A
 
-Guest OS B
+## Guest OS B
 
-Hypervisor
+## Hypervisor
 
 Each VM has its own guest OS kernel.
 
@@ -152,13 +140,13 @@ Each VM has its own guest OS kernel.
 
 ## Containers
 
-Application A · Application B
+## Application A · Application B
 
-Container A
+## Container A
 
-Container B
+## Container B
 
-Shared host kernel
+## Shared host kernel
 
 Containers isolate processes without each running a separate guest OS kernel.
 
@@ -229,19 +217,13 @@ VMs, containers, orchestration, specialized accelerators, and hardware-assisted 
 
 Since you're learning Linux and Java backend development, I recommend this progression.
 
-
-
 **Step 1 — Run a virtual machine**
 
 Install VirtualBox on a supported desktop OS and install Debian or Ubuntu inside it. Learn virtual CPUs, RAM allocation, virtual disks, network modes, and snapshots.
 
-
-
 **Step 2 — Learn Docker**
 
 Run a container, inspect its logs, map a port, mount a volume, and build an image for a Java application.
-
-
 
 **Step 3 — Learn cloud infrastructure**
 

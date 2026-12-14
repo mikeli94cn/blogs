@@ -1,5 +1,7 @@
-with chatgpt
+## With chatgpt
+
 # what is client-side programming?
+
 **Client-side programming** is programming in which the code runs on the **client device**, usually inside a web browser, rather than on the server.
 
 For the Web, the client is usually:
@@ -416,6 +418,7 @@ HTTP
 So **client-side + server-side + HTTP** together form the basic architecture of a Web application.
 
 # what is the underlying principle of client-side programming?
+
 The deepest principle of **client-side programming** is:
 
 > **Move computation and state management to the user's machine, react to user events, update the local interface, and communicate with remote services when local computation is not enough.**
@@ -644,7 +647,7 @@ When you visit:
 https://example.com
 ```
 
-the browser doesn't simply display text.
+The browser doesn't simply display text.
 
 It performs something more like:
 
@@ -698,7 +701,7 @@ For:
 </body>
 ```
 
-you can conceptually imagine:
+You can conceptually imagine:
 
 ```text
 Document
@@ -1081,6 +1084,7 @@ Server    →  computation + shared data + business rules
 ```
 
 # how to learn client-side programming systematically?
+
 Yes. Since you've been approaching the Internet → Web → server-side/client-side chain from the **underlying principles**, I recommend learning client-side programming from the browser's foundations upward—not starting with React or another framework.
 
 A good progression is:
@@ -1224,13 +1228,13 @@ For example, prefer:
 <button>Submit</button>
 ```
 
-over:
+Over:
 
 ```html
 <div>Submit</div>
 ```
 
-because a button has semantic meaning and built-in browser behavior.
+Because a button has semantic meaning and built-in browser behavior.
 
 ---
 
@@ -1290,7 +1294,7 @@ The **box model**, **Flexbox**, and **Grid** deserve particularly careful study.
 
 Since you already have substantial Java experience, JavaScript syntax should be relatively easy.
 
-But don't treat JavaScript as "Java with different syntax."
+## But don't treat JavaScript as "Java with different syntax."
 
 Learn its actual programming model.
 
@@ -1721,7 +1725,7 @@ document.querySelector(...)
 element.textContent = ...
 ```
 
-you describe what the UI should look like for a given state.
+You describe what the UI should look like for a given state.
 
 Conceptually:
 
@@ -1802,7 +1806,7 @@ For example:
 localStorage.setItem("theme", "dark");
 ```
 
-or:
+Or:
 
 ```javascript
 const socket = new WebSocket("wss://example.com");
@@ -1839,13 +1843,13 @@ For example:
 https://example.com
 ```
 
-and:
+And:
 
 ```text
 https://evil.com
 ```
 
-are different origins.
+Are different origins.
 
 Browsers deliberately restrict what one origin can do with another.
 
@@ -1987,7 +1991,7 @@ Build something like:
 Book Management System
 ```
 
-with:
+With:
 
 ```text
 Login
@@ -2090,7 +2094,7 @@ Vite
 some UI library
 ```
 
-without understanding the browser.
+Without understanding the browser.
 
 That produces **framework knowledge without Web knowledge**.
 

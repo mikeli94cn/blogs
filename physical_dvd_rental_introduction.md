@@ -10,39 +10,39 @@ This approach will help you learn how modern Java web applications are designed,
 
 A mature website typically uses a layered architecture, separating the user interface, business logic, and database.
 
-Frontend — Presentation Layer
+## Frontend — Presentation Layer
 
-React + TypeScript + HTML + CSS
+## React + TypeScript + HTML + CSS
 
-Customer website / Admin dashboard
+## Customer website / Admin dashboard
 
-HTTPS / REST API / JSON
+## HTTPS / REST API / JSON
 
-Java Backend — Spring Boot
+## Java Backend — Spring Boot
 
-Controller Layer
+## Controller Layer
 
-REST endpoints, input validation, HTTP responses
+## REST endpoints, input validation, HTTP responses
 
-Service Layer
+## Service Layer
 
-Rental rules, transactions, business workflows
+## Rental rules, transactions, business workflows
 
-Repository Layer
+## Repository Layer
 
-Spring Data JPA + Hibernate
+## Spring Data JPA + Hibernate
 
-MySQL
+## MySQL
 
-Persistent data
+## Persistent data
 
-Redis
+## Redis
 
-Cache / sessions
+## Cache / sessions
 
-Object storage
+## Object storage
 
-DVD cover images
+## DVD cover images
 
 Recommended logical architecture. Redis and object storage can be introduced later.
 
@@ -73,25 +73,25 @@ Before writing Java code, we should define the business requirements.
 
 [Things Everyone Who Used to Go to Blockbuster Will Remember - Business Insider](https://images.openai.com/static-rsc-4/NhVRr0F__WZomKV1jwNZuYqYuEjzCAe1Tee4ACG9IcMlOadiCy8gvc6H2oqTv0gftKuT3nYnKnJE3B9qDcbZ818CY4w6ncPKmnrN7bDarUhB_5zuxLqBfSm1X4NOtIJqwOvWKNqPs-cKvjkKDVbD91WISSRdkEsKVr-Mz8bPuuw?purpose=inline)
 
-Movie catalog
+## Movie catalog
 
 Customers browse movies, search by title, filter by genre, and view descriptions, actors, release dates, and rental prices.
 
 [XXL-Videothek schließt: Sie ist eine der letzten ihrer Art in NRW](https://images.openai.com/static-rsc-4/CCN3r2CujLWmWo-pfUaw65vzAilUuxiFPOrfjKfAkoBS1ceshk1Y7HzwIlQQmH7_lA5mBOKdIzTIbQIer7U53z-AzPhKZ6mWajrxVI_MtZDMuHv_92X9VIiakUqy1if80xTgLh2qhkHFhhzYI_rv2btvZnd8arUmvG-xo9ruHS4?purpose=inline)
 
-Rental and inventory management
+## Rental and inventory management
 
 Track physical DVD copies, availability, rental periods, due dates, returns, and overdue fees.
 
-[Online Payment Systems and Credit Card Processing  | Global Payments](https://images.openai.com/static-rsc-4/DVmlPX2RALMOezqfSK-JY-YuFr3MF_dB92PUfOoMJEXx4RpMWQ0Yaf0xaRQbQDCgErusmGNiA4dxUMA4Hnm6NxlKxsDnWnKk5jhCwGGUVbbbFhsYIfWi_Q1pCd3CAyt2KlTEHKoZ0_RoNMdquBSRdyh9_hEUiviTNvOxQM_rUYg?purpose=inline)
+[Online Payment Systems and Credit Card Processing | Global Payments](https://images.openai.com/static-rsc-4/DVmlPX2RALMOezqfSK-JY-YuFr3MF_dB92PUfOoMJEXx4RpMWQ0Yaf0xaRQbQDCgErusmGNiA4dxUMA4Hnm6NxlKxsDnWnKk5jhCwGGUVbbbFhsYIfWi_Q1pCd3CAyt2KlTEHKoZ0_RoNMdquBSRdyh9_hEUiviTNvOxQM_rUYg?purpose=inline)
 
-Orders and payments
+## Orders and payments
 
 Customers place rental orders, view charges, pay through a payment provider, and track order status.
 
 [Ruim de helft logistiek medewerkers wil liever een andere baan](https://images.openai.com/static-rsc-4/gbzPzxiVe_2aUqSLV2XBYxBWhJ3GCqaAuqpg3fW961CzJJB8ESlHWOOzIkHNoBIV4XZJY-gC1_k2_B3kl6eMtARap7VN0HVe57v_SMIi2TBVzwDYq7amsiEyLPOiasA-qhZN8dWMdHCjgUIM-pSF3oppVReLVbkhDVXgq40DETM?purpose=inline)
 
-Administration
+## Administration
 
 Staff manage movies, DVD copies, customers, rental records, returns, payments, and operational reports.
 
@@ -148,13 +148,9 @@ Within each business module, you still use the familiar Controller → Service �
 
 For example, the `rental` module owns rental-related logic and data. The `catalog` module owns movie information.
 
-This arrangement is compatible with the principles promoted by Spring Modulith, which can help verify module boundaries and detect unwanted dependencies. You do not need to install Spring Modulith immediately.&#x20;
+This arrangement is compatible with the principles promoted by Spring Modulith, which can help verify module boundaries and detect unwanted dependencies. You do not need to install Spring Modulith immediately.
 
 [image](https://www.google.com/s2/favicons?domain=https://spring.io\&sz=32)
-
-Spring+1
-
-
 
 ## 4. Database design
 
@@ -214,18 +210,23 @@ This is one of the most important business workflows to understand.
 1. Customer selects a movie
 
    React sends a rental request to Spring Boot.
+
 2. RentalController validates the request
 
    Spring MVC receives JSON and checks the input.
+
 3. RentalService applies business rules
 
    Check customer eligibility, inventory availability, and rental limits.
+
 4. Inventory allocation
 
    Reserve an available physical copy using transaction-safe database operations.
+
 5. RentalRepository persists the transaction
 
    Save the rental and associated items in MySQL.
+
 6. Backend returns the result
 
    React displays the rental confirmation or payment instructions.
@@ -286,25 +287,25 @@ You may have heard that large companies use microservices. But microservices are
 | Modular monolith             | Clear business boundaries, simpler deployment | Requires discipline to maintain module boundaries            |
 | Microservices                | Independent deployment and scaling            | Distributed transactions, networking, operational complexity |
 
-Recommended evolution
+## Recommended evolution
 
-Phase 1
+## Phase 1
 
-Layered Spring Boot
+## Layered Spring Boot
 
-Learn fundamentals
+## Learn fundamentals
 
-Phase 2
+## Phase 2
 
-Modular monolith
+## Modular monolith
 
-Professional structure
+## Professional structure
 
-Phase 3
+## Phase 3
 
-Microservices
+## Microservices
 
-Only when justified
+## Only when justified
 
 For your DVD website, use one Spring Boot backend application with clearly separated modules. This teaches many of the same design principles needed for larger systems without adding unnecessary infrastructure.
 
@@ -312,29 +313,29 @@ For your DVD website, use one Spring Boot backend application with clearly separ
 
 You can deploy this application on a Linux server using Docker Compose.
 
-Internet / Browser
+## Internet / Browser
 
-HTTPS :443
+## HTTPS:443
 
-Nginx
+## Nginx
 
-TLS termination / reverse proxy / static files
+## TLS termination / reverse proxy / static files
 
-React frontend
+## React frontend
 
-Static web assets
+## Static web assets
 
-Spring Boot
+## Spring Boot
 
-Internal port 8080
+## Internal port 8080
 
-MySQL
+## MySQL
 
-Private Docker network / persistent volume
+## Private Docker network / persistent volume
 
 Simplified Docker Compose deployment. The browser calls the backend through Nginx, and MySQL is not publicly exposed.
 
-Since you have already worked with Docker Compose, WordPress, and MySQL on Linux, you can reuse those deployment concepts for your Java application.&#x20;
+Since you have already worked with Docker Compose, WordPress, and MySQL on Linux, you can reuse those deployment concepts for your Java application.
 
 For production readiness, also consider HTTPS, database backups, secrets management, application logs, health checks, dependency updates, monitoring, and automated tests.
 
@@ -342,51 +343,51 @@ For production readiness, also consider HTTPS, database backups, secrets managem
 
 I suggest implementing this website in six stages, gradually increasing its complexity.
 
-Phase 1
+## Phase 1
 
-Core Java backend
+## Core Java backend
 
-Spring Boot, MySQL, JPA, CRUD
+## Spring Boot, MySQL, JPA, CRUD
 
 Create movie entities and repositories · Implement movie CRUD REST APIs · Test with Postman or Swagger UI
 
-Phase 2
+## Phase 2
 
-Customer management
+## Customer management
 
-Authentication and authorization
+## Authentication and authorization
 
 Registration and login · Password hashing with Spring Security · Customer and admin roles
 
-Phase 3
+## Phase 3
 
-Rental business
+## Rental business
 
-Core application logic
+## Core application logic
 
 Physical DVD inventory · Rental and return workflows · Transactions and concurrency tests
 
-Phase 4
+## Phase 4
 
-Frontend integration
+## Frontend integration
 
-React and TypeScript
+## React and TypeScript
 
 Movie catalog and search · Customer account pages · Rental history and admin dashboard
 
-Phase 5
+## Phase 5
 
-Production engineering
+## Production engineering
 
-Testing and deployment
+## Testing and deployment
 
 Flyway, integration tests, API documentation · Docker Compose and Nginx · CI/CD, backups, logging, monitoring
 
-Phase 6
+## Phase 6
 
-Advanced architecture
+## Advanced architecture
 
-Optional enhancements
+## Optional enhancements
 
 Redis caching and pagination · Payment integration and notifications · Spring Modulith, domain events, performance testing
 
@@ -394,22 +395,18 @@ Redis caching and pagination · Payment integration and notifications · Spring 
 
 Beyond learning the Spring annotations, pay particular attention to these architectural concepts:
 
-- Separation of concerns: Controllers handle HTTP, services handle business rules, repositories handle persistence.
-- DTOs versus entities: Keep external API contracts separate from internal database models.
-- Dependency injection: Let Spring manage component dependencies.
-- Database transactions and concurrency: Preserve consistency when multiple users rent simultaneously.
-- Security: Authentication, authorization, input validation, and ownership checks.
-- Testing: Unit, integration, API, and concurrency tests.
-- Domain-driven design (DDD): Organize code around business concepts rather than just technical layers.
-- Observability: Use structured logs, metrics, and health endpoints to understand production behavior.
+- **Separation of concerns:** Controllers handle HTTP, services handle business rules, repositories handle persistence.
+- **DTOs versus entities:** Keep external API contracts separate from internal database models.
+- **Dependency injection:** Let Spring manage component dependencies.
+- **Database transactions and concurrency:** Preserve consistency when multiple users rent simultaneously.
+- **Security:** Authentication, authorization, input validation, and ownership checks.
+- **Testing:** Unit, integration, API, and concurrency tests.
+- **Domain-driven design (DDD):** Organize code around business concepts rather than just technical layers.
+- **Observability:** Use structured logs, metrics, and health endpoints to understand production behavior.
 
-For further study, the official [Spring Boot documentation](https://docs.spring.io/spring-boot/reference/?utm_source=chatgpt.com), [Spring Data JPA documentation](https://docs.spring.io/spring-data/jpa/reference/?utm_source=chatgpt.com), and [Spring Modulith project](https://spring.io/projects/spring-modulith?utm_source=chatgpt.com) are useful references.&#x20;
+For further study, the official [Spring Boot documentation](https://docs.spring.io/spring-boot/reference/), [Spring Data JPA documentation](https://docs.spring.io/spring-data/jpa/reference/), and [Spring Modulith project](https://spring.io/projects/spring-modulith) are useful references.
 
 [image](https://www.google.com/s2/favicons?domain=https://docs.spring.io\&sz=32)
-
-Home+1
-
-
 
 My recommendation: Start by implementing the movie catalog, physical DVD inventory, and rental workflow as a single Spring Boot application. Build and test the REST API first, then add React. This will give you a manageable project while teaching the structure of a real Java backend system.
 
@@ -845,7 +842,3 @@ Run all relevant available tests and builds. Fix any failures introduced by your
 At the end, summarize the files changed, functionality completed, verification results, and remaining work. Do not claim success for tests or commands that were not executed.
 ```
 One final suggestion: use the AI agent as an implementation partner, not as the architectural authority. Have it explain why it chooses a particular transaction strategy, database relationship, or Spring Security configuration. Those decisions are especially valuable for your Java backend learning and future interviews.
-
-
-
-

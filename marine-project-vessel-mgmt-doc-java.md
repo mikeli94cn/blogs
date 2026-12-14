@@ -22,29 +22,29 @@ A marine construction company may undertake projects such as:
 
 **Marine bridge construction**
 
-Pile foundations, bridge piers, offshore platforms
+## Pile foundations, bridge piers, offshore platforms
 
 [Su socio de confianza en dragados | Royal IHC](https://images.openai.com/static-rsc-4/cC_vTIz6syDuGyOxTf5PZfcpPPVeEB1KnDE8CdsuXvlAa3o5VF0sgiW2r3eXGYQyyoN0UHa3oBZ3kXPtdyhJ6U3LUkmUeDPdwSBfC1ryTTvxgZ9nq2baSntz3T9U9wOs-Jx4p_7tvvkWCfLYD4u-HvfIFxISoueJZe0fweGIpeI?purpose=inline)
 
 **Dredging and reclamation**
 
-Channel dredging, land reclamation, seabed excavation
+## Channel dredging, land reclamation, seabed excavation
 
 [Major Overseas Civil Works｜Construction Results｜WAKACHIKU CONSTRUCTION](https://images.openai.com/static-rsc-4/koU3pZoxLy_Fp5wnzbu-Cn6dUZJo4wdjZCSA-9K40QjG0pcMuoQqZRTp-wWT5A_1PXW7WhjLdbCnWjZCu_kpAf3mVGwooojExD3YDWVeOX5yXlR8LY3KULdlCA5nxuC7TlFKdR6aVx9TsjQKwjlHp5RWhZWCwU5POJG_7zGc6yc?purpose=inline)
 
 **Offshore lifting**
 
-Heavy lifting, marine installation, offshore structures
+## Heavy lifting, marine installation, offshore structures
 
 [皇昌營造擴大海事版圖 自主船機隊領航未來 - 皇昌海事工程](https://images.openai.com/static-rsc-4/UXX4evJttgt_Gr1ZUcp1C2lhctKnCkuj7HiwC7Gy-4ypj93uBruOxcO8bp-j3iX90UJsq1lQJkxwVfF53M3E3_E3eS7vst2g2OYD8PNO4q7Hy3g_GpMHGC8cnqZFcy_quq237fr8CpyvrTvvjnQh2e79UpnwMOvcY7ZRcXRJVTE?purpose=inline)
 
 **Vessel charter and support**
 
-Tugboats, workboats, barges, crew transport
+## Tugboats, workboats, barges, crew transport
 
 ### **Example business scenario**
 
-Imagine a company called **OceanBuild Marine Construction Ltd.**
+## Imagine a company called **OceanBuild Marine Construction Ltd.**
 
 It has:
 
@@ -59,79 +59,79 @@ A typical business workflow would be:
 
 **1. Create marine construction project**
 
-Project code, customer, location, budget, schedule
+## Project code, customer, location, budget, schedule
 
 **2. Plan vessel requirements**
 
-Vessel type, capacity, required dates
+## Vessel type, capacity, required dates
 
 **Owned vessel**
 
-Check availability
+## Check availability
 
 **Rented vessel**
 
-Create charter contract
+## Create charter contract
 
 **3. Mobilize and assign vessels**
 
-Track location, allocation, mobilization
+## Track location, allocation, mobilization
 
 **4. Execute and monitor construction**
 
-Daily reports, progress, vessel utilization
+## Daily reports, progress, vessel utilization
 
 **5. Settle costs and close project**
 
-Rental calculations, invoices, final reporting
+## Rental calculations, invoices, final reporting
 
 The important design principle is that **projects, vessels, locations, and rental contracts must be connected**, rather than developed as four independent systems.
 
 ## **2. Recommended enterprise technology architecture**
 
-PRESENTATION LAYER
+## PRESENTATION LAYER
 
 **Vue 3 + TypeScript + Element Plus**
 
-Dashboard · Projects · Vessels · Contracts · Maps · Reports
+## Dashboard · Projects · Vessels · Contracts · Maps · Reports
 
-API & SECURITY LAYER
+## API & SECURITY LAYER
 
 **REST API · Spring Security · OpenAPI**
 
-Authentication · Authorization · Validation · Error handling
+## Authentication · Authorization · Validation · Error handling
 
-JAVA BUSINESS LAYER — SPRING BOOT
+## JAVA BUSINESS LAYER — SPRING BOOT
 
-Project Management
+## Project Management
 
-Vessel Management
+## Vessel Management
 
-Fleet Tracking
+## Fleet Tracking
 
-Rental Contracts
+## Rental Contracts
 
-Vessel Scheduling
+## Vessel Scheduling
 
-Finance & Billing
+## Finance & Billing
 
-Maintenance & HSE
+## Maintenance & HSE
 
-Reports & Analytics
+## Reports & Analytics
 
-MySQL 8
+## MySQL 8
 
-Business data
+## Business data
 
-Redis
+## Redis
 
-Cache / jobs
+## Cache / jobs
 
-Object storage
+## Object storage
 
-Documents
+## Documents
 
-EXTERNAL INTEGRATIONS
+## EXTERNAL INTEGRATIONS
 
 **AIS / GPS · Map Provider · Email · Accounting**
 
@@ -171,7 +171,7 @@ I recommend organizing the application into 10 business modules, implemented gra
 
 **Project Management**
 
-MVP
+## MVP
 
 Project registration, customer, construction site, schedule, budget, milestones, work breakdown structure (WBS), daily progress reports.
 
@@ -179,7 +179,7 @@ Project registration, customer, construction site, schedule, budget, milestones,
 
 **Vessel Registry & Fleet Management**
 
-MVP
+## MVP
 
 Vessel master data, ownership, IMO/MMSI identifiers, specifications, certificates, availability, operating status.
 
@@ -187,7 +187,7 @@ Vessel master data, ownership, IMO/MMSI identifiers, specifications, certificate
 
 **Geographic Location Management**
 
-MVP
+## MVP
 
 Construction site coordinates, project boundaries, vessel last-known position, map markers, location history.
 
@@ -195,7 +195,7 @@ Construction site coordinates, project boundaries, vessel last-known position, m
 
 **Vessel Charter / Rental Contracts**
 
-MVP
+## MVP
 
 Vessel owners, charter contracts, hire periods, rate types, mobilization costs, contract documents, renewals.
 
@@ -203,7 +203,7 @@ Vessel owners, charter contracts, hire periods, rate types, mobilization costs, 
 
 **Vessel Scheduling & Dispatch**
 
-MVP
+## MVP
 
 Assign vessels to projects, conflict detection, mobilization, demobilization, scheduling calendar, utilization.
 
@@ -211,7 +211,7 @@ Assign vessels to projects, conflict detection, mobilization, demobilization, sc
 
 **Daily Operations**
 
-Phase 2
+## Phase 2
 
 Vessel daily reports, working hours, standby, downtime, fuel consumption, project progress, timesheets.
 
@@ -219,7 +219,7 @@ Vessel daily reports, working hours, standby, downtime, fuel consumption, projec
 
 **Commercial & Financial Management**
 
-Phase 2
+## Phase 2
 
 Rental accruals, hire calculations, supplier invoices, payment status, project cost reports, budgets.
 
@@ -227,7 +227,7 @@ Rental accruals, hire calculations, supplier invoices, payment status, project c
 
 **Maintenance & Compliance**
 
-Phase 3
+## Phase 3
 
 Maintenance schedules, equipment records, vessel inspections, certificates, safety incidents, document expiry alerts.
 
@@ -235,7 +235,7 @@ Maintenance schedules, equipment records, vessel inspections, certificates, safe
 
 **Analytics & Reporting**
 
-Phase 3
+## Phase 3
 
 Fleet utilization, charter expenditure, project performance, cost variance, location and operational dashboards.
 
@@ -243,7 +243,7 @@ Fleet utilization, charter expenditure, project performance, cost variance, loca
 
 **System Administration**
 
-MVP
+## MVP
 
 Users, roles, permissions, audit trails, organizations, reference data, notification settings.
 
@@ -261,13 +261,13 @@ Support three geometric types:
 - **Polygon:** dredging area, reclamation zone.
 - **Line:** submarine pipeline, cable route, navigation channel.
 
-Illustrative marine construction map
+## Illustrative marine construction map
 
-Work zone
+## Work zone
 
-Vessel
+## Vessel
 
-Construction route
+## Construction route
 
 Conceptual map only — not actual geography or live vessel positions.
 
@@ -321,19 +321,19 @@ For the initial version, focus on time-based vessel hire, but design the contrac
 
 Suppose you rent a crane barge for a marine bridge construction project.
 
-Illustrative vessel hire cost calculator
+## Illustrative vessel hire cost calculator
 
-Rental duration
+## Rental duration
 
 **30 days**
 
-Daily rate (USD)
+## Daily rate (USD)
 
-Mobilization (USD)
+## Mobilization (USD)
 
-Demobilization (USD)
+## Demobilization (USD)
 
-Estimated rental cost
+## Estimated rental cost
 
 # **$170,000.00**
 
@@ -518,6 +518,7 @@ I suggest a 6-phase plan, with a working application delivered at the end of eve
    Build Spring Boot, Vue, MySQL, Docker Compose, authentication, role permissions, customer management, project CRUD, and project locations.
 
    **Deliverable:** Users can log in, create projects, and view construction sites on a map.
+
 2. **Phase 2 — Vessel management**
 
    Estimated: 2–3 weeks
@@ -525,6 +526,7 @@ I suggest a 6-phase plan, with a working application delivered at the end of eve
    Implement vessel registry, specifications, ownership, operating status, position history, simulated vessel tracking, and fleet map.
 
    **Deliverable:** A searchable fleet registry with a vessel location dashboard.
+
 3. **Phase 3 — Rental contracts and scheduling**
 
    Estimated: 3–4 weeks
@@ -532,6 +534,7 @@ I suggest a 6-phase plan, with a working application delivered at the end of eve
    Implement suppliers, charter contracts, hire rates, vessel assignments, availability checks, contract documents, and expiry notifications.
 
    **Deliverable:** Users can rent vessels, assign them to projects, and prevent scheduling conflicts.
+
 4. **Phase 4 — Operations and finance**
 
    Estimated: 3–5 weeks
@@ -539,6 +542,7 @@ I suggest a 6-phase plan, with a working application delivered at the end of eve
    Add daily vessel reports, working and standby hours, hire calculation, invoice records, payment tracking, and project cost summaries.
 
    **Deliverable:** An operational workflow from vessel assignment to hire statement and cost reporting.
+
 5. **Phase 5 — Advanced maritime capabilities**
 
    Estimated: 4–6 weeks
@@ -546,6 +550,7 @@ I suggest a 6-phase plan, with a working application delivered at the end of eve
    Integrate a licensed AIS/GPS provider, geofencing, vessel certificates, maintenance, HSE records, and advanced analytics.
 
    **Deliverable:** A more complete marine operations platform.
+
 6. **Phase 6 — Production hardening**
 
    Estimated: 2–4 weeks
@@ -889,6 +894,7 @@ docs/database.md\
 docs/api.md\
 docs/business-rules.md\
 docs/development-roadmap.md\
+
 docs/decisions.md
 
 Also provide:
@@ -1050,29 +1056,29 @@ There are several business questions that strongly affect the architecture. You 
 
 1\. What kind of vessels will the company manage?
 
-Mainly construction vessels (crane barges, dredgers, tugboats)
+## Mainly construction vessels (crane barges, dredgers, tugboats)
 
-Many vessel types, including transport and support vessels
+## Many vessel types, including transport and support vessels
 
 2\. How will vessel locations be obtained initially?
 
-Manual entry and simulated tracking
+## Manual entry and simulated tracking
 
-Real AIS/GPS integration from the beginning
+## Real AIS/GPS integration from the beginning
 
 3\. Who will use the system?
 
-One company's internal staff
+## One company's internal staff
 
-Multiple independent companies / tenants
+## Multiple independent companies / tenants
 
 4\. What should the first release prioritize?
 
-Projects, vessel registry, maps, rental contracts
+## Projects, vessel registry, maps, rental contracts
 
-Complete operations and financial workflows
+## Complete operations and financial workflows
 
-Refine the architecture with my choices&#x20;
+## Refine the architecture with my choices
 
 ## **13. My recommended first release**
 
@@ -1094,4 +1100,4 @@ The most valuable business workflow to demonstrate is:
 
 Once this works reliably, expand into daily operations, hire settlement, maintenance, and AIS integration.
 
-Because you are also developing your Java backend skills, this project provides experience with enterprise domain modeling, JPA relationships, Spring Security, transactional consistency, geographic data, contract workflows, and Docker deployment—all in one coherent application.&#x20;
+Because you are also developing your Java backend skills, this project provides experience with enterprise domain modeling, JPA relationships, Spring Security, transactional consistency, geographic data, contract workflows, and Docker deployment—all in one coherent application.

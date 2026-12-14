@@ -21,7 +21,7 @@ If Smalltalk shows us a *pure, dynamic* vision of OOP, **Simula shows us where t
 * **Kristen Nygaard**
 * **Ole-Johan Dahl**
 
-at the Norwegian Computing Center.
+At the Norwegian Computing Center.
 
 The first version appeared around **1962**, called **SIMULA I**.
 
@@ -84,7 +84,7 @@ That led naturally toward:
 object
 ```
 
-and:
+And:
 
 ```text
 class
@@ -215,7 +215,7 @@ data
 global functions
 ```
 
-you can think:
+You can think:
 
 ```text
 object
@@ -266,7 +266,7 @@ Suppose you have:
 Person
 ```
 
-and then:
+And then:
 
 ```text
 Student
@@ -327,7 +327,7 @@ A student might:
 study()
 ```
 
-while a teacher might:
+While a teacher might:
 
 ```text
 teach()
@@ -339,7 +339,7 @@ Conceptually:
 person.work()
 ```
 
-can behave differently depending on the actual object.
+Can behave differently depending on the actual object.
 
 This is the ancestor of the dynamic polymorphism you use in Java:
 
@@ -491,7 +491,7 @@ Inheritance
 Modern OOP
 ```
 
-while:
+While:
 
 ```text
 Smalltalk
@@ -762,7 +762,7 @@ polymorphism
 encapsulation
 ```
 
-become natural extensions.
+Become natural extensions.
 
 ### Java
 
@@ -791,7 +791,7 @@ override
 polymorphism
 ```
 
-you're looking at ideas whose historical roots go back to **Simula in the 1960s**.
+You're looking at ideas whose historical roots go back to **Simula in the 1960s**.
 
 ---
 

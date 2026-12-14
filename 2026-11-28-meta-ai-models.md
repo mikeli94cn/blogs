@@ -18,13 +18,9 @@ Unlike companies that primarily provide proprietary AI through cloud APIs, Meta 
 
 However, a major change happened in 2026: **Meta introduced the Muse model family**, which is now its leading generation of AI models, alongside the established Llama ecosystem.
 
-The following overview is based on Meta's official model catalog and research announcements as of November 29, 2026.&#x20;
+The following overview is based on Meta's official model catalog and research announcements as of November 29, 2026.
 
 [image](https://www.google.com/s2/favicons?domain=https://ai.meta.com\&sz=32)
-
-Meta+1
-
-
 
 ## **1. Overview of Meta's leading AI models**
 
@@ -46,47 +42,43 @@ Meta+1
 
 ## **2. Muse — next-generation foundation models**
 
-Muse was introduced in April 2026 by Meta Superintelligence Labs (MSL). It represents Meta's newer direction toward advanced reasoning, autonomous agents and personal superintelligence.&#x20;
+Muse was introduced in April 2026 by Meta Superintelligence Labs (MSL). It represents Meta's newer direction toward advanced reasoning, autonomous agents and personal superintelligence.
 
 [image](https://www.google.com/s2/favicons?domain=https://about.fb.com\&sz=32)
 
-About Facebook
-
-
+## About Facebook
 
 ## **Muse Wonder / Wonder Full**
 
-Released October 12, 2026 · Flagship
+## Released October 12, 2026 · Flagship
 
 Meta's most advanced model family, designed for complex software engineering, autonomous agents, tool use and extended task execution.
 
 ## **Muse Spark 1.3**
 
-Released September 2, 2026
+## Released September 2, 2026
 
 A general-purpose multimodal model particularly suited to software development, reasoning and agentic workflows.
 
 ## **Muse Spark Open**
 
-Released October 15, 2026 · 816B parameters
+## Released October 15, 2026 · 816B parameters
 
 A large open-weight model designed for self-hosting, customization and agentic software development.
 
 ## **Muse Ember 1.0**
 
-Released November 9, 2026
+## Released November 9, 2026
 
 A smaller, economical model for repeated API requests, document processing and delegated agent tasks.
 
 ## **Muse Glimmer**
 
-Released August 10, 2026 · Open-weight
+## Released August 10, 2026 · Open-weight
 
 Designed for local inference and continuously available personal AI agents.
 
 [image](https://www.google.com/s2/favicons?domain=https://ai.meta.com\&sz=32)
-
-Meta+2
 
 ### **Muse model comparison**
 
@@ -100,13 +92,11 @@ Meta+2
 | Context window    | 1M tokens         | 1M tokens         | —               |
 | Deployment        | Cloud             | Cloud             | Cloud           |
 
-Wonder Full is the higher-capability Wonder variant currently offered through Muse Code.&#x20;
+Wonder Full is the higher-capability Wonder variant currently offered through Muse Code.
 
 [image](https://www.google.com/s2/favicons?domain=https://dev.meta.ai\&sz=32)
 
-Meta Model API
-
-
+## Meta Model API
 
 ## **3. Llama — open-weight large language models**
 
@@ -116,55 +106,55 @@ It is historically Meta's most influential AI model family and has played an imp
 
 ### **3.1 Evolution of Llama**
 
-February 2023
+## February 2023
 
 **LLaMA 1**
 
 Initial research foundation models: 7B–65B parameters.
 
-July 2023
+## July 2023
 
 **Llama 2**
 
 Broader commercial adoption and conversational models.
 
-August 2023
+## August 2023
 
 **Code Llama**
 
 Specialized programming and code generation models.
 
-April 2024
+## April 2024
 
 **Llama 3**
 
 Improved language understanding, reasoning and coding.
 
-July 2024
+## July 2024
 
 **Llama 3.1**
 
 405B flagship and expanded context length.
 
-September 2024
+## September 2024
 
 **Llama 3.2**
 
 Lightweight and vision-language models.
 
-December 2024
+## December 2024
 
 **Llama 3.3**
 
 Improved 70B instruction-tuned model.
 
-April 2025
+## April 2025
 
 **Llama 4**
 
 Native multimodality and mixture-of-experts architecture.
 
-April 2026 onward
+## April 2026 onward
 
 **Muse generation**
 
@@ -172,13 +162,11 @@ New foundation model family focused on agents and advanced intelligence.
 
 ### **3.2 Llama 4**
 
-Llama 4 introduced native multimodality and the Mixture of Experts (MoE) architecture.&#x20;
+Llama 4 introduced native multimodality and the Mixture of Experts (MoE) architecture.
 
 [image](https://www.google.com/s2/favicons?domain=https://dev.meta.ai\&sz=32)
 
-Meta
-
-
+## Meta
 
 | Specification     | Llama 4 Scout   | Llama 4 Maverick |
 | ----------------- | --------------- | ---------------- |
@@ -231,8 +219,6 @@ An earlier media foundation model family introduced in 2024, covering text-to-vi
 
 [image](https://www.google.com/s2/favicons?domain=https://ai.meta.com\&sz=32)
 
-Meta+2
-
 ## **5. SAM — Segment Anything Model**
 
 SAM is one of Meta's most important contributions to computer vision.
@@ -250,21 +236,17 @@ Unlike an LLM, which primarily processes language, SAM is designed to identify a
 
 [image](https://www.google.com/s2/favicons?domain=https://ai.meta.com\&sz=32)
 
-Meta+1
-
 Typical applications include autonomous driving, robotics, industrial inspection, medical image analysis, satellite imagery and video editing.
 
 ## **6. DINO — visual foundation models**
 
 DINO is a family of self-supervised computer vision models.
 
-Its major generations are DINO, DINOv2 and **DINOv3**, Meta's more advanced visual foundation model.&#x20;
+Its major generations are DINO, DINOv2 and **DINOv3**, Meta's more advanced visual foundation model.
 
 [image](https://www.google.com/s2/favicons?domain=https://ai.meta.com\&sz=32)
 
-AI Meta
-
-
+## AI Meta
 
 Unlike image generation models, DINO learns visual representations that other applications can use to understand images.
 
@@ -321,13 +303,9 @@ Meta provides more than foundation models. It also has an extensive AI software 
 
 ### **Muse Code**
 
-Muse Code, introduced in August 2026, is Meta's terminal-based AI coding tool powered by Muse models.&#x20;
+Muse Code, introduced in August 2026, is Meta's terminal-based AI coding tool powered by Muse models.
 
 [image](https://www.google.com/s2/favicons?domain=https://ai.meta.com\&sz=32)
-
-Meta+1
-
-
 
 It occupies a similar product category to:
 
@@ -368,33 +346,33 @@ ollama run llama3.1:8b
 
 The following estimates assume 4-bit quantization and show model weight memory, excluding runtime overhead and context caches.
 
-Llama 3.2 1B
+## Llama 3.2 1B
 
-0.5 GB
+## 0.5 GB
 
-Llama 3.2 3B
+## Llama 3.2 3B
 
-1.5 GB
+## 1.5 GB
 
-Llama 3.1 8B
+## Llama 3.1 8B
 
-4 GB
+## 4 GB
 
-Llama 3.3 70B
+## Llama 3.3 70B
 
-35 GB
+## 35 GB
 
-Llama 4 Scout
+## Llama 4 Scout
 
-54.5 GB
+## 54.5 GB
 
-Llama 4 Maverick
+## Llama 4 Maverick
 
-200 GB
+## 200 GB
 
-Muse Spark Open
+## Muse Spark Open
 
-408 GB
+## 408 GB
 
 Theoretical weight-only estimates. Actual RAM/VRAM requirements are higher.
 
@@ -426,13 +404,13 @@ Note that **open-weight and open-source are not necessarily the same thing**. Ll
 
 | Resource                | Website                                                                                   |
 | ----------------------- | ----------------------------------------------------------------------------------------- |
-| Meta AI assistant       | [meta.ai](https://www.meta.ai/?utm_source=chatgpt.com)                                    |
-| Meta AI research        | [research.meta.ai](https://research.meta.ai/?utm_source=chatgpt.com)                      |
-| Meta developer platform | [dev.meta.ai](https://dev.meta.ai/?utm_source=chatgpt.com)                                |
-| Model API documentation | [Model documentation](https://dev.meta.ai/docs/models?utm_source=chatgpt.com)             |
-| Llama documentation     | [Llama](https://dev.meta.ai/llama?utm_source=chatgpt.com)                                 |
-| Meta GitHub             | [github.com/facebookresearch](https://github.com/facebookresearch?utm_source=chatgpt.com) |
-| Hugging Face models     | [huggingface.co/meta-llama](https://huggingface.co/meta-llama?utm_source=chatgpt.com)     |
+| Meta AI assistant       | [meta.ai](https://www.meta.ai/)                                    |
+| Meta AI research        | [research.meta.ai](https://research.meta.ai/)                      |
+| Meta developer platform | [dev.meta.ai](https://dev.meta.ai/)                                |
+| Model API documentation | [Model documentation](https://dev.meta.ai/docs/models)             |
+| Llama documentation     | [Llama](https://dev.meta.ai/llama)                                 |
+| Meta GitHub             | [github.com/facebookresearch](https://github.com/facebookresearch) |
+| Hugging Face models     | [huggingface.co/meta-llama](https://huggingface.co/meta-llama)     |
 
 ## **13. Summary**
 
@@ -442,15 +420,15 @@ Meta's AI development can broadly be divided into three generations.
 
 **Fundamental AI research**
 
-FAIR · PyTorch · Computer vision
+## FAIR · PyTorch · Computer vision
 
 2023–2025
 
 **Llama generation**
 
-Open-weight LLMs · Multimodality · MoE
+## Open-weight LLMs · Multimodality · MoE
 
-2026 onward
+## 2026 onward
 
 **Muse generation**
 

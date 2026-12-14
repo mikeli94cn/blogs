@@ -8,15 +8,11 @@ Show only container names\:
 docker ps --format "{{.Names}}"
 ```
 
-
-
 Show only container IDs\:
 
 ```
 docker ps --format "{{.ID}}"
 ```
-
-
 
 Alternatively, for container IDs, you can simply use\:
 
@@ -24,15 +20,11 @@ Alternatively, for container IDs, you can simply use\:
 docker ps -q
 ```
 
-
-
 Show only image names\:
 
 ```
 docker ps --format "{{.Image}}"
 ```
-
-
 
 ## 2\. Display multiple columns
 
@@ -41,8 +33,6 @@ Show container ID, name and status\:
 ```
 docker ps --format "{{.ID}}\t{{.Names}}\t{{.Status}}"
 ```
-
-
 
 Here, `\t` represents a tab separator.
 
@@ -54,8 +44,6 @@ Add the `table` keyword to display column headers and automatically align the co
 docker ps --format "table {{.ID}}\t{{.Names}}\t{{.Status}}\t{{.Ports}}"
 ```
 
-
-
 Example output\:
 
 ```
@@ -64,8 +52,6 @@ CONTAINER ID   NAMES          STATUS         PORTS
 cba1b159e856   ccm-backend    Up 13 hours    0.0.0.0:8013->8013/tcp
 8a4eb82e0808   ccm-mysql      Up 13 hours    0.0.0.0:3316->3306/tcp
 ```
-
-
 
 ## 4\. All available column placeholders
 
@@ -92,9 +78,9 @@ Select the columns you want to display and copy the generated command.
 
 ---
 
-- [ ] Show table headers \(Current selection unavailable.)
+- [] Show table headers \(Current selection unavailable.)
 
-- [ ] Include stopped containers (-a) \(Current selection unavailable.)
+- [] Include stopped containers (-a) \(Current selection unavailable.)
 
 [Copy command]
 
@@ -108,15 +94,11 @@ Edit your Bash configuration\:
 nano ~/.bashrc
 ```
 
-
-
 Add the following line\:
 
 ```
 alias dps='docker ps --format "table {{.ID}}\t{{.Names}}\t{{.Status}}\t{{.Ports}}"'
 ```
-
-
 
 Reload the configuration\:
 
@@ -124,15 +106,11 @@ Reload the configuration\:
 source ~/.bashrc
 ```
 
-
-
 Now you only need to execute\:
 
 ```
 dps
 ```
-
-
 
 ## 7\. Permanently change the default `docker ps` format
 
@@ -143,8 +121,6 @@ mkdir -p ~/.docker
 nano ~/.docker/config.json
 ```
 
-
-
 Add the `psFormat` property\:
 
 ```
@@ -153,8 +129,6 @@ Add the `psFormat` property\:
 }
 ```
 
-
-
 If the file already contains other configuration properties, preserve them and add `psFormat` to the existing JSON object.
 
 Now execute\:
@@ -162,8 +136,6 @@ Now execute\:
 ```
 docker ps
 ```
-
-
 
 Docker will automatically display your selected columns. No Docker service restart is required.
 

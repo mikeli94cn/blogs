@@ -3,7 +3,9 @@ GNU MIX Development Kit (MDK) is an implementation of Donald Knuth's **MIX compu
 Let's write a simple MIXAL program that calculates:
 
 [
+
 1 + 2 + 3 + \dots + 10 = 55
+
 ]
 
 ## 1. Create a MIXAL source file
@@ -122,7 +124,7 @@ mixvm> run
 mixvm> memory 1000
 ```
 
-or inspect the variable:
+Or inspect the variable:
 
 ```
 mixvm> memory SUM

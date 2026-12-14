@@ -42,7 +42,7 @@ Instead of thinking:
 
 > "What function should I call?"
 
-you think:
+You think:
 
 > **"What resource am I working with, and what HTTP operation should I perform on it?"**
 
@@ -52,7 +52,7 @@ For example:
 /users/123
 ```
 
-represents a **User resource**.
+Represents a **User resource**.
 
 Then HTTP provides the operations:
 
@@ -70,17 +70,17 @@ So:
 GET /users/123
 ```
 
-means:
+Means:
 
 > Give me user 123.
 
-while:
+While:
 
 ```http
 DELETE /users/123
 ```
 
-means:
+Means:
 
 > Delete user 123.
 
@@ -218,7 +218,7 @@ The server might respond:
 201 Created
 ```
 
-with:
+With:
 
 ```json
 {
@@ -347,19 +347,19 @@ For example:
 GET /users/999
 ```
 
-might return:
+Might return:
 
 ```http
 404 Not Found
 ```
 
-while:
+While:
 
 ```http
 POST /users
 ```
 
-might return:
+Might return:
 
 ```http
 201 Created
@@ -480,7 +480,7 @@ And:
 GET /students/1
 ```
 
-returns:
+Returns:
 
 ```json
 {
@@ -661,7 +661,7 @@ For example:
 GET /students/123
 ```
 
-is more RESTful than:
+Is more RESTful than:
 
 ```text
 GET /getStudent?id=123
@@ -673,7 +673,7 @@ Similarly:
 DELETE /students/123
 ```
 
-is more REST-oriented than:
+Is more REST-oriented than:
 
 ```text
 POST /deleteStudent
@@ -706,7 +706,7 @@ Services might communicate through:
 GET http://user-service/users/123
 ```
 
-or:
+Or:
 
 ```http
 GET http://product-service/products/456
@@ -720,7 +720,7 @@ You can have:
 Monolithic application + REST
 ```
 
-or:
+Or:
 
 ```text
 Microservices + REST
@@ -921,7 +921,7 @@ For example:
 GET     /students/123
 ```
 
-means:
+Means:
 
 > Retrieve student 123.
 
@@ -931,7 +931,7 @@ While:
 DELETE  /students/123
 ```
 
-means:
+Means:
 
 > Delete student 123.
 
@@ -1002,7 +1002,7 @@ This distinction is very useful.
 /students
 ```
 
-means:
+Means:
 
 > The collection of students.
 
@@ -1012,7 +1012,7 @@ For example:
 GET /students
 ```
 
-might return:
+Might return:
 
 ```json
 [
@@ -1033,7 +1033,7 @@ might return:
 /students/1
 ```
 
-means:
+Means:
 
 > Student #1.
 
@@ -1041,7 +1041,7 @@ means:
 GET /students/1
 ```
 
-might return:
+Might return:
 
 ```json
 {
@@ -1071,7 +1071,7 @@ Prefer:
 GET /students/123
 ```
 
-rather than:
+Rather than:
 
 ```text
 GET /getStudent/123
@@ -1083,7 +1083,7 @@ Prefer:
 POST /students
 ```
 
-rather than:
+Rather than:
 
 ```text
 POST /createStudent
@@ -1095,7 +1095,7 @@ Prefer:
 DELETE /students/123
 ```
 
-rather than:
+Rather than:
 
 ```text
 POST /deleteStudent/123
@@ -1298,7 +1298,7 @@ Here:
 123
 ```
 
-is a **path parameter**.
+Is a **path parameter**.
 
 In Spring Boot:
 
@@ -1315,7 +1315,7 @@ Spring extracts:
 123
 ```
 
-and puts it into:
+And puts it into:
 
 ```java
 Long id
@@ -1340,7 +1340,7 @@ page = 2
 size = 20
 ```
 
-are query parameters.
+Are query parameters.
 
 They're commonly used for:
 
@@ -1355,19 +1355,19 @@ For example:
 GET /students?name=Alice
 ```
 
-or:
+Or:
 
 ```text
 GET /students?age=20
 ```
 
-or:
+Or:
 
 ```text
 GET /students?page=2&size=20
 ```
 
-or:
+Or:
 
 ```text
 GET /students?sort=name
@@ -1385,7 +1385,7 @@ You might have:
 /students/123/courses
 ```
 
-meaning:
+Meaning:
 
 > Courses associated with student 123.
 
@@ -1401,7 +1401,7 @@ You could also have:
 /courses/456/students
 ```
 
-meaning:
+Meaning:
 
 > Students enrolled in course 456.
 
@@ -1413,7 +1413,7 @@ This:
 /students/123/courses/456/teachers/789
 ```
 
-can become difficult to understand.
+Can become difficult to understand.
 
 Good REST API design tries to keep resource relationships clear and reasonably simple.
 

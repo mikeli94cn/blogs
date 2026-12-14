@@ -563,13 +563,13 @@ GET /api/profile
 GET /api/orders
 ```
 
-but reject:
+But reject:
 
 ```text
 DELETE /api/users/500
 ```
 
-because the user isn't an administrator.
+Because the user isn't an administrator.
 
 So:
 
@@ -899,7 +899,7 @@ aud
 nbf
 ```
 
-as appropriate for your architecture.
+As appropriate for your architecture.
 
 ### ⑤ Don't put sensitive data in the payload
 

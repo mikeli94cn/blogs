@@ -124,7 +124,7 @@ For example:
 42.class
 ```
 
-returns:
+Returns:
 
 ```text
 Integer
@@ -136,7 +136,7 @@ And:
 "hello".class
 ```
 
-returns:
+Returns:
 
 ```text
 String
@@ -164,7 +164,7 @@ In Ruby:
 5.times
 ```
 
-means roughly:
+Means roughly:
 
 > Send the `times` message to the object `5`.
 
@@ -177,8 +177,6 @@ A Ruby program can be extremely simple:
 ```ruby
 puts "Hello, Ruby!"
 ```
-
-No:
 
 ```text
 public static void main(...)
@@ -327,7 +325,7 @@ Ruby's constructor is conventionally:
 initialize
 ```
 
-and objects are created with:
+And objects are created with:
 
 ```ruby
 Student.new(...)
@@ -353,7 +351,7 @@ So:
 @name
 ```
 
-is an instance variable.
+Is an instance variable.
 
 Ruby doesn't require Java-style declarations such as:
 
@@ -478,7 +476,7 @@ If the object responds to:
 name
 ```
 
-it can work.
+It can work.
 
 This is very different from Java's explicit interface-oriented style.
 
@@ -526,7 +524,7 @@ person = Person.new
 person.hello
 ```
 
-works.
+Works.
 
 Ruby provides mechanisms such as:
 
@@ -676,7 +674,7 @@ Ruby projects commonly use:
 Gemfile
 ```
 
-to describe dependencies.
+To describe dependencies.
 
 Then:
 
@@ -684,7 +682,7 @@ Then:
 bundle install
 ```
 
-installs the dependencies using **Bundler**.
+Installs the dependencies using **Bundler**.
 
 The conceptual relationship is similar to:
 
@@ -753,7 +751,7 @@ Rails
 Web development
 ```
 
-while:
+While:
 
 ```text
 Python

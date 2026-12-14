@@ -1,4 +1,5 @@
-with chatgpt
+## With chatgpt
+
 # What is Event Programming?
 
 **Event programming** (also called **event-driven programming**) is a programming paradigm where the flow of a program is determined by **events** rather than by a fixed sequence of instructions.
@@ -128,7 +129,7 @@ Mouse
 MouseClick Event
 ```
 
-or:
+Or:
 
 ```
 Database
@@ -314,7 +315,7 @@ Therefore:
 Wait → Detect event → React
 ```
 
-became the natural model.
+Became the natural model.
 
 ---
 
@@ -571,7 +572,7 @@ This is why systems like:
 * Netty
 * Nginx
 
-can handle many connections efficiently.
+Can handle many connections efficiently.
 
 ---
 

@@ -289,7 +289,7 @@ Rust has several string-related types, but two you'll encounter constantly are:
 let s: &str = "Hello";
 ```
 
-and:
+And:
 
 ```rust
 let s: String = String::from("Hello");
@@ -336,7 +336,7 @@ Notice:
 a + b
 ```
 
-doesn't have a semicolon.
+Doesn't have a semicolon.
 
 In Rust, the final expression of a block can become its return value.
 
@@ -489,7 +489,7 @@ Rust's design combines:
 * generics
 * pattern matching
 
-rather than making classes the central abstraction.
+Rather than making classes the central abstraction.
 
 ---
 
@@ -551,13 +551,13 @@ Instead, it has:
 Option<T>
 ```
 
-which can contain:
+Which can contain:
 
 ```text
 Some(value)
 ```
 
-or:
+Or:
 
 ```text
 None
@@ -569,7 +569,7 @@ For example:
 let x: Option<i32> = Some(10);
 ```
 
-or:
+Or:
 
 ```rust
 let x: Option<i32> = None;
@@ -596,7 +596,7 @@ maybe null
 runtime crash
 ```
 
-the type system forces you to deal with the possibility of no value.
+The type system forces you to deal with the possibility of no value.
 
 ---
 
@@ -608,7 +608,7 @@ Rust also has:
 Result<T, E>
 ```
 
-for operations that may succeed or fail.
+For operations that may succeed or fail.
 
 Conceptually:
 
@@ -691,7 +691,7 @@ After:
 let s2 = s1;
 ```
 
-you generally cannot use `s1`.
+You generally cannot use `s1`.
 
 ```rust
 // println!("{}", s1);  // error
@@ -737,7 +737,7 @@ The symbol:
 &
 ```
 
-means a reference/borrow.
+Means a reference/borrow.
 
 ---
 
@@ -796,7 +796,7 @@ x
 Allowed
 ```
 
-but:
+But:
 
 ```text
 x
@@ -959,7 +959,7 @@ This is conceptually similar to Java generic bounds:
 <T extends ...>
 ```
 
-but Rust's trait system is more deeply integrated into the language.
+But Rust's trait system is more deeply integrated into the language.
 
 ---
 
@@ -1003,7 +1003,7 @@ traits
 pattern matching
 ```
 
-while attempting to compile them into efficient machine code.
+While attempting to compile them into efficient machine code.
 
 This is closely related to the philosophy of C++.
 

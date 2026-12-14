@@ -10,51 +10,51 @@ The goal is not to clone an entire ERP system. Instead, we'll build a realistic,
 
 An enterprise financial accounting system typically handles several interconnected areas:
 
-Financial accounting system — functional architecture
+## Financial accounting system — functional architecture
 
 **Financial Dashboard**
 
-Financial KPIs · Charts · Alerts · Recent Transactions
+## Financial KPIs · Charts · Alerts · Recent Transactions
 
-General Ledger
+## General Ledger
 
-Accounts, journals, balances
+## Accounts, journals, balances
 
-Accounts Receivable
+## Accounts Receivable
 
-Customers, invoices, collections
+## Customers, invoices, collections
 
-Accounts Payable
+## Accounts Payable
 
-Suppliers, bills, payments
+## Suppliers, bills, payments
 
-Cash & Banking
+## Cash & Banking
 
-Bank accounts, reconciliation
+## Bank accounts, reconciliation
 
-Fixed Assets
+## Fixed Assets
 
-Assets, depreciation
+## Assets, depreciation
 
-Financial Reports
+## Financial Reports
 
-Balance sheet, P&L, cash flow
+## Balance sheet, P&L, cash flow
 
-Period Closing
+## Period Closing
 
-Fiscal periods, adjustments
+## Fiscal periods, adjustments
 
-Administration
+## Administration
 
-Users, roles, audit logs
+## Users, roles, audit logs
 
 **Accounting Engine — Double-Entry Bookkeeping**
 
-Journal posting · Validation · Financial consistency
+## Journal posting · Validation · Financial consistency
 
 **MySQL Database & Audit Trail**
 
-Financial records · Transaction history · Supporting documents
+## Financial records · Transaction history · Supporting documents
 
 The most important module is the **General Ledger (GL)**. It records financial transactions and serves as the foundation for financial reports.
 
@@ -95,35 +95,35 @@ I would choose **a modular monolith architecture**, rather than microservices.
 
 A modular monolith is one deployable backend application divided into clearly separated business modules. This is a widely used, practical approach for systems that need strong transactional consistency.
 
-Recommended deployment architecture
+## Recommended deployment architecture
 
 **Vue 3 Web Application**
 
-Browser · User Interface
+## Browser · User Interface
 
 **Nginx Reverse Proxy**
 
-HTTPS · Static Files · API Routing
+## HTTPS · Static Files · API Routing
 
-Spring Boot Backend
+## Spring Boot Backend
 
-Security
+## Security
 
-GL
+## GL
 
-AR / AP
+## AR / AP
 
-Banking
+## Banking
 
-Reports
+## Reports
 
-Audit
+## Audit
 
-Services · Domain Rules · JPA Repositories
+## Services · Domain Rules · JPA Repositories
 
 **MySQL**
 
-ACID transactions · Financial records
+## ACID transactions · Financial records
 
 Why not microservices immediately? Accounting operations often require multiple database changes to succeed or fail together. A modular monolith makes these transactions easier to implement, test, and audit.
 
@@ -183,7 +183,7 @@ A realistic roadmap is to build the accounting engine first, then progressively 
 
 **Project foundation**
 
-Week 1–2
+## Week 1–2
 
 Spring Boot, Vue, MySQL, Docker Compose, Flyway, Spring Security, users and roles.
 
@@ -193,7 +193,7 @@ Deliverable: A running application with login, database migrations, and automate
 
 **General Ledger MVP**
 
-Week 3–5
+## Week 3–5
 
 Chart of accounts, fiscal periods, journal drafts, balanced posting, reversals, ledger queries, trial balance.
 
@@ -203,7 +203,7 @@ Deliverable: A functioning double-entry accounting engine.
 
 **Accounts Receivable & Payable**
 
-Week 6–8
+## Week 6–8
 
 Customers, suppliers, invoices, bills, payments, allocations, aging reports.
 
@@ -213,7 +213,7 @@ Deliverable: Sales and purchase accounting connected to the ledger.
 
 **Banking & Financial Reports**
 
-Week 9–11
+## Week 9–11
 
 Bank accounts, transaction import, reconciliation, balance sheet, income statement, cash-flow groundwork.
 
@@ -223,7 +223,7 @@ Deliverable: Financial visibility and reconciled balances.
 
 **Period Closing & Fixed Assets**
 
-Week 12–14
+## Week 12–14
 
 Period controls, closing adjustments, depreciation, period reopening permissions.
 
@@ -233,7 +233,7 @@ Deliverable: A more complete accounting lifecycle.
 
 **Production hardening**
 
-Week 15–17
+## Week 15–17
 
 Integration tests, security review, audit verification, backups, restore drills, monitoring, CI/CD.
 
@@ -261,7 +261,7 @@ Follow mature enterprise software engineering practices. Prioritize correctness,
 
 ## 1. Project Overview
 
-Project name: `financial-accounting-system`
+## Project name: `financial-accounting-system`
 
 Build a full-stack web application supporting:
 
@@ -729,7 +729,7 @@ Copy this prompt after the project foundation is complete.
 
 Implement the journal posting use case in the General Ledger module. Enforce balanced debits and credits, active postable accounts, open fiscal periods, company isolation, immutable posted records, transactional atomicity, and duplicate-request protection. Add JUnit unit tests and MySQL Testcontainers integration tests. Explain your transaction and concurrency design before coding.
 
-&#x20;Copy prompt
+## Copy prompt
 
 ## **7. What you should learn while building it**
 
@@ -767,29 +767,29 @@ I would also postpone multi-currency consolidation, inventory valuation, payroll
 
 **General Ledger MVP checklist**
 
-Interactive checklist
+## Interactive checklist
 
-0 of 9 complete
+## 0 of 9 complete
 
 0%
 
-Spring Boot starts and connects to MySQL
+## Spring Boot starts and connects to MySQL
 
-User can log in securely
+## User can log in securely
 
-Accountant can create a chart of accounts
+## Accountant can create a chart of accounts
 
-Accountant can create a journal draft
+## Accountant can create a journal draft
 
-Balanced journal can be posted
+## Balanced journal can be posted
 
-Unbalanced journal is rejected
+## Unbalanced journal is rejected
 
-Posted journal can be reversed
+## Posted journal can be reversed
 
-Trial balance is generated correctly
+## Trial balance is generated correctly
 
-Automated financial tests pass
+## Automated financial tests pass
 
 Once this milestone is complete, you'll have built the central component of a genuine accounting application rather than just a collection of forms and database tables.
 

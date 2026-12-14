@@ -106,7 +106,7 @@ For example:
 ADD PRICE TO TOTAL.
 ```
 
-or:
+Or:
 
 ```cobol
 MOVE CUSTOMER-NAME TO DISPLAY-NAME.
@@ -277,7 +277,7 @@ You will frequently see something like:
 PIC X(30)
 ```
 
-or:
+Or:
 
 ```cobol
 PIC 9(10)
@@ -293,19 +293,19 @@ For example:
 PIC X(30)
 ```
 
-means approximately:
+Means approximately:
 
 ```text
 30 characters
 ```
 
-while:
+While:
 
 ```cobol
 PIC 9(5)
 ```
 
-means:
+Means:
 
 ```text
 5 numeric digits
@@ -317,7 +317,7 @@ And:
 PIC 9(7)V99
 ```
 
-represents a numeric value with:
+Represents a numeric value with:
 
 ```text
 7 digits before the decimal point
@@ -549,7 +549,7 @@ You might expect:
 2029
 ```
 
-to mean that COBOL should have disappeared.
+To mean that COBOL should have disappeared.
 
 But many organizations built enormous systems around COBOL.
 

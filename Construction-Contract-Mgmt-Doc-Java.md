@@ -26,25 +26,25 @@ ABC Construction Ltd.
 
 **Construction Project**
 
-Residential Apartment Project
+## Residential Apartment Project
 
-Budget: $20 million
+## Budget: $20 million
 
-Main Contract
+## Main Contract
 
-Client • $20M
+## Client • $20M
 
-Subcontracts
+## Subcontracts
 
-Labor • $6M
+## Labor • $6M
 
-Supply Contracts
+## Supply Contracts
 
-Materials • $5M
+## Materials • $5M
 
-Service Contracts
+## Service Contracts
 
-Consulting • $1M
+## Consulting • $1M
 
 Illustrative contract values, not an actual project budget breakdown.
 
@@ -116,31 +116,31 @@ For a learning project, you do not need to install all these components immediat
 
 ### **Why a modular monolith instead of microservices?**
 
-One Spring Boot App
+## One Spring Boot App
 
-Contract
+## Contract
 
-Project
+## Project
 
-Payment
+## Payment
 
-Approval
+## Approval
 
-Modular Monolith
+## Modular Monolith
 
-One deployable application with clear module boundaries
+## One deployable application with clear module boundaries
 
-Contract
+## Contract
 
-Project
+## Project
 
-Payment
+## Payment
 
-Approval
+## Approval
 
-Microservices
+## Microservices
 
-Independently deployed services communicating over a network
+## Independently deployed services communicating over a network
 
 A modular monolith is particularly appropriate because contract approval, change orders, payments, and settlement require strong transactional consistency.
 
@@ -157,65 +157,65 @@ Microservices are not inherently more mature. They become useful when organizati
 
 I recommend a five-layer logical architecture with supporting infrastructure.
 
-Presentation Layer
+## Presentation Layer
 
-Vue 3 · TypeScript · Element Plus
+## Vue 3 · TypeScript · Element Plus
 
-Project pages · Contract forms · Approval inbox · Dashboards
+## Project pages · Contract forms · Approval inbox · Dashboards
 
-HTTPS / REST / JSON
+## HTTPS / REST / JSON
 
-API & Security Layer
+## API & Security Layer
 
-Spring MVC · Spring Security · Validation
+## Spring MVC · Spring Security · Validation
 
-Authentication · Authorization · DTOs · Exception handling
+## Authentication · Authorization · DTOs · Exception handling
 
-Application & Domain Layer
+## Application & Domain Layer
 
-Project
+## Project
 
-Contract
+## Contract
 
-Partner
+## Partner
 
-Approval
+## Approval
 
-Change Order
+## Change Order
 
-Payment
+## Payment
 
-Settlement
+## Settlement
 
-Document
+## Document
 
-Reporting
+## Reporting
 
-Business rules · Transactions · Domain events
+## Business rules · Transactions · Domain events
 
-Persistence & Integration Layer
+## Persistence & Integration Layer
 
-Spring Data JPA · Hibernate · Flyway · Storage adapters
+## Spring Data JPA · Hibernate · Flyway · Storage adapters
 
-MySQL
+## MySQL
 
-Business data
+## Business data
 
-Object Storage
+## Object Storage
 
-Contract files
+## Contract files
 
-Redis
+## Redis
 
-Optional cache
+## Optional cache
 
-Security
+## Security
 
-Audit
+## Audit
 
-Monitoring
+## Monitoring
 
-Notifications
+## Notifications
 
 ### **How a typical request works**
 
@@ -241,9 +241,11 @@ For a growing enterprise system, I recommend **package by feature**, with consis
 
 **Backend project structure**
 
-&#x20;Copy
+## Copy
 
 construction-contract-management/\
+
+```
 ├── backend/\
 │   ├── pom.xml\
 │   └── src/main/\
@@ -273,6 +275,7 @@ construction-contract-management/\
 ├── deploy/\
 ├── docs/\
 └── README.md
+```
 
 ### **Inside the contract module**
 
@@ -449,7 +452,7 @@ A change order can have a positive, negative, or zero financial adjustment.
 
 For example:
 
-Example: Contract financial position
+## Example: Contract financial position
 
 | Original contract value    | $1,000,000     |
 | -------------------------- | -------------- |
@@ -488,35 +491,35 @@ A contract does not simply exist or not exist. It passes through a lifecycle wit
 
 **DRAFT**
 
-Contract preparation
+## Contract preparation
 
 **PENDING_APPROVAL**
 
-Internal review
+## Internal review
 
-Approved
+## Approved
 
 **APPROVED**
 
-Authorized for signing
+## Authorized for signing
 
 **EXECUTED**
 
-Signed and legally executed
+## Signed and legally executed
 
 **ACTIVE**
 
-Work and payments in progress
+## Work and payments in progress
 
-COMPLETED
+## COMPLETED
 
-Obligations fulfilled
+## Obligations fulfilled
 
-TERMINATED
+## TERMINATED
 
-Early termination
+## Early termination
 
-After completion: final settlement, closeout, and archival
+## After completion: final settlement, closeout, and archival
 
 This is a simplified workflow. Real contracts can be returned for revision, rejected, suspended, disputed, or terminated early. Financial settlement and closeout may also have separate statuses.
 
@@ -689,19 +692,19 @@ A common architecture is:
 
 **Vue Frontend**
 
-Upload contract PDF
+## Upload contract PDF
 
 **Spring Boot Document Service**
 
-Authorization · Validation · Metadata · Malware scanning
+## Authorization · Validation · Metadata · Malware scanning
 
 **MySQL**
 
-File metadata, versions, ownership
+## File metadata, versions, ownership
 
 **Object Storage**
 
-Actual PDF and document bytes
+## Actual PDF and document bytes
 
 A document version should include the object key, original filename, MIME type, byte size, checksum, uploader, and upload time.
 
@@ -742,23 +745,23 @@ frontend/src/
 
 A useful contract detail page would contain tabs for overview, parties, terms, documents, approvals, changes, payments, obligations, and history.
 
-Contract Detail
+## Contract Detail
 
-CON-2026-000123
+## CON-2026-000123
 
-Active
+## Active
 
 ## **Electrical Installation Subcontract**
 
-Original Value
+## Original Value
 
 ## **$850,000**
 
-Revised Value
+## Revised Value
 
 ## **$910,000**
 
-OverviewChangesPaymentsDocuments
+## OverviewChangesPaymentsDocuments
 
 | Project    | Residential Apartment |
 | ---------- | --------------------- |
@@ -776,15 +779,15 @@ I suggest dividing development into six phases. Each phase should produce a work
 
 **Foundation & Infrastructure**
 
-1–2 weeks
+## 1–2 weeks
 
-Create Spring Boot and Vue projects
+## Create Spring Boot and Vue projects
 
-Configure MySQL, Flyway and Docker Compose
+## Configure MySQL, Flyway and Docker Compose
 
-Implement authentication, users and roles
+## Implement authentication, users and roles
 
-Add API documentation, error handling and automated tests
+## Add API documentation, error handling and automated tests
 
 Milestone: Users can log in and access protected pages.
 
@@ -792,15 +795,15 @@ Milestone: Users can log in and access protected pages.
 
 **Core Contract Management**
 
-2–3 weeks
+## 2–3 weeks
 
-Create project and business partner modules
+## Create project and business partner modules
 
-Implement contract CRUD and searching
+## Implement contract CRUD and searching
 
-Add contract types, status and lifecycle rules
+## Add contract types, status and lifecycle rules
 
-Implement project-level access control
+## Implement project-level access control
 
 Milestone: Users can create and manage draft contracts.
 
@@ -808,15 +811,15 @@ Milestone: Users can create and manage draft contracts.
 
 **Approvals & Documents**
 
-2–3 weeks
+## 2–3 weeks
 
-Build approval tasks and decision history
+## Build approval tasks and decision history
 
-Implement submit, approve, reject and return
+## Implement submit, approve, reject and return
 
-Add document upload and version history
+## Add document upload and version history
 
-Implement approval notifications and audit logs
+## Implement approval notifications and audit logs
 
 Milestone: Contracts can be reviewed, approved and documented.
 
@@ -824,15 +827,15 @@ Milestone: Contracts can be reviewed, approved and documented.
 
 **Construction Financial Workflows**
 
-3–4 weeks
+## 3–4 weeks
 
-Implement change orders and revised contract values
+## Implement change orders and revised contract values
 
-Build progress payment applications and certificates
+## Build progress payment applications and certificates
 
-Record actual payments and retention
+## Record actual payments and retention
 
-Implement basic final settlement
+## Implement basic final settlement
 
 Milestone: Users can track contract changes and financial progress.
 
@@ -840,15 +843,15 @@ Milestone: Users can track contract changes and financial progress.
 
 **Reporting & Advanced Features**
 
-2–3 weeks
+## 2–3 weeks
 
-Build dashboards and financial reports
+## Build dashboards and financial reports
 
-Add contract milestones and deadline reminders
+## Add contract milestones and deadline reminders
 
-Introduce configurable approval workflows if needed
+## Introduce configurable approval workflows if needed
 
-Add export, search and performance optimizations
+## Add export, search and performance optimizations
 
 Milestone: Managers can monitor project contract performance.
 
@@ -856,15 +859,15 @@ Milestone: Managers can monitor project contract performance.
 
 **Production Readiness**
 
-2–3 weeks
+## 2–3 weeks
 
-Integration and end-to-end testing
+## Integration and end-to-end testing
 
-Security and concurrency testing
+## Security and concurrency testing
 
-Docker deployment with Nginx and HTTPS
+## Docker deployment with Nginx and HTTPS
 
-Backups, monitoring, logging and CI/CD
+## Backups, monitoring, logging and CI/CD
 
 Milestone: A deployable, tested application with operational documentation.
 
@@ -902,25 +905,25 @@ For your initial deployment, Docker Compose is entirely reasonable.
 
 **Web Browser**
 
-HTTPS
+## HTTPS
 
 **Nginx**
 
-TLS termination · Vue static files · Reverse proxy
+## TLS termination · Vue static files · Reverse proxy
 
 **Spring Boot Container**
 
-REST API · Business modules · Security
+## REST API · Business modules · Security
 
 **MySQL**
 
-Persistent volume
+## Persistent volume
 
 **File Storage**
 
-Persistent documents
+## Persistent documents
 
-Backups · Monitoring · Health checks · Secrets
+## Backups · Monitoring · Health checks · Secrets
 
 For a small server, use one Spring Boot container initially. MySQL and document storage should have persistent volumes and tested backups.
 

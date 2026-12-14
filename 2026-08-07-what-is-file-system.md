@@ -1,5 +1,7 @@
-with chatgpt
+## With chatgpt
+
 # what is file system?
+
 A **file system** is the method an operating system uses to **organize, store, retrieve, and manage files and folders** on a storage device such as a hard drive, SSD, USB drive, or memory card.
 
 Think of it like a library:
@@ -57,8 +59,6 @@ The history of file systems is closely connected to the history of **computers, 
 The main evolution can be understood as:
 
 **No file system → Simple sequential storage → Hierarchical file systems → Database-like modern file systems → Distributed and cloud file systems**
-
-
 
 ## 1. Before File Systems (1940s–1950s): No Real File System
 
@@ -228,7 +228,7 @@ The UNIX operating system introduced a very influential file system design.
 
 Created at Bell Labs:
 
-Bell Labs
+## Bell Labs
 
 UNIX introduced several concepts that still exist today.
 
@@ -256,7 +256,7 @@ For example:
 /dev/sda
 ```
 
-represents a disk device.
+Represents a disk device.
 
 This simplified programming:
 
@@ -269,7 +269,7 @@ write()
 close()
 ```
 
-for many different resources.
+For many different resources.
 
 ---
 
@@ -327,9 +327,9 @@ Personal computers created a new requirement:
 
 Microsoft introduced:
 
-Microsoft
+## Microsoft
 
-the FAT (File Allocation Table) system.
+The FAT (File Allocation Table) system.
 
 Used by:
 
@@ -404,7 +404,7 @@ Problems:
 
 Windows introduced:
 
-NTFS
+## NTFS
 
 NTFS was designed for professional operating systems.
 
@@ -549,9 +549,9 @@ SSDs required new techniques.
 
 Apple created:
 
-APFS
+## APFS
 
-for modern devices.
+For modern devices.
 
 Designed for:
 
@@ -569,7 +569,7 @@ Instead of:
 Modify old data
 ```
 
-do:
+Do:
 
 ```
 Create new version
@@ -597,7 +597,7 @@ Distributed file systems.
 
 Example:
 
-Google File System
+## Google File System
 
 Architecture:
 
@@ -645,7 +645,7 @@ The user sees:
 myfile.txt
 ```
 
-but internally:
+But internally:
 
 ```
 User
@@ -683,27 +683,27 @@ The history of file systems is the history of solving increasingly difficult que
 
 ### 1. Where is my data?
 
-→ File allocation
+## → File allocation
 
 ### 2. How do I organize millions of files?
 
-→ Directories
+## → Directories
 
 ### 3. How do many users share data safely?
 
-→ Permissions
+## → Permissions
 
 ### 4. How do we survive crashes?
 
-→ Journaling
+## → Journaling
 
 ### 5. How do we store petabytes of data?
 
-→ Distributed file systems
+## → Distributed file systems
 
 ### 6. How do we manage billions of devices?
 
-→ Cloud and object storage
+## → Cloud and object storage
 
 So the fundamental evolution is:
 
@@ -827,7 +827,7 @@ Example:
 /home/mike/photo.jpg
 ```
 
-does not mean:
+Does not mean:
 
 ```
 Disk location:
@@ -1498,7 +1498,7 @@ Directory entry:
 hello.txt → inode 100
 ```
 
-inode:
+Inode:
 
 ```
 inode 100
@@ -1683,7 +1683,7 @@ Return bytes
 
 Example:
 
-inode:
+Inode:
 
 ```
 hello.txt
@@ -1805,7 +1805,7 @@ Block 4
 Block 5
 ```
 
-are available.
+Are available.
 
 ---
 
@@ -1819,7 +1819,7 @@ Example:
 /home/mike
 ```
 
-contains:
+Contains:
 
 ```
 Directory data:
@@ -1837,7 +1837,7 @@ When you type:
 ls
 ```
 
-the system:
+The system:
 
 1. Opens directory file
 2. Reads entries
@@ -1993,7 +1993,7 @@ Instead of modifying:
 Old data
 ```
 
-they create:
+They create:
 
 ```
 New data copy
@@ -2034,7 +2034,7 @@ Instead of:
 AAAAAA
 ```
 
-store:
+Store:
 
 ```
 A × 6
@@ -2706,7 +2706,7 @@ Instead of:
 Modify old block
 ```
 
-do:
+Do:
 
 ```
 Create new block
@@ -2872,7 +2872,8 @@ A practical sequence:
 ## Beginner → Intermediate
 
 **Operating System Concepts**
-(usually called "The Dinosaur Book")
+
+## (usually called "The Dinosaur Book")
 
 Focus on:
 

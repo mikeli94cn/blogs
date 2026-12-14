@@ -146,7 +146,7 @@ For example:
 System.out.println("Hello");
 ```
 
-is compiled into bytecode:
+Is compiled into bytecode:
 
 ```text
 Hello.java
@@ -198,7 +198,7 @@ This is the traditional entry point for a Java application.
 System.out.println("Hello, Java!");
 ```
 
-prints text to the console.
+Prints text to the console.
 
 ---
 
@@ -264,7 +264,7 @@ native machine code
 CPU
 ```
 
-while Java traditionally follows:
+While Java traditionally follows:
 
 ```text
 Java source
@@ -853,7 +853,7 @@ Java's particularly important historical contribution was combining:
 
 > **OOP + managed memory + virtual machine + portability + networking + large standard library**
 
-into a mainstream platform.
+Into a mainstream platform.
 
 ---
 

@@ -302,7 +302,7 @@ Therefore:
 *p = 20;
 ```
 
-changes `x`:
+Changes `x`:
 
 ```c
 printf("%d\n", x);  // 20
@@ -418,7 +418,7 @@ data
 functions
 ```
 
-rather than naturally combining them into objects.
+Rather than naturally combining them into objects.
 
 That's one of the foundations on which later object-oriented languages built more abstraction.
 

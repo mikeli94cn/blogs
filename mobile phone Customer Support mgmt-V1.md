@@ -16,19 +16,19 @@ The system should support three major groups of users.
 
 **Customer**
 
-Submit feedback and track requests
+## Submit feedback and track requests
 
 **Support Agent**
 
-Respond to and resolve tickets
+## Respond to and resolve tickets
 
 **Administrator**
 
-Manage agents, rules, and reports
+## Manage agents, rules, and reports
 
 ---
 
-Typical customer support workflow
+## Typical customer support workflow
 
 ### Example: Mobile phone customer complaint
 
@@ -90,8 +90,6 @@ Repository
    ↓
 MySQL Database
 ```
-
-
 
 For example, `TicketController` receives a request, `TicketService` validates the business rules, and `TicketRepository` persists the ticket.
 
@@ -176,8 +174,6 @@ CREATE TABLE tickets (
 );
 ```
 
-
-
 Flyway migrations should add foreign keys and appropriate indexes, including indexes for customer, assigned agent, status, and creation date.
 
 The `version` column supports optimistic locking to prevent agents from silently overwriting concurrent changes.
@@ -186,17 +182,17 @@ The `version` column supports optimistic locking to prevent agents from silently
 
 A ticket should not allow arbitrary status changes.
 
-OPEN
+## OPEN
 
-IN\_PROGRESS
+## IN\_PROGRESS
 
-WAITING\_CUSTOMER
+## WAITING\_CUSTOMER
 
-Agent needs more information
+## Agent needs more information
 
-WAITING\_INTERNAL
+## WAITING\_INTERNAL
 
-Waiting for another team
+## Waiting for another team
 
 **RESOLVED**
 
@@ -237,8 +233,6 @@ Content-Type: application/json
 Authorization: Bearer <access-token>
 ```
 
-
-
 ```
 {
   "subject": "Phone battery drains quickly",
@@ -249,23 +243,17 @@ Authorization: Bearer <access-token>
 }
 ```
 
-
-
 The backend should derive `customerId` from the authenticated user, not accept it blindly from the request. Similarly, customers should not be allowed to grant themselves high-priority service or assign their own agents.
 
 ## 8\. Frontend application design
 
 I suggest building two web portals using Vue 3 and Element Plus.
 
-
-
 **Customer Support Portal**
 
 Customers can register, select a product, submit feedback, create tickets, upload screenshots, communicate with agents, and check resolution progress.
 
 ---
-
-
 
 **Agent and Administrator Portal**
 
@@ -428,7 +416,8 @@ ticket\
 notification\
 knowledgebase\
 sla\
-reporting
+
+## Reporting
 
 Each business module should contain appropriate controller, application service, domain, DTO, mapper, and persistence components.
 
@@ -452,7 +441,8 @@ TicketAssignment\
 Notification\
 KnowledgeArticle\
 SlaPolicy\
-SatisfactionSurvey
+
+## SatisfactionSurvey
 
 Important relationships:
 
@@ -481,7 +471,8 @@ IN_PROGRESS\
 WAITING_CUSTOMER\
 WAITING_INTERNAL\
 RESOLVED\
-CLOSED
+
+## CLOSED
 
 Implement explicit status transition rules.
 
@@ -552,7 +543,8 @@ Ticket attachments\
 Ticket assignment\
 Knowledge-base articles\
 Notifications\
-Reporting
+
+## Reporting
 
 Use consistent response contracts.
 
@@ -679,6 +671,7 @@ docs/database-design.md\
 docs/api-design.md\
 docs/security.md\
 docs/deployment.md\
+
 docs/development-roadmap.md
 
 Document:
@@ -698,27 +691,35 @@ Provide Mermaid diagrams where useful.
 Implement the project in milestones.
 
 Milestone 1:\
+
 Project skeleton, Docker Compose, MySQL, Flyway, basic health endpoint.
 
 Milestone 2:\
+
 Identity, authentication, authorization, customer profiles.
 
 Milestone 3:\
+
 Product catalog, customer devices, feedback management.
 
 Milestone 4:\
+
 Ticket management, lifecycle, assignment, audit history.
 
 Milestone 5:\
+
 Ticket messages, internal notes, file attachments.
 
 Milestone 6:\
+
 Vue customer portal and agent/admin portal.
 
 Milestone 7:\
+
 Integration tests, security review, Docker deployment.
 
 Milestone 8:\
+
 Notifications, SLA, knowledge base, satisfaction surveys, analytics.
 
 For every milestone:
@@ -779,8 +780,6 @@ Make Milestone 1 runnable with Docker Compose and verify the Spring Boot applica
 
 Do not proceed to Milestone 2 until I review the results.
 
-
-
 ---
 
 ## 11\. Suggested project repository
@@ -816,8 +815,6 @@ customer-support-system/
 └── README.md
 ```
 
-
-
 ### Running the project with AI coding tools
 
 Since you are using Claude Code, Codex, and Cursor, you can use any one of them to start the project.
@@ -828,8 +825,6 @@ cd customer-support-system
 git init
 ```
 
-
-
 Then launch your preferred tool\:
 
 **Claude Code** Terminal agent
@@ -838,8 +833,6 @@ Then launch your preferred tool\:
 claude
 ```
 
-
-
 ---
 
 **OpenAI Codex** Terminal agent
@@ -847,8 +840,6 @@ claude
 ```
 codex
 ```
-
-
 
 ---
 
@@ -862,23 +853,17 @@ Use one tool as the primary implementation agent and the others for code review 
 
 Once the MVP is stable, the system could evolve toward capabilities found in professional platforms such as Zendesk, Freshdesk, or Salesforce Service Cloud\.
 
-
-
 **Omnichannel support**
 
 Combine website forms, email, live chat, mobile app feedback, and other channels into a unified ticket queue.
 
 ---
 
-
-
 **Advanced analytics and SLA**
 
 Measure first response time, resolution time, overdue tickets, customer satisfaction, and recurring phone defects.
 
 ---
-
-
 
 **AI-assisted customer support**
 
@@ -892,33 +877,33 @@ Before implementation, these are the most important product decisions.
 
 What type of B2C business will use the system?
 
-Mobile phone manufacturer
+## Mobile phone manufacturer
 
-Mobile phone retailer
+## Mobile phone retailer
 
-Phone repair service company
+## Phone repair service company
 
-General B2C company (multi-industry)
+## General B2C company (multi-industry)
 
 ---
 
 How should customers submit feedback initially?
 
-Website / mobile browser
+## Website / mobile browser
 
-Website + mobile app API
+## Website + mobile app API
 
-Website + email + live chat
+## Website + email + live chat
 
 ---
 
-Expected initial scale
+## Expected initial scale
 
-Small business (1–10 support agents)
+## Small business (1–10 support agents)
 
-Medium business (10–100 agents)
+## Medium business (10–100 agents)
 
-Enterprise / multiple departments
+## Enterprise / multiple departments
 
 [Customize my architecture and coding prompt]
 

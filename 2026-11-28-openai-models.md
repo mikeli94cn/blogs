@@ -1,6 +1,6 @@
 # OpenAI's Leading AI Models
 
-[OpenAI](https://openai.com/?utm_source=chatgpt.com) is one of the leading artificial intelligence research and technology companies, alongside Google DeepMind and Anthropic. Founded in 2015, it became widely known for its GPT model family and the launch of ChatGPT in November 2022.
+[OpenAI](https://openai.com/) is one of the leading artificial intelligence research and technology companies, alongside Google DeepMind and Anthropic. Founded in 2015, it became widely known for its GPT model family and the launch of ChatGPT in November 2022.
 
 OpenAI's model ecosystem covers several major areas:
 
@@ -49,13 +49,14 @@ Autonomous task execution
 
 ## 2. Current flagship models — GPT-6 series
 
-As of **November 28, 2026**, OpenAI's leading API models are GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna. Astra and Sol were introduced on November 17, 2026. [OpenAI Developers](https://developers.openai.com/api/docs/models?utm_source=chatgpt.com)
+As of **November 28, 2026**, OpenAI's leading API models are GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna. Astra and Sol were introduced on November 17, 2026. [OpenAI Developers](https://developers.openai.com/api/docs/models)
 
 ### 2.1 GPT-6.2 Astra — Most powerful model
 
 Astra is OpenAI's flagship model for its most demanding tasks.
 
 **Main capabilities:**
+
 - Advanced logical and mathematical reasoning.
 - Large-scale software engineering.
 - Complex system architecture design.
@@ -71,6 +72,7 @@ Astra is OpenAI's flagship model for its most demanding tasks.
 Sol balances intelligence, execution speed and operational cost.
 
 **Main capabilities:**
+
 - Everyday software development.
 - Code generation and debugging.
 - Technical documentation.
@@ -87,6 +89,7 @@ Sol is the model I would recommend starting with for most programming tasks.
 Terra is particularly useful for tasks involving visual information and graphical interfaces.
 
 **Main capabilities:**
+
 - Screenshot interpretation.
 - Browser and desktop application operation.
 - Chart and diagram analysis.
@@ -101,6 +104,7 @@ Terra is particularly useful for tasks involving visual information and graphica
 Luna is designed for frequent, well-defined tasks where efficiency matters.
 
 **Main capabilities:**
+
 - Information extraction.
 - Text classification.
 - Simple code modification.
@@ -110,7 +114,7 @@ Luna is designed for frequent, well-defined tasks where efficiency matters.
 
 **Suitable for:** enterprise automation, customer support systems and cost-sensitive applications.
 
-These four models form a hierarchy of capability and cost, although actual performance depends on the task. [OpenAI Developers](https://developers.openai.com/api/docs/guides/model-selection?utm_source=chatgpt.com)
+These four models form a hierarchy of capability and cost, although actual performance depends on the task. [OpenAI Developers](https://developers.openai.com/api/docs/guides/model-selection)
 
 ## 3. Flagship model comparison
 
@@ -138,7 +142,7 @@ Standard prices in USD per million tokens:
 | GPT-6.1 Terra | $1.00 | $5.00 | `gpt-6.1-terra` |
 | GPT-6 Luna | $0.10 | $0.50 | `gpt-6-luna` |
 
-These are the published base API rates, not ChatGPT subscription prices. Additional pricing conditions may apply. [OpenAI Developers](https://developers.openai.com/api/docs/models?utm_source=chatgpt.com)
+These are the published base API rates, not ChatGPT subscription prices. Additional pricing conditions may apply. [OpenAI Developers](https://developers.openai.com/api/docs/models)
 
 ## 4. OpenAI reasoning technology
 
@@ -176,7 +180,7 @@ This means that **model selection and reasoning effort selection are two differe
 
 ## 5. Codex — Software engineering
 
-[OpenAI Codex](https://openai.com/codex/?utm_source=chatgpt.com) is OpenAI's dedicated software engineering agent.
+[OpenAI Codex](https://openai.com/codex/) is OpenAI's dedicated software engineering agent.
 
 An important distinction is that modern Codex is not simply one language model. It is a coding agent environment that can use different underlying models.
 
@@ -196,7 +200,7 @@ An important distinction is that modern Codex is not simply one language model. 
 
 Codex can read existing projects, generate and modify source code, execute shell commands, run tests, investigate errors, refactor applications and assist with deployment.
 
-Current Codex model options include GPT-6.2 Astra and GPT-6.2 Sol, depending on account access. [OpenAI Help Center](https://help-lb.openai.com/en/articles/20001275-chatgpt-work-and-codex?utm_source=chatgpt.com)
+Current Codex model options include GPT-6.2 Astra and GPT-6.2 Sol, depending on account access. [OpenAI Help Center](https://help-lb.openai.com/en/articles/20001275-chatgpt-work-and-codex)
 
 ### Codex model selection for Java development
 
@@ -233,7 +237,7 @@ OpenAI also develops dedicated image generation models.
 | GPT-Image-2.6 Sunburst | Detailed professional visual work |
 | GPT-Image-2.6 Flare | Rapid image generation and iteration |
 
-The GPT-Image-2.6 family is among the latest image models listed in OpenAI's official model catalog. [OpenAI Developers](https://developers.openai.com/api/docs/models?utm_source=chatgpt.com)
+The GPT-Image-2.6 family is among the latest image models listed in OpenAI's official model catalog. [OpenAI Developers](https://developers.openai.com/api/docs/models)
 
 Typical applications include website assets, product illustrations, advertising materials, concept art, UI mockups and photo editing.
 
@@ -252,7 +256,7 @@ OpenAI's audio ecosystem covers automatic speech recognition, text-to-speech gen
 | GPT-Realtime-2.1 mini | Economical real-time interaction |
 | GPT-Realtime-Translate | Live speech-to-speech translation |
 
-These models can support applications such as voice assistants, intelligent customer service, meeting transcription, language learning and telephone-based AI agents. [OpenAI Developers](https://developers.openai.com/api/docs/models?utm_source=chatgpt.com)
+These models can support applications such as voice assistants, intelligent customer service, meeting transcription, language learning and telephone-based AI agents. [OpenAI Developers](https://developers.openai.com/api/docs/models)
 
 ## 8. Embedding models
 
@@ -389,13 +393,13 @@ OpenAI
 
 | Resource | Purpose |
 |---|---|
-| [OpenAI Model Catalog](https://developers.openai.com/api/docs/models?utm_source=chatgpt.com) | Current models and technical specifications |
-| [OpenAI Model Selection Guide](https://developers.openai.com/api/docs/guides/model-selection?utm_source=chatgpt.com) | Choosing suitable models |
-| [GPT-6.2 Introduction](https://openai.com/index/introducing-gpt-6-2-astra-sol/?utm_source=chatgpt.com) | Latest flagship model capabilities |
-| [OpenAI Release Notes](https://help.openai.com/en/articles/9624314-model-release-notes?utm_source=chatgpt.com) | Model releases and updates |
-| [OpenAI Developer Platform](https://developers.openai.com/?utm_source=chatgpt.com) | API development documentation |
-| [OpenAI Java SDK](https://github.com/openai/openai-java?utm_source=chatgpt.com) | Java application integration |
-| [Codex Documentation](https://developers.openai.com/codex/?utm_source=chatgpt.com) | AI-assisted software engineering |
+| [OpenAI Model Catalog](https://developers.openai.com/api/docs/models) | Current models and technical specifications |
+| [OpenAI Model Selection Guide](https://developers.openai.com/api/docs/guides/model-selection) | Choosing suitable models |
+| [GPT-6.2 Introduction](https://openai.com/index/introducing-gpt-6-2-astra-sol/) | Latest flagship model capabilities |
+| [OpenAI Release Notes](https://help.openai.com/en/articles/9624314-model-release-notes) | Model releases and updates |
+| [OpenAI Developer Platform](https://developers.openai.com/) | API development documentation |
+| [OpenAI Java SDK](https://github.com/openai/openai-java) | Java application integration |
+| [Codex Documentation](https://developers.openai.com/codex/) | AI-assisted software engineering |
 
 **My recommendation for your software engineering learning and development:** primarily use GPT-6.2 Sol for everyday implementation, GPT-6.2 Astra for complex architecture and engineering problems, and GPT-6 Luna when building high-volume AI-powered business applications.
 

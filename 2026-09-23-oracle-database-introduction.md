@@ -101,7 +101,7 @@ SELECT *
 FROM student;
 ```
 
-means:
+Means:
 
 > Give me all students.
 
@@ -142,7 +142,7 @@ CRUD is extremely important for backend development.
 
 # 4. Tables and relationships
 
-The major idea behind relational databases isn't simply "data in tables."
+## The major idea behind relational databases isn't simply "data in tables."
 
 It is also:
 
@@ -158,7 +158,7 @@ name
 email
 ```
 
-and:
+And:
 
 ```text
 COURSE
@@ -210,7 +210,7 @@ Here:
 id
 ```
 
-is the primary key.
+Is the primary key.
 
 Therefore:
 
@@ -278,7 +278,7 @@ For example, Oracle traditionally uses:
 VARCHAR2
 ```
 
-rather than simply:
+Rather than simply:
 
 ```sql
 VARCHAR
@@ -436,7 +436,7 @@ A → -$100
 B → ERROR
 ```
 
-leaving the database inconsistent.
+Leaving the database inconsistent.
 
 A transaction gives you:
 
@@ -447,7 +447,7 @@ BEGIN
 COMMIT
 ```
 
-or:
+Or:
 
 ```text
 BEGIN
@@ -512,7 +512,7 @@ STUDENT
 10,000,000 rows
 ```
 
-and execute:
+And execute:
 
 ```sql
 SELECT *

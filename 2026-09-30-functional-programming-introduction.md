@@ -5,6 +5,7 @@
 A simple way to understand it is:
 
 > **Object-oriented programming asks:** “What objects have state and behavior?”
+
 > **Functional programming asks:** “What functions transform this data into other data?”
 
 ---
@@ -128,7 +129,7 @@ Then:
 System.out.println(square.apply(5));
 ```
 
-produces:
+Produces:
 
 ```text
 25
@@ -161,7 +162,7 @@ filter(...)
 map(...)
 ```
 
-receive functions:
+Receive functions:
 
 ```text
 x -> x > 10
@@ -258,7 +259,7 @@ int square(int x) {
 }
 ```
 
-is pure.
+Is pure.
 
 But:
 
@@ -271,7 +272,7 @@ int add(int x) {
 }
 ```
 
-is not pure because it modifies external state.
+Is not pure because it modifies external state.
 
 ---
 
@@ -289,7 +290,7 @@ object
    └── change state
 ```
 
-we prefer:
+We prefer:
 
 ```text
 old data
@@ -338,7 +339,7 @@ For example:
 square(5)
 ```
 
-always means:
+Always means:
 
 ```java
 25
@@ -350,7 +351,7 @@ So:
 int x = square(5);
 ```
 
-is equivalent to:
+Is equivalent to:
 
 ```java
 int x = 25;
@@ -383,7 +384,7 @@ We can compose them:
 g(f(x))
 ```
 
-which means:
+Which means:
 
 ```text
 x
@@ -799,7 +800,7 @@ You can test:
 square(5) == 25
 ```
 
-without setting up complicated object state.
+Without setting up complicated object state.
 
 ### Fewer shared-state problems
 
@@ -813,7 +814,7 @@ Thread A ──┐
 Thread B ──┘
 ```
 
-we prefer:
+We prefer:
 
 ```text
 Thread A → independent data
@@ -834,7 +835,7 @@ filter
 reduce
 ```
 
-are now common in:
+Are now common in:
 
 * Java
 * JavaScript

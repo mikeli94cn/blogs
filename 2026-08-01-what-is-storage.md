@@ -1,4 +1,5 @@
-with chatgpt
+## With chatgpt
+
 # What Is Storage?
 
 In computing, **storage** is the mechanism for **keeping digital information so that it remains available after the program stops running or the computer loses power**.
@@ -641,9 +642,9 @@ The invention of the hard disk was a major revolution.
 
 The first commercial hard disk was introduced by:
 
-IBM
+## IBM
 
-in 1956.
+In 1956.
 
 Early disks were enormous:
 
@@ -981,7 +982,7 @@ Instead of one machine:
 One disk
 ```
 
-use:
+Use:
 
 ```text
 Thousands of computers
@@ -1243,7 +1244,7 @@ A write operation means:
 
 > Transform digital information into a physical state.
 
-Example: SSD
+## Example: SSD
 
 Program wants to store:
 
@@ -1465,7 +1466,7 @@ If a bit changes:
 1010001
 ```
 
-the system can recover the original.
+The system can recover the original.
 
 ---
 
@@ -1696,25 +1697,25 @@ From punch cards:
 hole / no hole
 ```
 
-to SSDs:
+To SSDs:
 
 ```
 electron charge levels
 ```
 
-to cloud storage:
+To cloud storage:
 
 ```
 distributed copies across thousands of machines
 ```
 
-the fundamental idea never changed.
+The fundamental idea never changed.
 
 > **Storage is the engineering of preserving information by controlling physical states and creating reliable mechanisms to write, locate, protect, and recover that information.**
 
 This is why storage is the foundation underneath:
 
-* file systems,
-* databases,
-* operating systems,
+* file systems
+* databases
+* operating systems
 * and modern cloud computing.

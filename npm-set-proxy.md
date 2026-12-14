@@ -1,4 +1,3 @@
-
 The error `ECONNRESET` means that the network connection was unexpectedly reset. Since you use a proxy on Ubuntu, npm may not be using your proxy correctly, or the proxied connection may have been interrupted.
 
 Previously, your Ubuntu proxy configuration used these ports:
@@ -104,7 +103,7 @@ Verify:
 env | grep -i proxy
 ```
 
-npm officially supports these HTTP and HTTPS proxy environment variables. [docs.npmjs.com](https://docs.npmjs.com/using-npm/config/?utm_source=chatgpt.com)
+Npm officially supports these HTTP and HTTPS proxy environment variables. [docs.npmjs.com](https://docs.npmjs.com/using-npm/config/)
 
 The difference between these two configuration methods is:
 
@@ -144,7 +143,7 @@ Since your Node.js and npm are already installed successfully through NVM, you c
 npm install -g openclaw@latest --allow-scripts=openclaw
 ```
 
-The `--allow-scripts=openclaw` option is included in the current official OpenClaw installation instructions and is particularly relevant to your npm 11.20.0 version. [GitHub](https://github.com/openclaw/docs/blob/main/docs/install/installer.md?utm_source=chatgpt.com)
+The `--allow-scripts=openclaw` option is included in the current official OpenClaw installation instructions and is particularly relevant to your npm 11.20.0 version. [GitHub](https://github.com/openclaw/docs/blob/main/docs/install/installer.md)
 
 After successful installation:
 

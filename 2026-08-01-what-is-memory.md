@@ -1,4 +1,5 @@
-with chatgpt
+## With chatgpt
+
 # What Is Memory?
 
 In computing, **memory** is the hardware that stores data and instructions so that the CPU can access them while a computer is running.
@@ -147,7 +148,7 @@ Example:
 Read address 1000
 ```
 
-returns:
+Returns:
 
 ```
 10101010
@@ -258,7 +259,7 @@ When people say:
 
 > "My computer has 16GB of memory"
 
-they usually mean RAM.
+They usually mean RAM.
 
 RAM stores:
 
@@ -353,7 +354,7 @@ The OS uses:
 * RAM
 * SSD space
 
-together.
+Together.
 
 Concept:
 
@@ -457,7 +458,7 @@ The variable:
 x = 10
 ```
 
-is stored somewhere in this memory area.
+Is stored somewhere in this memory area.
 
 ---
 
@@ -661,7 +662,6 @@ A useful mental model:
 
 > **Storage remembers. Memory thinks. CPU acts.**
 
-
 # History of Computer Memory
 
 The history of memory is the story of how computers learned to **store information temporarily in a fast, directly accessible form for computation**.
@@ -728,7 +728,7 @@ The first electronic computers did not have modern memory.
 
 Example:
 
-ENIAC
+## ENIAC
 
 Data was stored through:
 
@@ -754,7 +754,7 @@ One of the earliest true computer memories was **delay-line memory**.
 
 Used in:
 
-EDSAC
+## EDSAC
 
 The idea:
 
@@ -1044,7 +1044,7 @@ A program sees:
 Large continuous memory
 ```
 
-but physically:
+But physically:
 
 ```text
 Some data in RAM
@@ -1161,11 +1161,9 @@ Goal:
 
 Combine:
 
-RAM speed
+## RAM speed
 
-*
-
-Storage persistence
+## Storage persistence
 
 Examples:
 
@@ -1199,7 +1197,7 @@ Instead of making chips only wider:
 □□□□
 ```
 
-build layers:
+Build layers:
 
 ```text
 3D:
@@ -1290,7 +1288,6 @@ Quantum-scale physical states
 ```
 
 The history of memory is essentially the history of making **the physical representation of information faster, smaller, cheaper, and closer to the CPU.**
-
 
 # The Underlying Principle of Memory
 
@@ -1561,7 +1558,7 @@ The variable:
 sum
 ```
 
-is accessed repeatedly.
+Is accessed repeatedly.
 
 The CPU keeps it in cache.
 
@@ -1588,14 +1585,14 @@ If the program reads:
 A[0]
 ```
 
-it probably needs:
+It probably needs:
 
 ```text
 A[1]
 A[2]
 ```
 
-soon.
+Soon.
 
 So memory systems load blocks of nearby data.
 
@@ -1637,7 +1634,7 @@ A program thinks:
 Address 1000
 ```
 
-but the hardware may translate it to:
+But the hardware may translate it to:
 
 ```text
 Physical location 500000
@@ -1840,7 +1837,7 @@ But programmers use:
 int x = 10;
 ```
 
-not:
+Not:
 
 ```text
 Turn transistor #183728 ON

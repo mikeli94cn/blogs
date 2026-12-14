@@ -1,6 +1,6 @@
 # DeepSeek: Introduction to its leading AI models
 
-[DeepSeek](https://www.deepseek.com/?utm_source=chatgpt.com) is a Chinese artificial intelligence company founded in 2023 by Liang Wenfeng, headquartered in Hangzhou, China. It originated from the quantitative investment firm High-Flyer.
+[DeepSeek](https://www.deepseek.com/) is a Chinese artificial intelligence company founded in 2023 by Liang Wenfeng, headquartered in Hangzhou, China. It originated from the quantitative investment firm High-Flyer.
 
 DeepSeek has become a major competitor to OpenAI, Anthropic and Google, particularly in mathematical reasoning, software engineering and cost-efficient AI inference.
 
@@ -16,7 +16,7 @@ Unlike companies primarily offering proprietary models through cloud services, D
 
 ## 1. Current leading DeepSeek models
 
-As of **November 28, 2026**, DeepSeek officially offers two main general-purpose models through its API: DeepSeek V4.1 Flash and DeepSeek V4 Pro. [DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/pricing/?utm_source=chatgpt.com)
+As of **November 28, 2026**, DeepSeek officially offers two main general-purpose models through its API: DeepSeek V4.1 Flash and DeepSeek V4 Pro. [DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/pricing/)
 
 | Feature | DeepSeek V4.1 Flash | DeepSeek V4 Pro |
 |---|---|---|
@@ -51,7 +51,7 @@ Its main applications include:
 - Enterprise AI applications.
 - Large-scale API processing.
 
-In November 2026, DeepSeek also expanded its application APIs to support integrated capabilities such as web search, file input and URL reading. [deepseek.com](https://www.deepseek.com/en/news/?utm_source=chatgpt.com)
+In November 2026, DeepSeek also expanded its application APIs to support integrated capabilities such as web search, file input and URL reading. [deepseek.com](https://www.deepseek.com/en/news/)
 
 Its market positioning is broadly comparable to Google's Gemini Flash and other providers' cost-efficient general-purpose models. However, the Flash designation does not necessarily mean substantially weaker intelligence.
 
@@ -73,7 +73,7 @@ V4 Pro supports three reasoning effort levels:
 | High | Professional development and agent tasks |
 | Max | Particularly complex reasoning problems |
 
-It also supports the OpenAI Responses API and Anthropic-compatible interfaces, making integration with existing AI development tools easier. [DeepSeek API Docs](https://api-docs.deepseek.com/updates/?utm_source=chatgpt.com)
+It also supports the OpenAI Responses API and Anthropic-compatible interfaces, making integration with existing AI development tools easier. [DeepSeek API Docs](https://api-docs.deepseek.com/updates/)
 
 One important limitation is that V4 Pro currently does not support native image understanding. Also, because V4.1 Flash uses a newer architecture, Pro is not necessarily superior on every benchmark.
 
@@ -101,7 +101,7 @@ DeepSeek's model development can be divided into several generations.
 | September 2026 | DeepSeek V4.1 Flash | Native multimodal understanding |
 | October 2026 | DeepSeek V4.1 Flash-1017 | Improved coding and agent performance |
 
-The evolution of its API models and recent release dates is documented in the official DeepSeek release history. [deepseek.ai](https://deepseek.ai/deepseek-models?utm_source=chatgpt.com)
+The evolution of its API models and recent release dates is documented in the official DeepSeek release history. [deepseek.ai](https://deepseek.ai/deepseek-models)
 
 ### 2.1 DeepSeek V3
 
@@ -269,7 +269,7 @@ According to the official DeepSeek API pricing documentation, the following pric
 | Peak input, cache miss | $0.30 | $1.32 |
 | Peak output | $1.20 | $3.96 |
 
-Peak rates are twice the off-peak rates. [DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/pricing/?utm_source=chatgpt.com)
+Peak rates are twice the off-peak rates. [DeepSeek API Docs](https://api-docs.deepseek.com/quick_start/pricing/)
 
 For example, suppose your application consumes 10 million uncached input tokens and generates 2 million output tokens:
 
@@ -280,7 +280,7 @@ For example, suppose your application consumes 10 million uncached input tokens 
 
 This low API cost is one of DeepSeek's principal competitive advantages.
 
-Official reference: [DeepSeek Models and Pricing](https://api-docs.deepseek.com/quick_start/pricing/?utm_source=chatgpt.com)
+Official reference: [DeepSeek Models and Pricing](https://api-docs.deepseek.com/quick_start/pricing/)
 
 ---
 
@@ -308,15 +308,15 @@ DeepSeek's most distinctive advantage is its combination of competitive intellig
 
 ### 7.1 Official web application
 
-[DeepSeek Chat](https://chat.deepseek.com/?utm_source=chatgpt.com)
+[DeepSeek Chat](https://chat.deepseek.com/)
 
 Suitable for general conversations, learning, programming assistance, reasoning and web-assisted research.
 
 ### 7.2 DeepSeek API
 
-[DeepSeek API Platform](https://platform.deepseek.com/?utm_source=chatgpt.com)
+[DeepSeek API Platform](https://platform.deepseek.com/)
 
-[DeepSeek API Documentation](https://api-docs.deepseek.com/?utm_source=chatgpt.com)
+[DeepSeek API Documentation](https://api-docs.deepseek.com/)
 
 DeepSeek supports OpenAI-compatible and Anthropic-compatible API formats.
 
@@ -372,25 +372,25 @@ Since you are already using Claude Code, Codex and Cursor for Java software deve
 | Roo Code | DeepSeek-compatible provider |
 | Continue | Custom model provider |
 
-DeepSeek officially optimized its V4 models for Codex integration. Other tools' compatibility depends on their versions and provider settings. [DeepSeek API Docs](https://api-docs.deepseek.com/updates/?utm_source=chatgpt.com)
+DeepSeek officially optimized its V4 models for Codex integration. Other tools' compatibility depends on their versions and provider settings. [DeepSeek API Docs](https://api-docs.deepseek.com/updates/)
 
 ### 7.4 Local model deployment
 
 DeepSeek's downloadable models can be found at:
 
-[DeepSeek GitHub repositories](https://github.com/deepseek-ai?utm_source=chatgpt.com)
+[DeepSeek GitHub repositories](https://github.com/deepseek-ai)
 
-[DeepSeek Hugging Face repositories](https://huggingface.co/deepseek-ai?utm_source=chatgpt.com)
+[DeepSeek Hugging Face repositories](https://huggingface.co/deepseek-ai)
 
 Common local inference frameworks include:
 
 | Framework | Suitable scenario |
 |---|---|
-| [Ollama](https://ollama.com/?utm_source=chatgpt.com) | Easy personal deployment |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp?utm_source=chatgpt.com) | CPU and quantized inference |
-| [vLLM](https://github.com/vllm-project/vllm?utm_source=chatgpt.com) | High-throughput GPU serving |
-| [SGLang](https://github.com/sgl-project/sglang?utm_source=chatgpt.com) | Advanced model serving |
-| [LM Studio](https://lmstudio.ai/?utm_source=chatgpt.com) | Graphical desktop interface |
+| [Ollama](https://ollama.com/) | Easy personal deployment |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | CPU and quantized inference |
+| [vLLM](https://github.com/vllm-project/vllm) | High-throughput GPU serving |
+| [SGLang](https://github.com/sgl-project/sglang) | Advanced model serving |
+| [LM Studio](https://lmstudio.ai/) | Graphical desktop interface |
 
 ---
 

@@ -104,7 +104,7 @@ You don't need:
 return
 ```
 
-for the final expression.
+For the final expression.
 
 ---
 
@@ -142,7 +142,7 @@ Scala encourages thinking in terms of:
 expression → value
 ```
 
-rather than:
+Rather than:
 
 ```text
 statement → side effect
@@ -186,7 +186,7 @@ val
 immutable data
 ```
 
-and allows:
+And allows:
 
 ```text
 var
@@ -194,7 +194,7 @@ var
 mutable state
 ```
 
-when necessary.
+When necessary.
 
 This is similar to the philosophy of F#, Clojure, and modern functional programming.
 
@@ -246,7 +246,7 @@ Then:
 square(5)
 ```
 
-gives:
+Gives:
 
 ```text
 25
@@ -425,7 +425,7 @@ match x with
 | _ -> "something else"
 ```
 
-and Haskell:
+And Haskell:
 
 ```haskell
 describe 0 = "zero"
@@ -571,7 +571,7 @@ Scala provides:
 Option[A]
 ```
 
-instead of relying on `null`.
+Instead of relying on `null`.
 
 It has two main forms:
 
@@ -621,7 +621,7 @@ Scala also traditionally uses:
 Either[A, B]
 ```
 
-to represent two possibilities.
+To represent two possibilities.
 
 For example:
 
@@ -674,7 +674,7 @@ It looks like a traditional loop:
 for (...)
 ```
 
-but it can actually represent operations over:
+But it can actually represent operations over:
 
 * collections
 * `Option`
@@ -800,7 +800,7 @@ Then:
 val p = Person("Alice")
 ```
 
-instead of:
+Instead of:
 
 ```scala
 val p = new Person("Alice")
@@ -1099,7 +1099,7 @@ Scala became particularly popular in:
 * backend systems
 * high-performance services
 
-because it combines functional abstractions with JVM infrastructure.
+Because it combines functional abstractions with JVM infrastructure.
 
 ---
 

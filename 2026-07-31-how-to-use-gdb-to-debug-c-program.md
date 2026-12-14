@@ -125,7 +125,7 @@ Inside gdb:
 (gdb) run
 ```
 
-or:
+Or:
 
 ```
 (gdb) r
@@ -153,7 +153,7 @@ For example, stop at `main`:
 (gdb) break main
 ```
 
-or:
+Or:
 
 ```
 (gdb) b main
@@ -189,7 +189,7 @@ Breakpoint 1, main () at sum.c:5
 (gdb) next
 ```
 
-or:
+Or:
 
 ```
 (gdb) n
@@ -225,13 +225,13 @@ If you have:
 calculate();
 ```
 
-use:
+Use:
 
 ```
 (gdb) step
 ```
 
-or:
+Or:
 
 ```
 (gdb) s
@@ -251,7 +251,7 @@ At any breakpoint:
 (gdb) print sum
 ```
 
-or:
+Or:
 
 ```
 (gdb) p sum
@@ -294,7 +294,7 @@ Instead of typing:
 p i
 ```
 
-every time:
+Every time:
 
 ```
 (gdb) display i
@@ -390,7 +390,7 @@ At a crash:
 (gdb) backtrace
 ```
 
-or:
+Or:
 
 ```
 (gdb) bt
@@ -456,7 +456,7 @@ Now:
 (gdb) bt
 ```
 
-shows:
+Shows:
 
 ```
 #0 main() at crash.c:7
@@ -468,7 +468,7 @@ You immediately know:
 *p = 10;
 ```
 
-caused the crash.
+Caused the crash.
 
 ---
 
@@ -512,7 +512,7 @@ Now whenever:
 sum = something;
 ```
 
-happens:
+Happens:
 
 ```
 Old value = 10
@@ -576,13 +576,13 @@ For debugging, avoid optimization:
 gcc -g -O0 program.c -o program
 ```
 
-because:
+Because:
 
 ```text
 -O2 / -O3
 ```
 
-may rearrange code and make debugging confusing.
+May rearrange code and make debugging confusing.
 
 ---
 
@@ -606,7 +606,7 @@ Then you can use:
 :Break main
 ```
 
-and step inside Vim.
+And step inside Vim.
 
 ---
 

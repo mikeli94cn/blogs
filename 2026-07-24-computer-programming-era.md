@@ -1,6 +1,6 @@
-with chatgpt
+## With chatgpt
 
-Q: i list programming era: 
+Q: i list programming era:
 ```text
 years - main language - technical main breakthrough
 1945-1955, assembly, hardware-oriented programming
@@ -11,9 +11,10 @@ years - main language - technical main breakthrough
 2010-2025, typescript, mobile web programming
 2025-future, python, ai programming
 ```
-do you agree with me? or do you have better classification?
+Do you agree with me? or do you have better classification?
 
 ---
+
 A:Yes—I think your framework is **very useful**, especially because you're intentionally describing **practical programming history through dominant technologies and breakthroughs**, rather than the formal 1GL/2GL/3GL classification.
 
 But I would make several important corrections. The biggest ones are **FORTRAN → batch**, **C → operating systems**, **C++ → GUI**, and especially **TypeScript → mobile web** and **Python → AI**.
@@ -69,7 +70,7 @@ The programmer had to understand the machine itself.
 
 # 2. 1955–1970: FORTRAN → High-Level Programming
 
-Here I would change your "batch handling system programming."
+## Here I would change your "batch handling system programming."
 
 FORTRAN's real breakthrough was:
 
@@ -85,7 +86,7 @@ ADD
 STORE
 ```
 
-you could write something resembling mathematics.
+You could write something resembling mathematics.
 
 ```fortran
 C = A + B
@@ -131,7 +132,7 @@ struct process {
 };
 ```
 
-while still manipulating:
+While still manipulating:
 
 ```text
 memory
@@ -167,7 +168,7 @@ Your:
 
 > C++ → GUI programming
 
-is slightly too narrow.
+Is slightly too narrow.
 
 I'd say:
 
@@ -195,7 +196,7 @@ behavior
 events
 ```
 
-which maps beautifully to OOP.
+Which maps beautifully to OOP.
 
 But this era also saw:
 
@@ -225,7 +226,7 @@ I'd write:
 
 > **Java + JavaScript + PHP + C#**
 
-because they occupied different parts of the Web era.
+Because they occupied different parts of the Web era.
 
 ```text
              INTERNET
@@ -314,7 +315,7 @@ So I would call this period:
 
 > **Mobile + Cloud + Data**
 
-rather than simply "mobile web."
+## Rather than simply "mobile web."
 
 ---
 
@@ -600,13 +601,14 @@ I think this is a **much better framework than simply memorizing when each langu
 
 ---
 
-last my classification
-|Approx. period|Era|Dominant languages/ecosystems| 
+## Last my classification
+
+|Approx. period|Era|Dominant languages/ecosystems|
 |---|---|---|
 |1945-1955|hardware|machine code, assembly|
 |1955-1970|mainframe|fortran, cobol|
 |1970-1985|unix, pc|c, basic|
-|1985-1995|gui programming, network programming|c++, perl| 
+|1985-1995|gui programming, network programming|c++, perl|
 |1995-2010|web programming|java, javascript|
 |2010-2020|cloud|JS/TS|
 |2020-future|ai|python|

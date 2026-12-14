@@ -117,7 +117,7 @@ So:
 (+ 1 2)
 ```
 
-means:
+Means:
 
 ```text
 1 + 2
@@ -129,7 +129,7 @@ And:
 (* 3 4)
 ```
 
-means:
+Means:
 
 ```text
 3 × 4
@@ -141,7 +141,7 @@ More complicated expressions become:
 (+ (* 2 3) (* 4 5))
 ```
 
-which means:
+Which means:
 
 ```text
 (2 × 3) + (4 × 5)
@@ -200,7 +200,7 @@ For example:
 (+ 1 2)
 ```
 
-is an S-expression.
+Is an S-expression.
 
 So is:
 
@@ -242,7 +242,7 @@ Then:
 (+ x 5)
 ```
 
-returns:
+Returns:
 
 ```text
 15
@@ -254,13 +254,13 @@ You can think of:
 (define x 10)
 ```
 
-as roughly analogous to:
+As roughly analogous to:
 
 ```java
 int x = 10;
 ```
 
-although the semantics aren't exactly the same.
+Although the semantics aren't exactly the same.
 
 ---
 
@@ -279,7 +279,7 @@ Then:
 (square 5)
 ```
 
-returns:
+Returns:
 
 ```text
 25
@@ -329,7 +329,7 @@ Here:
 lambda
 ```
 
-creates a function.
+Creates a function.
 
 This is conceptually similar to Java:
 
@@ -359,13 +359,13 @@ Now:
 (apply-twice square 2)
 ```
 
-means:
+Means:
 
 ```text
 square(square(2))
 ```
 
-which gives:
+Which gives:
 
 ```text
 16
@@ -388,7 +388,7 @@ For example:
   (* x x))
 ```
 
-means:
+Means:
 
 ```text
 function(x) {
@@ -433,7 +433,7 @@ Conceptually:
 (1 2 3 4 5)
 ```
 
-is a list.
+Is a list.
 
 You can retrieve elements:
 
@@ -441,7 +441,7 @@ You can retrieve elements:
 (car numbers)
 ```
 
-returns:
+Returns:
 
 ```text
 1
@@ -453,7 +453,7 @@ And:
 (cdr numbers)
 ```
 
-returns the remaining list:
+Returns the remaining list:
 
 ```text
 (2 3 4 5)
@@ -479,7 +479,7 @@ Think of a list:
 (1 2 3)
 ```
 
-as:
+As:
 
 ```text
    pair
@@ -538,7 +538,7 @@ Then:
 (factorial 5)
 ```
 
-returns:
+Returns:
 
 ```text
 120
@@ -606,7 +606,7 @@ Map:
      numbers)
 ```
 
-produces:
+Produces:
 
 ```text
 (2 4 6 8 10)
@@ -656,7 +656,7 @@ Then:
 (add5 10)
 ```
 
-returns:
+Returns:
 
 ```text
 15
@@ -684,7 +684,7 @@ In our example:
 (make-adder 5)
 ```
 
-creates something conceptually like:
+Creates something conceptually like:
 
 ```text
 closure
@@ -699,7 +699,7 @@ So later:
 (add5 10)
 ```
 
-can still access `n`.
+Can still access `n`.
 
 This concept appears in many modern languages:
 
@@ -720,7 +720,7 @@ Function<Integer, Integer> add5 =
     x -> x + 5;
 ```
 
-is using the same broad closure concept.
+Is using the same broad closure concept.
 
 ---
 
@@ -734,7 +734,7 @@ Because Scheme programs have a very uniform structure:
 (expression ...)
 ```
 
-programs can be manipulated as structured data.
+Programs can be manipulated as structured data.
 
 This enables programmers to extend the language itself.
 
@@ -951,7 +951,7 @@ For example:
   (* x x))
 ```
 
-contains almost nothing except:
+Contains almost nothing except:
 
 ```text
 function
@@ -966,7 +966,7 @@ Then:
 (map square numbers)
 ```
 
-introduces:
+Introduces:
 
 ```text
 first-class functions
@@ -982,7 +982,7 @@ Then closures:
     (+ x n)))
 ```
 
-introduce:
+Introduce:
 
 ```text
 lexical scope

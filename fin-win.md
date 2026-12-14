@@ -10,7 +10,7 @@ This is an educational and practical enterprise application project. Prioritize 
 
 # 1. Project Overview
 
-Project name: financial-accounting-system
+## Project name: financial-accounting-system
 
 Build a full-stack Financial Accounting Management System for small-to-medium enterprises.
 
@@ -45,6 +45,7 @@ Do not introduce microservices unless explicitly requested.
 IMPORTANT: This project must run natively on Windows.
 
 DO NOT USE:
+
 - Docker
 - Docker Compose
 - Kubernetes
@@ -325,7 +326,7 @@ Core account categories:
 
 Every posted journal entry must satisfy:
 
-SUM(Debit) = SUM(Credit)
+## SUM(Debit) = SUM(Credit)
 
 Mandatory rules:
 
@@ -543,7 +544,7 @@ Slice 7: Connect the frontend to the backend.
 
 Each slice must follow this workflow:
 
-STEP 1 — Explain
+## STEP 1 — Explain
 
 Before coding, explain:
 
@@ -553,7 +554,7 @@ Before coding, explain:
 - What dependencies are required.
 - How it fits into the architecture.
 
-STEP 2 — Implement
+## STEP 2 — Implement
 
 Implement ONLY the currently approved slice.
 
@@ -563,7 +564,7 @@ Do not add unrelated features.
 
 Do not perform unnecessary refactoring.
 
-STEP 3 — Test
+## STEP 3 — Test
 
 After implementation:
 
@@ -574,7 +575,7 @@ After implementation:
 - Verify frontend behavior if applicable.
 - Check for regressions.
 
-STEP 4 — Report
+## STEP 4 — Report
 
 Provide a completion report containing:
 
@@ -588,7 +589,7 @@ Provide a completion report containing:
 8. Manual verification instructions.
 9. Suggested next slice.
 
-STEP 5 — STOP AND WAIT
+## STEP 5 — STOP AND WAIT
 
 THIS IS A MANDATORY REQUIREMENT.
 
@@ -612,7 +613,7 @@ Never interpret silence, an ordinary question, or a request for explanation as a
 
 Divide the complete project into the following phases.
 
-Phase 1 — Development Environment and Foundation
+## Phase 1 — Development Environment and Foundation
 
 - Environment inspection
 - Spring Boot initialization
@@ -624,7 +625,7 @@ Phase 1 — Development Environment and Foundation
 - Vue initialization
 - Native Windows startup scripts
 
-Phase 2 — Identity and Company Management
+## Phase 2 — Identity and Company Management
 
 - Authentication
 - Users
@@ -633,7 +634,7 @@ Phase 2 — Identity and Company Management
 - Company management
 - Company isolation
 
-Phase 3 — General Ledger
+## Phase 3 — General Ledger
 
 - Chart of accounts
 - Fiscal years
@@ -644,7 +645,7 @@ Phase 3 — General Ledger
 - General ledger
 - Trial balance
 
-Phase 4 — Accounts Receivable
+## Phase 4 — Accounts Receivable
 
 - Customers
 - Customer invoices
@@ -652,7 +653,7 @@ Phase 4 — Accounts Receivable
 - Incoming payments
 - Payment allocation
 
-Phase 5 — Accounts Payable
+## Phase 5 — Accounts Payable
 
 - Suppliers
 - Supplier bills
@@ -660,19 +661,19 @@ Phase 5 — Accounts Payable
 - Outgoing payments
 - Payment allocation
 
-Phase 6 — Banking
+## Phase 6 — Banking
 
 - Bank accounts
 - Bank transactions
 - Bank reconciliation
 
-Phase 7 — Fixed Assets
+## Phase 7 — Fixed Assets
 
 - Asset registration
 - Depreciation
 - Asset disposal
 
-Phase 8 — Financial Reporting
+## Phase 8 — Financial Reporting
 
 - Balance sheet
 - Income statement
@@ -680,14 +681,14 @@ Phase 8 — Financial Reporting
 - General ledger reports
 - Financial dashboards
 
-Phase 9 — Period Closing and Audit
+## Phase 9 — Period Closing and Audit
 
 - Period closing
 - Period reopening with authorization
 - Audit trails
 - Financial history
 
-Phase 10 — Production Readiness
+## Phase 10 — Production Readiness
 
 - Security review
 - Performance testing
@@ -727,7 +728,7 @@ Record:
 
 # 15. file storage position
 
-use d: disk rather than c: disk, for c: has few free space.
+Use d: disk rather than c: disk, for c: has few free space.
 
 # 16. First Task — Do Not Start Coding Immediately
 

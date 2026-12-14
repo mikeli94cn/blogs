@@ -79,7 +79,7 @@ boolean
 char
 ```
 
-which are not ordinary objects in the Java language model.
+Which are not ordinary objects in the Java language model.
 
 Smalltalk has a much more radical philosophy:
 
@@ -96,7 +96,7 @@ Array
 Transcript
 ```
 
-are all objects.
+Are all objects.
 
 Even classes themselves are objects.
 
@@ -126,19 +126,19 @@ So:
 3 + 4
 ```
 
-is not primarily thought of as:
+Is not primarily thought of as:
 
 ```text
 perform primitive integer addition
 ```
 
-but as:
+But as:
 
 ```text
 3 receives the message "+"
 ```
 
-and responds appropriately.
+And responds appropriately.
 
 Another example:
 
@@ -146,7 +146,7 @@ Another example:
 'hello' size
 ```
 
-means:
+Means:
 
 ```text
 send "size" to the String object
@@ -190,7 +190,7 @@ One argument:
 3 + 4
 ```
 
-or:
+Or:
 
 ```smalltalk
 10 > 5
@@ -273,7 +273,7 @@ Then:
 z
 ```
 
-returns:
+Returns:
 
 ```text
 30
@@ -285,7 +285,7 @@ Notice the assignment:
 x := 10
 ```
 
-rather than Java's:
+Rather than Java's:
 
 ```java
 x = 10;
@@ -329,7 +329,7 @@ Java today has:
 x -> x * 2
 ```
 
-which is conceptually similar.
+Which is conceptually similar.
 
 ---
 
@@ -397,7 +397,7 @@ Because:
 x > 10
 ```
 
-produces a Boolean object.
+Produces a Boolean object.
 
 Then you send:
 
@@ -405,7 +405,7 @@ Then you send:
 ifTrue:ifFalse:
 ```
 
-to that Boolean object.
+To that Boolean object.
 
 This is a very deep consequence of:
 
@@ -435,7 +435,7 @@ The block:
 [:i | ...]
 ```
 
-is passed as an object.
+Is passed as an object.
 
 This gives Smalltalk a very consistent programming model.
 
@@ -472,7 +472,7 @@ And:
 person name
 ```
 
-returns:
+Returns:
 
 ```text
 'Alice'
@@ -524,7 +524,7 @@ Animal a = new Dog();
 a.speak();
 ```
 
-has a strong conceptual relationship with Smalltalk's object model.
+Has a strong conceptual relationship with Smalltalk's object model.
 
 But Smalltalk is generally more **dynamic** than Java.
 
@@ -558,13 +558,13 @@ Later:
 name := 123.
 ```
 
-is possible.
+Is possible.
 
 The important question is therefore not:
 
 > "What class does this variable have?"
 
-but:
+But:
 
 > "Can this object respond to this message?"
 
@@ -594,7 +594,7 @@ The runtime determines which implementation of:
 speak
 ```
 
-should execute.
+Should execute.
 
 This is similar to Java:
 
@@ -623,7 +623,7 @@ primitives
 control structures
 ```
 
-are not all represented in exactly the same way.
+Are not all represented in exactly the same way.
 
 Smalltalk tries to make the system much more uniform.
 
@@ -633,25 +633,25 @@ For example:
 3 + 4
 ```
 
-is message sending.
+Is message sending.
 
 ```smalltalk
 true ifTrue: [...]
 ```
 
-is message sending.
+Is message sending.
 
 ```smalltalk
 collection collect: [...]
 ```
 
-is message sending.
+Is message sending.
 
 ```smalltalk
 object perform: #someMessage
 ```
 
-can dynamically send a message.
+Can dynamically send a message.
 
 The language therefore becomes conceptually very small:
 
@@ -704,7 +704,7 @@ This is very different from the traditional:
 .java → .class → JVM
 ```
 
-workflow.
+Workflow.
 
 ---
 
@@ -720,7 +720,7 @@ It was closer to:
 
 > **language + runtime + debugger + editor + GUI builder + object browser + development environment**
 
-all integrated together.
+All integrated together.
 
 You could inspect objects while the program was running.
 
@@ -748,7 +748,7 @@ Instead of simply getting:
 ArithmeticException
 ```
 
-and terminating your program, a Smalltalk environment can open an interactive debugger.
+And terminating your program, a Smalltalk environment can open an interactive debugger.
 
 You can inspect:
 
@@ -760,7 +760,7 @@ methods
 source
 ```
 
-and potentially modify the program while debugging.
+And potentially modify the program while debugging.
 
 This **live programming environment** is one of Smalltalk's most influential ideas.
 
@@ -892,7 +892,7 @@ C
 object-oriented features
 ```
 
-while Smalltalk was designed much more fundamentally around:
+While Smalltalk was designed much more fundamentally around:
 
 ```text
 objects
@@ -978,7 +978,7 @@ modify
 continue
 ```
 
-rather than simply:
+Rather than simply:
 
 ```text
 edit
@@ -992,7 +992,7 @@ crash
 repeat
 ```
 
-was enormously influential.
+Was enormously influential.
 
 ### ⑧ Integrated IDEs
 
@@ -1023,7 +1023,7 @@ IDE
 debugger
 ```
 
-exist in the first place.
+Exist in the first place.
 
 And it gives you an interesting contrast:
 

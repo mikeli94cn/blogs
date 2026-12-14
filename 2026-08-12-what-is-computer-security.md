@@ -1,5 +1,7 @@
-with chatgpt
+## With chatgpt
+
 # what is computer security?
+
 Computer security, also called **cybersecurity**, is the practice of protecting computers, networks, programs, and data from unauthorized access, attacks, damage, or theft.
 
 The main goals of computer security are:
@@ -25,7 +27,9 @@ Some basic ways to improve computer security are:
 * Back up important data regularly.
 
 In simple terms, **computer security is about keeping computers and the information they store safe from threats while ensuring they continue to work properly.**
+
 # what is the underlying principle of computer security?
+
 The **underlying principle of computer security** is:
 
 > **Control who or what is allowed to perform which operations on which resources, and make violations difficult, detectable, and recoverable.**
@@ -331,7 +335,7 @@ The programmer must assume that `username` could contain:
 anything
 ```
 
-including malicious input.
+Including malicious input.
 
 This leads to another fundamental security principle:
 
@@ -403,7 +407,7 @@ This changes security engineering from:
 
 > "How do I make the system impossible to attack?"
 
-to:
+To:
 
 > **"How do I minimize the probability and impact of attacks?"**
 
@@ -600,7 +604,9 @@ Web / Cloud / Distributed Systems
 ```
 
 If you want to learn it deeply, a particularly strong progression is **computer architecture → operating systems → networking → cryptography → security mechanisms → application/web security → distributed/cloud security**.
+
 # how to learn computer security systematically?
+
 Yes. Given your recent interest in **system programming, operating systems, networking, server-side programming, and the Internet**, I would learn computer security from the **inside out** rather than starting with tools such as Kali Linux or Metasploit.
 
 The key idea is:
@@ -849,7 +855,7 @@ Then understand why passwords should use algorithms such as:
 * bcrypt
 * scrypt
 
-rather than plain SHA-256.
+Rather than plain SHA-256.
 
 ---
 
@@ -1442,7 +1448,7 @@ DDoS
 ...
 ```
 
-and ends up with a dictionary of attacks.
+And ends up with a dictionary of attacks.
 
 A better approach is to learn the **underlying failure modes**.
 
@@ -1605,7 +1611,7 @@ Ultimately, I would keep this picture in your head:
                RECOVERY
 ```
 
-So the fundamental learning question is not **"How does this attack work?"**
+## So the fundamental learning question is not **"How does this attack work?"**
 
 It is:
 

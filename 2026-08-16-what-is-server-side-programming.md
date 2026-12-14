@@ -1,5 +1,7 @@
-with chatgpt
+## With chatgpt
+
 # what is server-side programming?
+
 Server-side programming is the process of writing code that runs on a **server** rather than in a user's web browser. It handles the logic, data processing, and communication needed to make websites and web applications work.
 
 For example, when you log into a website:
@@ -63,6 +65,7 @@ When a user visits the homepage, this code runs on the server and sends the text
 In short, **server-side programming is the "behind-the-scenes" part of a web application**. It processes requests, manages data, and sends the appropriate responses to users.
 
 # what is the underlying principle of server-side programming?
+
 The underlying principle of **server-side programming** is actually quite simple:
 
 > **A client sends a request to a server, the server runs a program to process that request, and the server sends a response back to the client.**
@@ -493,7 +496,7 @@ For example, when you click:
 "Buy"
 ```
 
-the browser might execute:
+The browser might execute:
 
 ```javascript
 fetch("/buy", {
@@ -613,7 +616,9 @@ Client <────────── Server
 ```
 
 If you understand **this request → computation → response cycle**, you have grasped the core principle of server-side programming. The frameworks such as **Spring Boot, Django, Express, and ASP.NET** are essentially increasingly sophisticated ways of implementing this basic idea.
+
 # how to learn server-side programming systematically?
+
 Yes. Since you're approaching this from the **underlying principles** of the Internet → Web → server-side programming, I would recommend learning it from the bottom up rather than starting with a framework such as Spring Boot.
 
 A good path is:
@@ -795,7 +800,7 @@ Host: example.com
 Accept: application/json
 ```
 
-and:
+And:
 
 ```http
 HTTP/1.1 200 OK
@@ -817,7 +822,7 @@ PATCH
 DELETE
 ```
 
-exist.
+Exist.
 
 And understand:
 
@@ -867,7 +872,7 @@ GET /hello HTTP/1.1
 Host: localhost:8080
 ```
 
-and return:
+And return:
 
 ```http
 HTTP/1.1 200 OK
@@ -1068,7 +1073,7 @@ For example:
 Book management system
 ```
 
-with:
+With:
 
 ```text
 Users
@@ -1362,7 +1367,7 @@ public User getUser(@PathVariable int id) {
 }
 ```
 
-you won't see it as mysterious Spring syntax. You'll understand the chain underneath it:
+You won't see it as mysterious Spring syntax. You'll understand the chain underneath it:
 
 ```text
 TCP connection

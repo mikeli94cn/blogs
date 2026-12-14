@@ -131,7 +131,7 @@ One physical server can run several VMs, and each VM can run multiple containers
 
 This is the most interesting part from a computer science perspective.
 
-A common misconception is that Docker creates a miniature computer for every container. On Linux, Docker primarily uses existing operating-system kernel features to isolate processes and control their resources. [Docker Docs](https://docs.docker.com/engine/security/?utm_source=chatgpt.com)
+A common misconception is that Docker creates a miniature computer for every container. On Linux, Docker primarily uses existing operating-system kernel features to isolate processes and control their resources. [Docker Docs](https://docs.docker.com/engine/security/)
 
 Three important mechanisms are:
 
@@ -158,7 +158,7 @@ Linux provides several types of namespaces.
 | IPC | Interprocess communication isolation | Isolates certain IPC resources |
 | USER | User and group ID isolation | Maps container identities to different host identities |
 
-These namespaces are among the fundamental building blocks of Linux containers. [Docker Docs](https://docs.docker.com/engine/security/?utm_source=chatgpt.com)
+These namespaces are among the fundamental building blocks of Linux containers. [Docker Docs](https://docs.docker.com/engine/security/)
 
 For example, suppose you run:
 
@@ -202,7 +202,7 @@ They can be used to control or monitor resources such as:
 - Disk I/O
 - Certain other system resources
 
-Docker allows you to configure resource limits when creating containers. [Docker Docs](https://docs.docker.com/engine/security/?utm_source=chatgpt.com)
+Docker allows you to configure resource limits when creating containers. [Docker Docs](https://docs.docker.com/engine/security/)
 
 For example:
 
@@ -258,7 +258,7 @@ However, the files are generally provided through the container image's filesyst
 
 The container does not necessarily have its own physical disk or a complete copy of every file on the host.
 
-Docker images use layered filesystems. Containers created from the same image can share its read-only layers, reducing duplicated storage. [Docker Docs](https://docs.docker.com/get-started/docker-overview?utm_source=chatgpt.com)
+Docker images use layered filesystems. Containers created from the same image can share its read-only layers, reducing duplicated storage. [Docker Docs](https://docs.docker.com/get-started/docker-overview)
 
 For example, two Debian-based containers may share common image layers while maintaining their own writable changes.
 
@@ -327,7 +327,7 @@ This is a simplified representation of a common Docker Engine execution path; ex
 
 Docker also works with registries, which store and distribute images.
 
-The official Docker documentation describes its client-server architecture and the roles of the Docker client, daemon, images, and containers. [Docker Docs](https://docs.docker.com/get-started/docker-overview?utm_source=chatgpt.com)
+The official Docker documentation describes its client-server architecture and the roles of the Docker client, daemon, images, and containers. [Docker Docs](https://docs.docker.com/get-started/docker-overview)
 
 Let's understand the three components you will encounter most frequently.
 
@@ -679,7 +679,7 @@ You should learn these basic practices:
 7. Restrict network access and published ports.
 8. Maintain backups for persistent data.
 
-Docker's security documentation discusses namespaces, cgroups, user namespaces, and additional Linux security mechanisms such as AppArmor and SELinux. [Docker Docs](https://docs.docker.com/engine/security/?utm_source=chatgpt.com)
+Docker's security documentation discusses namespaces, cgroups, user namespaces, and additional Linux security mechanisms such as AppArmor and SELinux. [Docker Docs](https://docs.docker.com/engine/security/)
 
 These practices become increasingly important when containers run on internet-facing servers.
 

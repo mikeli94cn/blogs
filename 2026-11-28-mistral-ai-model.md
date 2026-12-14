@@ -2,7 +2,7 @@
 
 ## 1. Company overview
 
-[Mistral AI](https://mistral.ai/?utm_source=chatgpt.com) is a French artificial intelligence company headquartered in Paris, founded in April 2023 by three former Google DeepMind and Meta researchers:
+[Mistral AI](https://mistral.ai/) is a French artificial intelligence company headquartered in Paris, founded in April 2023 by three former Google DeepMind and Meta researchers:
 
 - Arthur Mensch — co-founder and CEO
 - Timothée Lacroix — co-founder
@@ -40,7 +40,7 @@ As of **November 28, 2026**, Mistral AI's model portfolio can be divided into se
 | **Mistral Embed** | Embedding | RAG and semantic search | Current |
 | **Timestral** | Time series | Time-series forecasting | Current |
 
-An important change in 2026 is that Mistral has consolidated several specialized capabilities into its general-purpose models. Coding, reasoning and multimodal understanding are increasingly available within the same model. [Mistral Documentation](https://docs.mistral.ai/models?utm_source=chatgpt.com)
+An important change in 2026 is that Mistral has consolidated several specialized capabilities into its general-purpose models. Coding, reasoning and multimodal understanding are increasingly available within the same model. [Mistral Documentation](https://docs.mistral.ai/models)
 
 ---
 
@@ -67,7 +67,7 @@ Mistral Large 4 is currently Mistral AI's most advanced general-purpose model.
 | API input price | $0.70 / million tokens |
 | API output price | $2.10 / million tokens |
 
-Sources: [Mistral Documentation](https://docs.mistral.ai/models/mistral-large-latest?utm_source=chatgpt.com)
+Sources: [Mistral Documentation](https://docs.mistral.ai/models/mistral-large-latest)
 
 **Main capabilities:**
 
@@ -84,7 +84,7 @@ The MoE architecture means that although the model contains over one trillion pa
 
 Its significant limitation is that self-hosting the entire model requires substantial hardware resources. It is primarily suitable for cloud platforms, AI infrastructure providers and large enterprises.
 
-Official documentation: [Mistral Large 4](https://docs.mistral.ai/models/mistral-large-latest?utm_source=chatgpt.com)
+Official documentation: [Mistral Large 4](https://docs.mistral.ai/models/mistral-large-latest)
 
 ### 3.2 Mistral Medium 3.5
 
@@ -104,7 +104,7 @@ Unlike an MoE model, a dense model generally uses its full network for each toke
 
 Applications include enterprise assistants, customer service, business automation and software development.
 
-**Important:** Mistral Medium 3.5 was deprecated on October 31, 2026, with API retirement scheduled for April 30, 2027. Mistral recommends Large 4 as its replacement. [Mistral Documentation](https://docs.mistral.ai/models?utm_source=chatgpt.com)
+**Important:** Mistral Medium 3.5 was deprecated on October 31, 2026, with API retirement scheduled for April 30, 2027. Mistral recommends Large 4 as its replacement. [Mistral Documentation](https://docs.mistral.ai/models)
 
 ### 3.3 Mistral Small 4
 
@@ -133,7 +133,7 @@ Mistral Small 4 is particularly attractive for developers building production ap
 
 However, despite activating only 6.5B parameters per token, it still has 119B total parameters. Its memory requirements should not be confused with those of a conventional 7B dense model.
 
-Official introduction: [Mistral Small 4](https://mistral.ai/news/mistral-small-4/?lid=17Pq0PfrITktNt4A4&utm_source=chatgpt.com). Pricing and specifications: [Mistral Documentation](https://docs.mistral.ai/inference/model-selection?utm_source=chatgpt.com)
+Official introduction: [Mistral Small 4](https://mistral.ai/news/mistral-small-4/?lid=17Pq0PfrITktNt4A4). Pricing and specifications: [Mistral Documentation](https://docs.mistral.ai/inference/model-selection)
 
 ### 3.4 Ministral 3 — lightweight models
 
@@ -145,7 +145,7 @@ The Ministral family focuses on smaller models that can run on relatively limite
 | Ministral 3 8B | 8 billion | Local assistants and general tasks |
 | Ministral 3 14B | 14 billion | More capable local AI applications |
 
-The family includes base, instruction-tuned and reasoning variants, with image-understanding capabilities. [Mistral](https://mistral.ai/research/?utm_source=chatgpt.com)
+The family includes base, instruction-tuned and reasoning variants, with image-understanding capabilities. [Mistral](https://mistral.ai/research/)
 
 These models are suitable for local AI inference, private enterprise assistants, embedded systems, offline applications and learning about LLM deployment.
 
@@ -160,7 +160,7 @@ Magistral was introduced in June 2025 as Mistral's dedicated reasoning model fam
 | Magistral Small | 24B open-weight reasoning model |
 | Magistral Medium | Higher-performance enterprise reasoning model |
 
-Magistral was designed for mathematical problems, scientific calculations, formal logic, decision-making and multi-step problem-solving. [Mistral](https://mistral.ai/news/magistral/?utm_source=chatgpt.com)
+Magistral was designed for mathematical problems, scientific calculations, formal logic, decision-making and multi-step problem-solving. [Mistral](https://mistral.ai/news/magistral/)
 
 The Magistral family is historically important, but Mistral is now moving towards hybrid models that support both fast responses and extended reasoning.
 
@@ -207,7 +207,7 @@ A Devstral-powered coding agent can potentially inspect an existing repository, 
 
 The Devstral family is conceptually closer to Claude Code and Codex workflows than traditional code autocomplete tools.
 
-However, the earlier Devstral API models have now been retired, with their capabilities increasingly incorporated into Mistral's generalist models. [Mistral Documentation](https://docs.mistral.ai/models?utm_source=chatgpt.com)
+However, the earlier Devstral API models have now been retired, with their capabilities increasingly incorporated into Mistral's generalist models. [Mistral Documentation](https://docs.mistral.ai/models)
 
 ### Codestral vs. Devstral
 
@@ -255,7 +255,7 @@ Voxtral is Mistral's audio and speech model family.
 | Voxtral Mini Transcribe Realtime 3 | Streaming speech recognition |
 | Voxtral Mini TTS 3 | Text-to-speech generation |
 
-The latest Voxtral transcription models support multilingual audio transcription, speaker identification through diarization, and context-aware transcription. The real-time model is designed for low-latency voice applications. [Mistral](https://mistral.ai/research/?utm_source=chatgpt.com)
+The latest Voxtral transcription models support multilingual audio transcription, speaker identification through diarization, and context-aware transcription. The real-time model is designed for low-latency voice applications. [Mistral](https://mistral.ai/research/)
 
 Typical enterprise applications include customer-service call transcription, meeting assistants, voice-controlled software, automatic subtitles and conversational AI.
 
@@ -278,7 +278,7 @@ Traditional OCR software primarily recognizes characters. Mistral OCR goes furth
 
 It is particularly useful for processing invoices, financial statements, contracts, scanned books, technical documentation and academic papers.
 
-Official documentation: [Mistral Model Catalogue](https://docs.mistral.ai/models?utm_source=chatgpt.com)
+Official documentation: [Mistral Model Catalogue](https://docs.mistral.ai/models)
 
 ---
 
@@ -338,7 +338,7 @@ Timestral is a specialized foundation model family for numeric time-series predi
 | Timestral | 123M |
 | Timestral | 209M |
 
-These models support probabilistic forecasting and can run on CPUs. [Mistral](https://mistral.ai/research/?utm_source=chatgpt.com)
+These models support probabilistic forecasting and can run on CPUs. [Mistral](https://mistral.ai/research/)
 
 Potential applications include sales forecasting, inventory demand prediction, industrial equipment monitoring, electricity consumption forecasting and supply-chain planning.
 
@@ -409,11 +409,11 @@ Mistral's most distinctive advantages are its emphasis on open weights, deployme
 
 | Product or platform | Purpose | Official resource |
 |---|---|---|
-| Le Chat | Consumer AI assistant, similar to ChatGPT | [Le Chat](https://chat.mistral.ai/?utm_source=chatgpt.com) |
-| La Plateforme | Developer APIs and model services | [Developer Platform](https://console.mistral.ai/?utm_source=chatgpt.com) |
-| Mistral API | Application integration | [API Documentation](https://docs.mistral.ai/?utm_source=chatgpt.com) |
-| Mistral Models | Model weights and technical resources | [Hugging Face Repository](https://huggingface.co/mistralai?utm_source=chatgpt.com) |
-| Mistral GitHub | Open-source projects and developer tools | [GitHub Repository](https://github.com/mistralai?utm_source=chatgpt.com) |
+| Le Chat | Consumer AI assistant, similar to ChatGPT | [Le Chat](https://chat.mistral.ai/) |
+| La Plateforme | Developer APIs and model services | [Developer Platform](https://console.mistral.ai/) |
+| Mistral API | Application integration | [API Documentation](https://docs.mistral.ai/) |
+| Mistral Models | Model weights and technical resources | [Hugging Face Repository](https://huggingface.co/mistralai) |
+| Mistral GitHub | Open-source projects and developer tools | [GitHub Repository](https://github.com/mistralai) |
 
 ---
 
@@ -496,4 +496,4 @@ The most important Mistral models to understand today are:
 
 Mistral AI is especially worth studying if you are interested in **open-weight AI, private deployment, enterprise AI applications, AI-assisted software engineering and reducing dependence on a single commercial AI provider**.
 
-The model versions, API retirement dates and prices above are based on Mistral's official catalogue as of November 28, 2026. Cross-company comparisons are qualitative rather than independently benchmarked rankings. For future reference, I recommend checking the [official model comparison page](https://docs.mistral.ai/inference/model-selection?utm_source=chatgpt.com) before selecting a model for a new production application.
+The model versions, API retirement dates and prices above are based on Mistral's official catalogue as of November 28, 2026. Cross-company comparisons are qualitative rather than independently benchmarked rankings. For future reference, I recommend checking the [official model comparison page](https://docs.mistral.ai/inference/model-selection) before selecting a model for a new production application.

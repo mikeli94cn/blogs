@@ -61,7 +61,7 @@ C allowed:
 value = value + number;
 ```
 
-but still allowed direct memory manipulation:
+But still allowed direct memory manipulation:
 
 ```c
 *p = 100;
@@ -169,7 +169,7 @@ int *array;
 array = malloc(100 * sizeof(int));
 ```
 
-and release it:
+And release it:
 
 ```c
 free(array);
@@ -228,7 +228,7 @@ IBM machine
 different computer
 ```
 
-often needed rewriting.
+Often needed rewriting.
 
 C introduced a portable system programming model:
 
@@ -340,7 +340,7 @@ Network software       -> C
 Embedded systems       -> C
 ```
 
-C became a "general-purpose systems language."
+## C became a "general-purpose systems language."
 
 ---
 
@@ -358,7 +358,7 @@ do i=1,n
 end do
 ```
 
-can be extremely fast because compilers understand mathematical operations very well.
+Can be extremely fast because compilers understand mathematical operations very well.
 
 Many scientific libraries remain in FORTRAN:
 
@@ -432,7 +432,7 @@ Java hides:
 * manual memory allocation
 * hardware details
 
-while C exposes them.
+While C exposes them.
 
 ---
 

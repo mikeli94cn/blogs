@@ -80,7 +80,7 @@ docker run --help
 docker images
 ```
 
-or:
+Or:
 
 ```bash
 docker image ls
@@ -115,15 +115,13 @@ Docker normally uses:
 ubuntu:latest
 ```
 
-
-
 ### Remove image
 
 ```bash
 docker rmi ubuntu
 ```
 
-or:
+Or:
 
 ```bash
 docker image rm ubuntu
@@ -181,8 +179,6 @@ Exit:
 exit
 ```
 
-
-
 ## 5. Container Lifecycle
 
 ### List running containers
@@ -233,8 +229,6 @@ Force removal:
 docker rm -f <container>
 ```
 
-
-
 ## 6. Give a Container a Name
 
 Instead of Docker generating a random name:
@@ -257,9 +251,7 @@ You can refer to:
 myubuntu
 ```
 
-instead of the container ID.
-
-
+Instead of the container ID.
 
 ## 7. Run in Background
 
@@ -286,8 +278,6 @@ Stop it:
 ```bash
 docker stop <container>
 ```
-
-
 
 ## 8. Execute Commands Inside a Running Container
 
@@ -327,8 +317,6 @@ Container
  └── shell
 ```
 
-
-
 ## 9. Container Logs
 
 View logs:
@@ -361,8 +349,6 @@ Very common:
 docker logs -f myapp
 ```
 
-
-
 ## 10. Port Mapping
 
 Suppose the application inside the container listens on:
@@ -389,7 +375,7 @@ Example:
 docker run -p 8080:80 nginx
 ```
 
-means:
+Means:
 
 ```text
 Browser
@@ -420,8 +406,6 @@ localhost:9000
 container:8080
 ```
 
-
-
 ## 11. Environment Variables
 
 ```bash
@@ -451,8 +435,6 @@ DB_PORT=5432
 DB_USER=admin
 DB_PASSWORD=secret
 ```
-
-
 
 ## 12. Volumes
 
@@ -507,8 +489,6 @@ Container
 /data
 ```
 
-
-
 ## 13. Bind Mount
 
 You can mount a host directory:
@@ -539,8 +519,6 @@ docker run \
 
 For development, bind mounts are very useful.
 
-
-
 ## 14. Inspect Containers
 
 ```bash
@@ -560,8 +538,6 @@ Example:
 ```bash
 docker inspect myapp
 ```
-
-
 
 ## 15. Container Resource Usage
 
@@ -584,8 +560,6 @@ Specific container:
 docker stats myapp
 ```
 
-
-
 ## 16. Copy Files
 
 Host → container:
@@ -600,15 +574,11 @@ Container → host:
 docker cp myapp:/tmp/file.txt .
 ```
 
-
-
 ## 17. Rename Container
 
 ```bash
 docker rename old-name new-name
 ```
-
-
 
 ## 18. Dockerfile
 
@@ -654,8 +624,6 @@ myjavaapp:latest
 Container
 ```
 
-
-
 ## 19. Important Dockerfile Instructions
 
 ### FROM
@@ -666,13 +634,11 @@ Specify base image:
 FROM ubuntu:24.04
 ```
 
-or:
+Or:
 
 ```dockerfile
 FROM eclipse-temurin:21-jdk
 ```
-
-
 
 ### WORKDIR
 
@@ -688,8 +654,6 @@ Equivalent conceptually to:
 cd /app
 ```
 
-
-
 ### COPY
 
 Copy files into image:
@@ -703,8 +667,6 @@ Or:
 ```dockerfile
 COPY pom.xml .
 ```
-
-
 
 ### RUN
 
@@ -720,13 +682,11 @@ Important distinction:
 RUN
 ```
 
-happens during:
+Happens during:
 
 ```text
 docker build
 ```
-
-
 
 ### CMD
 
@@ -735,8 +695,6 @@ Default command when the container starts:
 ```dockerfile
 CMD ["java", "-jar", "app.jar"]
 ```
-
-
 
 ### ENTRYPOINT
 
@@ -753,8 +711,6 @@ RUN         → build time
 CMD         → default runtime command
 ENTRYPOINT  → main runtime executable
 ```
-
-
 
 ### EXPOSE
 
@@ -774,8 +730,6 @@ You still need:
 docker run -p 8080:8080 myapp
 ```
 
-
-
 ### ENV
 
 Set environment variable:
@@ -783,8 +737,6 @@ Set environment variable:
 ```dockerfile
 ENV APP_ENV=production
 ```
-
-
 
 ### ARG
 
@@ -799,8 +751,6 @@ Build:
 ```bash
 docker build --build-arg VERSION=2.0 -t myapp .
 ```
-
-
 
 ## 20. Build an Image
 
@@ -828,8 +778,6 @@ List:
 docker images
 ```
 
-
-
 ## 21. Docker Registry
 
 Login:
@@ -855,8 +803,6 @@ Pull:
 ```bash
 docker pull username/myapp:1.0
 ```
-
-
 
 ## 22. Docker Networks
 
@@ -904,8 +850,6 @@ db
 
 The important point is that `db` can be used as a hostname.
 
-
-
 ## 23. Connect an Existing Container to a Network
 
 ```bash
@@ -923,8 +867,6 @@ Inspect:
 ```bash
 docker network inspect mynetwork
 ```
-
-
 
 ## 24. Docker Compose
 
@@ -1008,8 +950,6 @@ Execute command:
 docker compose exec app /bin/bash
 ```
 
-
-
 ## 25. Docker Compose Mental Model
 
 Without Compose:
@@ -1037,8 +977,6 @@ docker compose up
 ```
 
 This is one of the most important things to learn after basic Docker.
-
-
 
 ## 26. Cleanup Commands
 
@@ -1084,9 +1022,7 @@ Be careful with:
 docker system prune -a
 ```
 
-because it can remove unused images and other Docker resources.
-
-
+Because it can remove unused images and other Docker resources.
 
 ## 27. Useful Filtering
 
@@ -1108,8 +1044,6 @@ Images:
 docker images --filter "reference=ubuntu"
 ```
 
-
-
 ## 28. Container Naming & IDs
 
 You can use either:
@@ -1118,7 +1052,7 @@ You can use either:
 docker stop myapp
 ```
 
-or:
+Or:
 
 ```bash
 docker stop a1b2c3d4
@@ -1130,9 +1064,7 @@ Docker allows shortened IDs:
 docker stop a1b2
 ```
 
-as long as the prefix uniquely identifies the container.
-
-
+As long as the prefix uniquely identifies the container.
 
 ## 29. Common Docker Commands — Quick Reference
 
@@ -1210,8 +1142,6 @@ docker volume prune
 docker system prune
 ```
 
-
-
 ## 30. The Most Important Options
 
 You will see these options constantly:
@@ -1235,8 +1165,6 @@ docker run --rm -it ubuntu
 ```
 
 The container disappears automatically when you exit.
-
-
 
 ## 31. A Real Java Backend Example
 
@@ -1299,8 +1227,6 @@ For a real backend, you might have:
 
 This is where Docker becomes especially valuable for backend development.
 
-
-
 ## 32. Docker vs VM
 
 A very important concept:
@@ -1337,8 +1263,6 @@ Hardware
 ```
 
 The key idea is that **containers share the host kernel**, whereas traditional VMs contain a complete guest operating system.
-
-
 
 ## 33. Docker's Big Picture
 
@@ -1427,17 +1351,23 @@ services:
 For a **Java/Spring backend developer**, I'd put extra emphasis on **Dockerfile → images → containers → networking → volumes → Compose → Spring Boot + PostgreSQL**, because that sequence maps very closely to how Docker is actually used in backend projects.
 
 ## addition:how to insatll a docker
+
 ### ubuntu
-To install Docker on Ubuntu, the most reliable approach is to use Docker's official repository. 
+
+To install Docker on Ubuntu, the most reliable approach is to use Docker's official repository.
 
 This ensures you get the latest stable version and security updates directly from the source.
+
 Here is the step-by-step guide to installing Docker Engine on Ubuntu:
+
 #### Step 1: Remove Old Versions
+
 If you have older or default versions of Docker installed, remove them first to prevent system conflicts:
 ```bash
 sudo apt-get remove docker docker-engine docker.io containerd runc
 ```
 #### Step 2: Set Up the Docker Repository
+
 First, update your package index and install the necessary prerequisites:
 ```bash
 sudo apt-get update
@@ -1457,12 +1387,14 @@ echo \
   sudo tee /etc/apt/sources.list.d/docker.list > /dev/null
 ```
 #### Step 3: Install Docker Engine
+
 Update your package listings one more time to recognize the new Docker files, then install Docker along with Docker Compose:
 ```bash
 sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
 #### Step 4: Verify the Installation
+
 To make sure everything is installed and running successfully, run the official test container:
 ```bash
 sudo docker run hello-world
@@ -1470,6 +1402,7 @@ sudo docker run hello-world
 If successful, Docker will download a small test image, run it inside a container, print a "Hello from Docker!" message, and exit.
 
 #### Optional: Run Docker Without Sudo
+
 By default, Docker commands require root privileges, forcing you to use sudo every time. If you want to use Docker as a regular user, add your user profile to the Docker system group:
 
    1. Create and add your user to the group:
@@ -1481,11 +1414,9 @@ By default, Docker commands require root privileges, forcing you to use sudo eve
    newgrp docker
 ```
 
+(Note: Giving a user access to the Docker group provides root-level privileges to the host system. Only grant this to trusted user profiles.)
 
-(Note: Giving a user access to the Docker group provides root-level privileges to the host system. Only grant this to trusted user profiles.) [1]
 For more advanced setups, alternative operating systems, or troubleshooting tips, visit the official [Docker Engine Ubuntu Installation Guide](https://docs.docker.com/engine/install/ubuntu/).
-
-Would you like help setting up Docker Desktop (the graphical interface version), or would you like to explore configuring your first multi-container project using Docker Compose? 
 
 ---
 
@@ -1556,7 +1487,7 @@ Expected output:
 mikeli sudo users docker
 ```
 
-### **Option B: Apply immediately using&#x20;**`newgrp`
+### **Option B: Apply immediately using **`newgrp`
 
 Without logging out:
 
@@ -1648,10 +1579,12 @@ Security note: Membership in the Docker group effectively grants root-level priv
 **My recommendation:** Since you manage your Debian 13 server through SSH, use `sudo usermod -aG docker $USER` followed by logging out and reconnecting. This is the cleanest solution.
 
 #### when use vpn
-##### Solution 1: Restart the Docker Service (Most Common)
-Sometimes the Docker daemon’s network state gets out of sync with Ubuntu's network configuration. 
 
-A quick restart usually flushes out the bug. Run these commands to force Docker to reload: [1, 4]
+##### Solution 1: Restart the Docker Service (Most Common)
+
+Sometimes the Docker daemon’s network state gets out of sync with Ubuntu's network configuration.
+
+A quick restart usually flushes out the bug. Run these commands to force Docker to reload:
 ```bash
 sudo systemctl daemon-reload
 sudo systemctl restart docker
@@ -1661,16 +1594,17 @@ Now, test it again:
 sudo docker run hello-world
 ```
 ##### Solution 2: Check for a Proxy or VPN
-Are you using a corporate network, a school network, or an active VPN? If so, Docker might be trying to connect directly while your network requires traffic to route through a proxy. [1, 5]
 
-* If you are on a VPN: Try disconnecting from the VPN and running the command again. [6]
-* If your network requires a proxy: You must tell the Docker daemon explicitly how to use it. Create a drop-in systemd configuration file:
+Are you using a corporate network, a school network, or an active VPN? If so, Docker might be trying to connect directly while your network requires traffic to route through a proxy.
+
+* **If you are on a VPN:** Try disconnecting from the VPN and running the command again.
+* **If your network requires a proxy:** You must tell the Docker daemon explicitly how to use it. Create a drop-in systemd configuration file:
 1. Create the directory:
 ```
    sudo mkdir -p /etc/systemd/system/docker.service.d
 ```
    2. Create a file named `/etc/systemd/system/docker.service.d/http-proxy.conf` and paste the following text into it (replace with your actual proxy details):
-    find your system proxy settings (e.g., 127.0.0.1:7890 or 127.0.0.1:1080). 
+    Find your system proxy settings (e.g., 127.0.0.1:7890 or 127.0.0.1:1080).
 ```
 [Service]
 Environment="HTTP_PROXY=http://127.0.0.1:10809"
@@ -1700,10 +1634,9 @@ sudo apt update
 
 ```
 
-
 #### configure daemon repository
 
-Configure the Docker daemon
+## Configure the Docker daemon
 
 Either pass the `--registry-mirror` option when starting dockerd manually, or edit `/etc/docker/daemon.json` and add the registry-mirrors key and value, to make the change persistent.
 
@@ -1712,7 +1645,7 @@ Either pass the `--registry-mirror` option when starting dockerd manually, or ed
   "registry-mirrors": ["https://<my-docker-mirror-host>"]
 }
 ```
-valid china mainland dcoker mirror : (actually you can login your aliyun or huaweicloud console, visit SWR service to get the mirror url)
+Valid china mainland dcoker mirror: (actually you can login your aliyun or huaweicloud console, visit SWR service to get the mirror url)
 ```
 {
   "registry-mirrors": [
@@ -1722,20 +1655,18 @@ valid china mainland dcoker mirror : (actually you can login your aliyun or huaw
 }
 ```
 
-
 Save the file and reload Docker for the change to take effect.
 
 ```bash
 sudo systemctl daemon-reload
 sudo systemctl restart docker
 ```
-you can check registry mirrors by the command below : 
 ```
 docker info | grep -A 4 "Registry Mirrors"
 ```
 
+## Install docker engine
 
-install docker engine
 ```bash
 sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
@@ -1760,20 +1691,23 @@ This command downloads a test image and runs it in a container. When the contain
 You have now successfully installed and started Docker Engine.
 
 # install Docker on Windows
-To install Docker on Windows, you will need to install Docker Desktop, which is the official and easiest way to manage your containers. 
+
+To install Docker on Windows, you will need to install Docker Desktop, which is the official and easiest way to manage your containers.
 
 Here is the step-by-step installation guide:
 
 ## Step 1: Verify System Requirements
 
-Before installing, ensure your PC meets these baseline specifications:  
-* OS: Windows 10 (64-bit, version 22H2 or higher) or Windows 11 (64-bit, version 23H2 or higher).
-* RAM: At least 8GB of system RAM.
-* Hardware Virtualization: Must be enabled in your BIOS/UEFI. You can check this by pressing Ctrl + Shift + Esc to open Task Manager, navigating to the Performance tab, and looking for Virtualization: Enabled.
+Before installing, ensure your PC meets these baseline specifications:
+
+* **OS:** Windows 10 (64-bit, version 22H2 or higher) or Windows 11 (64-bit, version 23H2 or higher).
+* **RAM:** At least 8GB of system RAM.
+* **Hardware Virtualization:** Must be enabled in your BIOS/UEFI. You can check this by pressing Ctrl + Shift + Esc to open Task Manager, navigating to the Performance tab, and looking for Virtualization: Enabled.
 
 ## Step 2: Install or Update WSL 2
 
-Docker Desktop uses Windows Subsystem for Linux (WSL 2) as its default backend. 
+Docker Desktop uses Windows Subsystem for Linux (WSL 2) as its default backend.
+
 1. Open PowerShell or Command Prompt as an Administrator (Right-click -> Run as administrator).
 2. Run the following command to install WSL and a default Linux distribution:
 ```bash
@@ -1783,7 +1717,7 @@ wsl --install
 ```bash
 wsl --update
 ```
-4. Restart your computer if prompted. 
+4. Restart your computer if prompted.
 
 ## Step 3: Download and Run the Docker Installer
 
@@ -1801,14 +1735,12 @@ wsl --update
 ```bash
 docker run hello-world
 ```
-If Docker is working correctly, it will pull a small image from Docker Hub and print a message saying "Hello from Docker!" 
+If Docker is working correctly, it will pull a small image from Docker Hub and print a message saying "Hello from Docker!"
 
 If you prefer a visual, step-by-step walk-through of this exact process, you can watch this setup guide:
 
-Are you planning to run Linux containers or do you specifically need to switch over to Windows containers? Let me know if you run into any WSL errors during initialization!
-
-
 ##### reference
-1. [offical guide](https://docs.docker.com/engine/install/debian/)  just change `download.docker.com` to `mirrors.aliyun.com/docker-ce`
+
+1. [offical guide](https://docs.docker.com/engine/install/debian/) just change `download.docker.com` to `mirrors.aliyun.com/docker-ce`
 
 2. [aliyun guide](https://www.alibabacloud.com/help/en/ecs/user-guide/install-and-use-docker#59d024a3e32um)

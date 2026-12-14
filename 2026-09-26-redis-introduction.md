@@ -7,6 +7,7 @@ If you're learning **Java backend development**, Redis is an important technolog
 A simple mental model is:
 
 > **MySQL/PostgreSQL → persistent relational data**
+
 > **Redis → extremely fast temporary/shared data in memory**
 
 ---
@@ -35,7 +36,7 @@ Suppose your application needs to repeatedly retrieve:
 userId = 1001
 ```
 
-from a database.
+From a database.
 
 Without Redis:
 
@@ -227,7 +228,7 @@ Then:
 HGET user:1001 name
 ```
 
-returns:
+Returns:
 
 ```text
 "Mike"
@@ -303,7 +304,7 @@ The second `"java"` doesn't create a duplicate.
 SMEMBERS tags
 ```
 
-might return:
+Might return:
 
 ```text
 java
@@ -326,7 +327,7 @@ For example:
 SISMEMBER users 1001
 ```
 
-asks:
+Asks:
 
 > Is user 1001 in this set?
 
@@ -521,7 +522,7 @@ Memcached
 simple distributed cache
 ```
 
-while Redis provides considerably richer data structures and capabilities:
+While Redis provides considerably richer data structures and capabilities:
 
 ```text
 Redis
@@ -581,7 +582,7 @@ SET age 25
 INCR counter
 ```
 
-are recorded so the dataset can be reconstructed.
+Are recorded so the dataset can be reconstructed.
 
 So Redis can provide persistence, although its persistence model is different from a traditional relational database.
 
@@ -673,7 +674,7 @@ You will commonly encounter:
 RedisTemplate
 ```
 
-and Spring's caching abstraction:
+And Spring's caching abstraction:
 
 ```java
 @Cacheable
@@ -737,7 +738,7 @@ User → Server A
        session = ...
 ```
 
-then the next request might go to Server B.
+Then the next request might go to Server B.
 
 Server B doesn't know the session.
 
@@ -855,7 +856,7 @@ Then you can add Redis to cache something like:
 GET /students/1001
 ```
 
-and learn the complete flow:
+And learn the complete flow:
 
 ```text
 HTTP

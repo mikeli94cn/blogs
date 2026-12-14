@@ -119,7 +119,7 @@ ListBox
 CheckBox
 ```
 
-onto a form:
+Onto a form:
 
 ```text id="pnxq9s"
 ┌───────────────────┐
@@ -250,7 +250,7 @@ VB uses:
 =
 ```
 
-for assignment.
+For assignment.
 
 ---
 
@@ -457,7 +457,7 @@ BASIC
 Visual Basic
 ```
 
-and:
+And:
 
 ```text id="d61ty8"
 Pascal
@@ -500,7 +500,7 @@ VB prioritized:
 developer productivity
 ```
 
-rather than:
+Rather than:
 
 ```text id="f5hz7x"
 machine-level control
@@ -592,7 +592,7 @@ Visual Basic
 VB.NET
 ```
 
-and:
+And:
 
 ```text id="x1g0zj"
 C++
@@ -610,7 +610,7 @@ C#
 .NET
 ```
 
-is more common for new enterprise development.
+Is more common for new enterprise development.
 
 ---
 

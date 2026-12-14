@@ -91,7 +91,7 @@ THEN
    bird(X)
 ```
 
-or symbolic expressions such as:
+Or symbolic expressions such as:
 
 ```text
 (A B C)
@@ -121,7 +121,7 @@ Multiplication:
 (* 3 4)
 ```
 
-means:
+Means:
 
 ```text
 3 × 4
@@ -133,13 +133,15 @@ Nested expressions:
 (* (+ 1 2) 4)
 ```
 
-means:
+Means:
 
 $$
-(1+2)\times4
+
+## (1+2)\times4
+
 $$
 
-which gives:
+Which gives:
 
 ```text
 12
@@ -182,22 +184,26 @@ For example:
 (+ 1 2 3 4)
 ```
 
-means:
+Means:
 
 $$
+
 1+2+3+4
+
 $$
 
-and:
+And:
 
 ```lisp
 (* 2 3 4)
 ```
 
-means:
+Means:
 
 $$
-2\times3\times4
+
+## 2\times3\times4
+
 $$
 
 This initially looks strange, but it has an important advantage: **the syntax is extremely uniform**.
@@ -220,7 +226,7 @@ But:
 (+ (* 2 3) (+ 4 5))
 ```
 
-is also an expression.
+Is also an expression.
 
 And:
 
@@ -229,7 +235,7 @@ And:
   (* x x))
 ```
 
-defines a function using Lisp's expression-oriented syntax.
+Defines a function using Lisp's expression-oriented syntax.
 
 The language has a remarkably small set of fundamental syntactic structures.
 
@@ -302,7 +308,7 @@ For example:
 (+ 1 2)
 ```
 
-has the structure:
+Has the structure:
 
 ```text
 list
@@ -339,7 +345,7 @@ For example:
 '(+ 1 2)
 ```
 
-means approximately:
+Means approximately:
 
 > Treat `(+ 1 2)` as data rather than immediately evaluating it.
 
@@ -349,7 +355,7 @@ Without the quote:
 (+ 1 2)
 ```
 
-means:
+Means:
 
 ```text
 evaluate addition
@@ -361,7 +367,7 @@ With quote:
 '(+ 1 2)
 ```
 
-means:
+Means:
 
 ```text
 give me the list representing this expression
@@ -386,7 +392,7 @@ Then:
 (square 5)
 ```
 
-returns:
+Returns:
 
 ```text
 25
@@ -440,7 +446,7 @@ Then:
 (factorial 5)
 ```
 
-returns:
+Returns:
 
 ```text
 120
@@ -476,7 +482,7 @@ For example, conceptually:
 (mapcar #'square '(1 2 3 4 5))
 ```
 
-produces:
+Produces:
 
 ```text
 (1 4 9 16 25)
@@ -623,7 +629,7 @@ expressions
 knowledge structures
 ```
 
-which matched Lisp's programming model extremely well.
+Which matched Lisp's programming model extremely well.
 
 ---
 
@@ -703,7 +709,7 @@ equations
 scientific computation
 ```
 
-versus:
+Versus:
 
 ```text
 LISP
@@ -744,7 +750,7 @@ files
 reports
 ```
 
-while:
+While:
 
 ```text
 Lisp
@@ -856,19 +862,19 @@ The interpreter reads it:
 (+ 2 3)
 ```
 
-evaluates it:
+Evaluates it:
 
 ```text
 5
 ```
 
-prints:
+Prints:
 
 ```text
 5
 ```
 
-and waits for another expression.
+And waits for another expression.
 
 ```text
 ┌─────────┐

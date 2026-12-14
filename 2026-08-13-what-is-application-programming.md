@@ -1,5 +1,7 @@
-with chatgpt
+## With chatgpt
+
 # what is application programming?
+
 **Application programming** is the practice of building software that directly solves problems for **users or organizations**, using the services provided by the operating system and other lower-level software.
 
 A simple way to think about it is:
@@ -304,7 +306,7 @@ If system programming is primarily about:
 
 > **resource management + abstraction + protection**
 
-then application programming is primarily about:
+Then application programming is primarily about:
 
 > **modeling a problem + implementing behavior + presenting useful functionality to users or other systems.**
 
@@ -520,7 +522,9 @@ Application programmer:
 ```
 
 That distinction gives you a very good conceptual foundation for understanding the relationship between **hardware → operating systems → system programming → application programming → client/server → web**.
+
 # what is the underlying principle of application programming?
+
 The **underlying principle of application programming** is:
 
 > **Transform human or business problems into software models and behaviors, then use computing resources through abstractions to provide useful functionality.**
@@ -1073,6 +1077,7 @@ A mature programmer eventually understands both directions:
 The connection between these two directions is the foundation of modern software engineering.
 
 # how to learn application programming systematically?
+
 Yes. And I would learn **application programming differently from system programming**.
 
 For system programming, the natural direction is:
@@ -1191,7 +1196,7 @@ Bank Account System
 Contact Manager
 ```
 
-without using a framework.
+Without using a framework.
 
 That is your first milestone.
 
@@ -1239,7 +1244,7 @@ For example:
 merge sort
 ```
 
-is an algorithm.
+Is an algorithm.
 
 But:
 
@@ -1259,7 +1264,7 @@ search contacts
 display results
 ```
 
-is application programming.
+Is application programming.
 
 ---
 
@@ -1353,7 +1358,7 @@ Encapsulation
 Separation of concerns
 ```
 
-before becoming obsessed with inheritance hierarchies.
+Before becoming obsessed with inheritance hierarchies.
 
 ---
 
@@ -1645,7 +1650,7 @@ For example:
 GET /api/products
 ```
 
-might produce:
+Might produce:
 
 ```json
 [
@@ -2090,7 +2095,7 @@ Network / disk
 
 That connects your **application-programming study** with your **system-programming study**.
 
-And when you understand both directions—
+## And when you understand both directions—
 
 ```text
                     Human problem

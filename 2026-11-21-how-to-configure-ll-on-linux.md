@@ -10,15 +10,11 @@ Run\:
 type ll
 ```
 
-
-
 If you see\:
 
 ```
 bash: type: ll: not found
 ```
-
-
 
 It means the alias is not configured.
 
@@ -30,15 +26,11 @@ If you are using Bash (the default interactive shell for most Debian users), ope
 nano ~/.bashrc
 ```
 
-
-
 Add the following line at the end\:
 
 ```
 alias ll='ls -alF --color=auto'
 ```
-
-
 
 Save and exit (`Ctrl+O`, `Enter`, `Ctrl+X`\).
 
@@ -48,15 +40,11 @@ Apply the configuration immediately\:
 source ~/.bashrc
 ```
 
-
-
 Now try\:
 
 ```
 ll
 ```
-
-
 
 You should see a detailed directory listing, including hidden files, file permissions, owners, sizes, and modification times.
 
@@ -69,8 +57,6 @@ alias ll='ls -alF --color=auto'
 alias la='ls -A --color=auto'
 alias l='ls -CF --color=auto'
 ```
-
-
 
 | Command | Function |
 |--------|--------|
@@ -91,15 +77,11 @@ Configure it with\:
 sudo nano /root/.bashrc
 ```
 
-
-
 Add\:
 
 ```
 alias ll='ls -alhF --color=auto'
 ```
-
-
 
 Here, `-h` makes file sizes easier to read, such as `4.0K`, `128M`, and `2.1G`\.
 
@@ -111,7 +93,5 @@ You can verify your configuration using\:
 type ll
 ll /var/log
 ```
-
-
 
 This approach follows Debian's standard Bash alias configuration. [debian.org](https://www.debian.org/doc/manuals/debian-reference/debian-reference.en.pdf)[wiki.debian.org](https://wiki.debian.org/BashProfileReset)

@@ -2,7 +2,7 @@
 
 ## 1. Introduction to Anthropic
 
-[Anthropic](https://www.anthropic.com/?utm_source=chatgpt.com) is a leading American artificial intelligence research and development company, founded in 2021 by Dario Amodei, Daniela Amodei and other former OpenAI employees.
+[Anthropic](https://www.anthropic.com/) is a leading American artificial intelligence research and development company, founded in 2021 by Dario Amodei, Daniela Amodei and other former OpenAI employees.
 
 Anthropic focuses on developing powerful, reliable, interpretable and safe artificial intelligence systems. Its flagship AI model family is called **Claude**.
 
@@ -54,8 +54,7 @@ According to Anthropic's official documentation, the current leading models are:
 | Claude Fable 5.2 | November 9, 2026 | Public frontier model |
 | Claude Opus 5.5 | September 22, 2026 | Advanced general-purpose model |
 | Claude Sonnet 5.5 | September 28, 2026 | Balanced professional model |
-| Claude Haiku 5.5 | October 7, 2026 | Lightweight, high-speed model | :chatgpt-content-reference{index="1"}
-
+| Claude Haiku 5.5 | October 7, 2026 | Lightweight, high-speed model |:chatgpt-content-reference{index="1"}
 
 ### 3.1 Claude Mythos 5.2 and Fable 5.2
 
@@ -73,9 +72,9 @@ Their major application scenarios include:
 - Complex financial analysis
 - Multi-agent orchestration
 
-Anthropic recommends these models for exceptionally challenging work that less expensive models cannot reliably complete. [Anthropic](https://www.anthropic.com/claude-fable-and-mythos-5-2?utm_source=chatgpt.com)
+Anthropic recommends these models for exceptionally challenging work that less expensive models cannot reliably complete. [Anthropic](https://www.anthropic.com/claude-fable-and-mythos-5-2)
 
-Official introduction: [Claude Fable 5.2 and Mythos 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2?utm_source=chatgpt.com)
+Official introduction: [Claude Fable 5.2 and Mythos 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)
 
 ### 3.2 Claude Opus 5.5
 
@@ -85,9 +84,9 @@ Opus 5.5 is particularly suitable for complex software engineering and tasks req
 
 Typical applications include enterprise software architecture, large codebase refactoring, complex debugging, technical research, professional document analysis and autonomous software development.
 
-Anthropic positions Opus 5.5 as its recommended starting model for demanding professional workloads. It also reports substantially lower typical running costs compared with Opus 5. [Anthropic](https://www.anthropic.com/claude-opus-5-5?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text\&utm_source=chatgpt.com)
+Anthropic positions Opus 5.5 as its recommended starting model for demanding professional workloads. It also reports substantially lower typical running costs compared with Opus 5. [Anthropic](https://www.anthropic.com/claude-opus-5-5?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text\)
 
-Official introduction: [Claude Opus 5.5](https://www.anthropic.com/claude-opus-5-5?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com)
+Official introduction: [Claude Opus 5.5](https://www.anthropic.com/claude-opus-5-5?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text)
 
 ### 3.3 Claude Sonnet 5.5
 
@@ -106,9 +105,9 @@ It is particularly suitable for:
 - Technical documentation
 - General-purpose AI assistants
 
-Compared with Opus, Sonnet is faster and less expensive, while still providing strong software engineering capabilities. [Anthropic](https://www.anthropic.com/claude-sonnet-5-5?utm_source=chatgpt.com)
+Compared with Opus, Sonnet is faster and less expensive, while still providing strong software engineering capabilities. [Anthropic](https://www.anthropic.com/claude-sonnet-5-5)
 
-Official introduction: [Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5?utm_source=chatgpt.com)
+Official introduction: [Claude Sonnet 5.5](https://www.anthropic.com/claude-sonnet-5-5)
 
 ### 3.4 Claude Haiku 5.5
 
@@ -136,7 +135,7 @@ The following specifications apply to the current mainstream publicly accessible
 | Output price / 1M tokens | $40 | $20 | $10 | From $0.50 |
 | Relative speed | Moderate | Moderate | Fast | Fastest |
 
-Source: [Anthropic official model documentation](https://platform.claude.com/docs/en/models/overview?utm_source=chatgpt.com)
+Source: [Anthropic official model documentation](https://platform.claude.com/docs/en/models/overview)
 
 These are API prices in USD, not Claude subscription prices. Actual costs may depend on processing options, caching and deployment platforms.
 
@@ -171,7 +170,7 @@ Long-running professional agents
 Scientific and engineering problem solving
 ```
 
-Official release history: [Anthropic model announcements](https://www.anthropic.com/news/models?utm_source=chatgpt.com)
+Official release history: [Anthropic model announcements](https://www.anthropic.com/news/models)
 
 ## 6. Anthropic's major AI products and technologies
 
@@ -194,7 +193,7 @@ It is important to distinguish AI **models**, **applications**, **developer plat
 
 ### Claude Code
 
-[Claude Code](https://claude.com/product/claude-code?utm_source=chatgpt.com) is one of Anthropic's most important products for software developers.
+[Claude Code](https://claude.com/product/claude-code) is one of Anthropic's most important products for software developers.
 
 Unlike a traditional chatbot, Claude Code can work directly with a software project and perform operations such as reading source code, modifying files, executing terminal commands, running tests, debugging applications and working with Git.
 
@@ -223,7 +222,7 @@ Development environment
 
 ### Model Context Protocol (MCP)
 
-[Model Context Protocol](https://modelcontextprotocol.io/?utm_source=chatgpt.com) is an open standard originally introduced by Anthropic.
+[Model Context Protocol](https://modelcontextprotocol.io/) is an open standard originally introduced by Anthropic.
 
 It provides a standardized mechanism for AI applications to interact with external tools, systems and data sources.
 
@@ -252,7 +251,7 @@ Anthropic's distinguishing focus is on language intelligence, software engineeri
 
 ## 8. Which Claude model should you use for Java development?
 
-Considering your Java backend development projects and your use of Claude Code, Cursor and Codex, I would recommend the following model allocation. 
+Considering your Java backend development projects and your use of Claude Code, Cursor and Codex, I would recommend the following model allocation.
 
 | Development task | Recommended model |
 |---|---|
@@ -303,12 +302,12 @@ This approach balances development quality, productivity and cost.
 
 | Resource | Purpose |
 |---|---|
-| [Anthropic official website](https://www.anthropic.com/?utm_source=chatgpt.com) | Company and AI research |
-| [Claude AI](https://claude.ai/?utm_source=chatgpt.com) | Online AI assistant |
-| [Claude model documentation](https://platform.claude.com/docs/en/models/overview?utm_source=chatgpt.com) | Model specifications and API IDs |
-| [Claude Code](https://claude.com/product/claude-code?utm_source=chatgpt.com) | AI-assisted software development |
-| [Model Context Protocol](https://modelcontextprotocol.io/?utm_source=chatgpt.com) | AI integration protocol |
-| [Anthropic system cards](https://www.anthropic.com/system-cards?utm_source=chatgpt.com) | Model capability and safety evaluations |
+| [Anthropic official website](https://www.anthropic.com/) | Company and AI research |
+| [Claude AI](https://claude.ai/) | Online AI assistant |
+| [Claude model documentation](https://platform.claude.com/docs/en/models/overview) | Model specifications and API IDs |
+| [Claude Code](https://claude.com/product/claude-code) | AI-assisted software development |
+| [Model Context Protocol](https://modelcontextprotocol.io/) | AI integration protocol |
+| [Anthropic system cards](https://www.anthropic.com/system-cards) | Model capability and safety evaluations |
 
 ## 10. Summary
 

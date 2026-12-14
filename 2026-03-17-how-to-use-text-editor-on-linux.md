@@ -1,4 +1,5 @@
 # how to use text editor in linux
+
 # paste in linux
 
 Pasting in Linux depends on **where you’re pasting (terminal, Vim, GUI, etc.)**. Here’s a clear guide 👇
@@ -28,7 +29,7 @@ Linux has a second clipboard called **selection clipboard**:
 * Select text → it’s automatically copied
 * Click **middle mouse button (scroll wheel)** → paste
 
-👉 Works almost everywhere
+## 👉 Works almost everywhere
 
 ---
 
@@ -89,8 +90,8 @@ Use:
 
 If you want, I can show you how to **sync Vim with system clipboard permanently** so copy/paste just works like normal apps.
 
-
 # shift insert
+
 **Shift + Insert** is a keyboard shortcut used to **paste text**, especially in Linux terminals and older systems.
 
 ---
@@ -164,50 +165,49 @@ In terminals:
 
 If you want, I can show you how to remap paste keys or check what your Insert key is on your specific keyboard.
 
-
 # paste into vim's command mode
 
-To paste copied text into Vim's command mode (after typing :), press Ctrl + R followed by the double-quote key ".
+To paste copied text into Vim's command mode (after typing:), press Ctrl + R followed by the double-quote key ".
+
 Here is the quick step-by-step workflow:
+
 ## 1. Copy (Yank) the Text
 
-   1. Press Esc to enter Normal Mode.
-   2. Press v to enter Visual Mode and select your text.
-   3. Press y to yank (copy) it.
+1. Press Esc to enter Normal Mode.
+2. Press v to enter Visual Mode and select your text.
+3. Press y to yank (copy) it.
 
 ## 2. Paste into the Command Line
 
-   1. Type : to open Command Mode.
-   2. Press Ctrl + R.
-   3. Press " (the double-quote key). The text will instantly appear at your cursor.
+1. Type: to open Command Mode.
+2. Press Ctrl + R.
+3. **Press " (the double-quote key).** The text will instantly appear at your cursor.
 
 ------------------------------
+
 ## Useful Shortcuts for Other Clipboard Registers
+
 Depending on where your text is coming from, you can swap out the final key after pressing Ctrl + R:
 
 * Ctrl + R then + (or *): Pastes text directly from your system clipboard (outside of Vim).
-* Ctrl + R then 0: Pastes your last explicitly yanked text (prevents deleted text from overwriting your copy).
-* Ctrl + R then Ctrl + W: Automatically grabs the word currently under your cursor and drops it into the command line.
+* **Ctrl + R then 0:** Pastes your last explicitly yanked text (prevents deleted text from overwriting your copy).
+* **Ctrl + R then Ctrl + W:** Automatically grabs the word currently under your cursor and drops it into the command line.
 
 Are you trying to run a specific Vim command with this text, or do you need help enabling system clipboard integration?
 
-
-
 ## vim
+
 ### how to copy from vim to linux clipboard
 
 ### how to paste from linux clipboard to vim
 
-
-
-
-
 ### remove YouCompleteMe
+
 To remove **YouCompleteMe** from your Vim setup, the steps depend on how you installed it (most likely via **vim-plug** or **Vundle**).
 
 ---
 
-  Step 1: Remove from `.vimrc`
+## Step 1: Remove from `.vimrc`
 
 Open your config:
 
@@ -217,7 +217,7 @@ vim ~/.vimrc
 
 Find and **delete or comment out** the line:
 
-or (Vundle):
+Or (Vundle):
 
 ```vim
 Plugin 'ycm-core/YouCompleteMe'
@@ -225,10 +225,9 @@ Plugin 'ycm-core/YouCompleteMe'
 
 ---
 
-  Step 2: Remove plugin files
+## Step 2: Remove plugin files
 
-
- If using Vundle:
+If using Vundle:
 
 ```bash
 rm -rf ~/.vim/bundle/YouCompleteMe
@@ -236,7 +235,7 @@ rm -rf ~/.vim/bundle/YouCompleteMe
 
 ---
 
-  Step 3: Remove compiled files (important )
+## Step 3: Remove compiled files (important)
 
 YouCompleteMe installs compiled binaries. Clean them:
 
@@ -246,7 +245,7 @@ rm -rf ~/.vim/bundle/YouCompleteMe
 
 ---
 
-  Step 4: Optional cleanup (recommended)
+## Step 4: Optional cleanup (recommended)
 
 Remove extra config (if you added any):
 
@@ -257,7 +256,7 @@ let g:ycm_*
 
 ---
 
-  Step 5: Restart Vim
+## Step 5: Restart Vim
 
 ```bash
 vim
@@ -265,7 +264,7 @@ vim
 
 ---
 
-  Quick Summary
+## Quick Summary
 
 | Step | Action                            |
 | ---- | --------------------------------- |
@@ -275,12 +274,14 @@ vim
 | 4    | Restart Vim                       |
 
 ---
+
 ### how to remove vundle
+
 To remove **Vundle** from Ubuntu (or any Linux), you just need to clean up your Vim config and delete its files.
 
 ---
 
- Step 1: Remove Vundle from `.vimrc`
+## Step 1: Remove Vundle from `.vimrc`
 
 Open your config:
 
@@ -300,11 +301,11 @@ call vundle#end()
 filetype plugin indent on
 ```
 
- Also remove any `Plugin '...'` lines
+## Also remove any `Plugin '...'` lines
 
 ---
 
- Step 2: Delete Vundle directory
+## Step 2: Delete Vundle directory
 
 ```bash
 rm -rf ~/.vim/bundle/Vundle.vim
@@ -312,7 +313,7 @@ rm -rf ~/.vim/bundle/Vundle.vim
 
 ---
 
- Step 3: Remove all Vundle-installed plugins (optional)
+## Step 3: Remove all Vundle-installed plugins (optional)
 
 If you want a clean slate:
 
@@ -322,9 +323,7 @@ rm -rf ~/.vim/bundle
 
 ---
 
-
-
- Quick Summary
+## Quick Summary
 
 | Step | Action                     |
 | ---- | -------------------------- |
@@ -337,13 +336,13 @@ rm -rf ~/.vim/bundle
 
 ### how to install vim-plug
 
-
 ## how to install coc-nvim
+
 To install **coc.nvim** (Conquer of Completion) in Vim, follow these steps carefully. It provides modern IDE-like features such as auto-completion, linting, and language support.
 
 ---
 
-  Step 0: Install Node.js (required )
+## Step 0: Install Node.js (required)
 
 `coc.nvim` depends on Node.js.
 
@@ -361,7 +360,7 @@ npm -v
 
 ---
 
-  Step 1: Install via vim-plug (recommended)
+## Step 1: Install via vim-plug (recommended)
 
 If youre using **vim-plug**, open your config:
 
@@ -381,7 +380,7 @@ call plug#end()
 
 ---
 
-  Step 2: Install the plugin
+## Step 2: Install the plugin
 
 Open Vim and run:
 
@@ -391,7 +390,7 @@ Open Vim and run:
 
 ---
 
-  Step 3: Basic configuration (important)
+## Step 3: Basic configuration (important)
 
 Add this to your `.vimrc`:
 
@@ -409,7 +408,7 @@ inoremap <expr> <CR> pumvisible() ? "\<C-y>" : "\<CR>"
 
 ---
 
-  Step 4: Install language extensions
+## Step 4: Install language extensions
 
 Inside Vim:
 
@@ -417,19 +416,19 @@ Inside Vim:
 :CocInstall coc-json coc-tsserver coc-clangd coc-pyright
 ```
 
- Examples:
+Examples:
 
-* `coc-clangd`  C/C++
-* `coc-pyright`  Python
-* `coc-tsserver`  JavaScript/TypeScript
+* `coc-clangd` C/C++
+* `coc-pyright` Python
+* `coc-tsserver` JavaScript/TypeScript
 
 ---
 
-  Step 5: Verify installation
+## Step 5: Verify installation
 
 Open a code file and:
 
-* Start typing  auto-completion should appear
+* Start typing auto-completion should appear
 * Run:
 
 ```vim
@@ -438,7 +437,7 @@ Open a code file and:
 
 ---
 
-  Optional: Useful commands
+## Optional: Useful commands
 
 | Command               | Description        |
 | --------------------- | ------------------ |
@@ -450,26 +449,25 @@ Open a code file and:
 
 ---
 
-
-  Summary
+## Summary
 
 1. Install Node.js
 2. Add plugin via vim-plug
 3. Run `:PlugInstall`
 4. Install extensions
-5. Enjoy IDE features 
+5. Enjoy IDE features
 
 ## coc-nvim gd and return
 
 In coc.nvim, you already know:
 
-* `gd`  **go to definition**
+* `gd` **go to definition**
 
-Now the natural question is: **how do you go back?** 
+## Now the natural question is: **how do you go back?**
 
 ---
 
-  Return after `gd`
+## Return after `gd`
 
   1. Use `Ctrl + o` (most important)
 
@@ -494,17 +492,17 @@ Ctrl + i
 
 ---
 
-  Why this works
+## Why this works
 
 Vim keeps a **jump list**:
 
 * `gd` adds a jump
-* `Ctrl + o`  go backward in jumps
-* `Ctrl + i`  go forward
+* `Ctrl + o` go backward in jumps
+* `Ctrl + i` go forward
 
 ---
 
-  Example workflow
+## Example workflow
 
 1. Cursor on function:
 
@@ -518,7 +516,7 @@ add(2, 3);
 gd
 ```
 
- jumps to definition
+ Jumps to definition
 
 3. Press:
 
@@ -526,11 +524,11 @@ gd
 Ctrl + o
 ```
 
- returns to where you were
+ Returns to where you were
 
 ---
 
-  Bonus: see jump history
+## Bonus: see jump history
 
 ```vim
 :jumps
@@ -538,15 +536,15 @@ Ctrl + o
 
 ---
 
-  Pro tips
+## Pro tips
 
- Open definition in split instead
+## Open definition in split instead
 
 ```vim
 Ctrl + w + }
 ```
 
- Or tab (with mapping):
+Or tab (with mapping):
 
 ```vim
 nnoremap gD :tab split \| call CocAction('jumpDefinition')<CR>
@@ -554,23 +552,17 @@ nnoremap gD :tab split \| call CocAction('jumpDefinition')<CR>
 
 ---
 
-  Summary
+## Summary
 
-* `gd`  go to definition
-* `Ctrl + o`  go back
-* `Ctrl + i`  go forward
+* `gd` go to definition
+* `Ctrl + o` go back
+* `Ctrl + i` go forward
 
 ---
 
-
-
-
 ### how to configure coc-nvim for java
 
-
-
 ### how to configure coc-nvim for c/c++
-
 
 Here’s a deeper look at the **popup menu (completion menu)** in coc.nvim inside Vim—how it works, how to control it, and how to customize it.
 
@@ -666,7 +658,7 @@ K
 * Docs
 * Parameters
 
-Or auto-trigger (see below)
+## Or auto-trigger (see below)
 
 ---
 
@@ -701,7 +693,7 @@ Enable auto trigger:
 }
 ```
 
-👉 Suggestions appear as you type
+## 👉 Suggestions appear as you type
 
 ---
 
@@ -775,16 +767,13 @@ inoremap <expr> <CR> pumvisible() ? "\<C-y>" : "\<CR>"
 
 If you want, I can help you **make Coc look exactly like VS Code (icons, colors, smooth UI)**—it’s a big upgrade.
 
-
-
-
-
 ### how to use fzf.vim
 
 ### vim text manipulate stratey
-vim select lines match patterns
 
-Vim doesn't have a single command to "highlight" non-contiguous lines in Visual mode, but you can "select" them for an operation: 
+## Vim select lines match patterns
+
+Vim doesn't have a single command to "highlight" non-contiguous lines in Visual mode, but you can "select" them for an operation:
 
 Delete all lines matching "pattern":
 
@@ -794,10 +783,9 @@ Keep only lines matching "pattern" (delete everything else):
 
 :v/pattern/d or :g!/pattern/d
 
+## Pattern match date time
 
-pattern match date time
-
-This is the most common format for logs and databases. 
+This is the most common format for logs and databases.
 
 Standard (grep -E): [0-9]{4}-[0-9]{2}-[0-9]{2} [0-9]{2}:[0-9]{2}:[0-9]{2}
 
@@ -806,47 +794,49 @@ Vim (Search): /\d\{4}-\d\{2}-\d\{2} \d\{2}:\d\{2}:\d\{2}
 ## emacs
 
 ## miscellecious
-how to search text in multiple files in linux
-Searching for text in multiple files is a standard task in Linux, primarily handled by the grep command or faster modern alternatives like ripgrep. [1, 2, 3] 
+
+## How to search text in multiple files in linux
+
+Searching for text in multiple files is a standard task in Linux, primarily handled by the grep command or faster modern alternatives like ripgrep.
+
 ### 1. Using grep (The Standard Way)
-The grep utility is pre-installed on almost every Linux system. [4, 5] 
+
+The grep utility is pre-installed on almost every Linux system.
 
 * Search in current directory (no subfolders):
 
-grep "search_term" *
+## Grep "search_term" *
 
 * Search recursively (including subfolders):
 
 grep -r "search_term" /path/to/directory
 
-* Search only specific file types (e.g., .txt files):
+* Search only specific file types (e.g. txt files):
 
 grep -r --include="*.txt" "search_term" .
 
-[2, 6, 7, 8, 9] 
-
 Essential Flags:
 
-* -i: Case-insensitive search (matches "Error", "error", and "ERROR").
-* -n: Show the line number where the match was found.
-* -l: Only list the names of files that contain the text.
-* -w: Match only whole words (won't match "rooted" if you search for "root"). [2, 4, 6, 10, 11, 12] 
+* **-i:** Case-insensitive search (matches "Error", "error", and "ERROR").
+* **-n:** Show the line number where the match was found.
+* **-l:** Only list the names of files that contain the text.
+* **-w:** Match only whole words (won't match "rooted" if you search for "root").
 
-### 2. Using ripgrep (The Faster Way) [2, 13] 
-ripgrep (command rg) is a modern, much faster alternative. It automatically respects your .gitignore and skips hidden files by default. [2, 14, 15, 16] 
+### 2. Using ripgrep (The Faster Way)
+
+Ripgrep (command rg) is a modern, much faster alternative. It automatically respects your .gitignore and skips hidden files by default.
 
 * Recursive search (default behavior):
 
-rg "search_term"
+## Rg "search_term"
 
 * Search specific file types:
 
 rg -t py "search_term"  # Only search Python files
 
-[2, 17, 18] 
+### 3. Combining find and grep (For Advanced Filtering)
 
-### 3. Combining find and grep (For Advanced Filtering) [19, 20] 
-If you need to filter files by properties like size or modification date before searching the text inside them, use find. [21] 
+If you need to filter files by properties like size or modification date before searching the text inside them, use find.
 
 * Search only in files larger than 1MB:
 
@@ -856,14 +846,13 @@ find . -type f -size +1M -exec grep -l "search_term" {} +
 
 find . -type f -mtime -7 -exec grep "search_term" {} +
 
-[2, 22, 23] 
-
 ## replace all date with the next date in vim
+
 To replace dates with the "next date" in Vim, you can use the `:substitute` command combined with an external system call to the date utility.
 
 The specific command depends on the date format you are currently using in your file.
 
-ISO Format (YYYY-MM-DD)
+## ISO Format (YYYY-MM-DD)
 
 If your dates are formatted as 2024-05-15, use this command:
 
@@ -878,7 +867,7 @@ If your dates are formatted as 2024-05-15, use this command:
 
 `trim()`: Removes the trailing newline character usually returned by system calls.
 
-Tips for Success
+## Tips for Success
 
 Match Specificity: Ensure your regex pattern (the part between the first two /) accurately matches your dates to avoid accidental replacements.
 
@@ -888,15 +877,11 @@ Environment: The system('date ...') call relies on the GNU date utility (common 
 
 For more advanced date manipulation, you can explore using Vim's internal strftime() function.
 
-
-
-
-
 ---
 
-
 # how to delete replicate line in vim
-To delete duplicate lines in Vim, you can use the :sort command combined with a special uniqueness flag.
+
+To delete duplicate lines in Vim, you can use the:sort command combined with a special uniqueness flag.
 
 ## 1. Delete duplicates and sort the file (Fastest)
 
@@ -904,8 +889,8 @@ If you don't mind sorting your text alphabetically, use the u (unique) flag:
 ```vim
 :sort u
 ```
-* How it works: This sorts the entire file and removes any line that is a exact duplicate of a previous line.
-* For a specific range: To only do this for lines 10 through 20, use :10,20sort u.
+* **How it works:** This sorts the entire file and removes any line that is a exact duplicate of a previous line.
+* **For a specific range:** To only do this for lines 10 through 20, use:10,20sort u.
 
 ## 2. Delete duplicates without changing the order
 
@@ -913,8 +898,8 @@ If you want to keep your original file order and only delete the subsequent copi
 ```vim
 :g/^\(.*\)\n\1$/d
 ```
-* How it works: This looks for consecutive duplicate lines (\n\1$ matches the exact line right after it) and deletes the extra copy.
-* Note: This only works for consecutive duplicates. If your duplicates are scattered, sort the file first using :sort, then run this command.
+* **How it works:** This looks for consecutive duplicate lines (\n\1$ matches the exact line right after it) and deletes the extra copy.
+* **Note:** This only works for consecutive duplicates. If your duplicates are scattered, sort the file first using:sort, then run this command.
 
 ## 3. Delete all scattered duplicates (Advanced, keeps original order)
 
@@ -922,22 +907,20 @@ If your duplicate lines are spread out and you absolutely must keep the original
 ```vim
 :awk '!x[$0]++'
 ```
-* How it works: This filters your file through an external system tool (awk) that remembers every line it sees and deletes any line it encounters a second time.
-If you want to refine this, let me know:
-* Do you want to keep the original order of your text?
-* Do you want to remove duplicates ignoring case (capitalization)?
-* Are you looking to delete duplicates within a specific paragraph or visual selection?
+* **How it works:** This filters your file through an external system tool (awk) that remembers every line it sees and deletes any line it encounters a second time.
 
 # combine these Vim commands into a single Bash script
-To combine these Vim commands into a single Bash script, you can use sed or run vim in ex/batch mode directly inside your script. 
+
+To combine these Vim commands into a single Bash script, you can use sed or run vim in ex/batch mode directly inside your script.
 
 Using Vim directly is the easiest approach because it lets you reuse your exact commands without translating them.
 
 Here is how to write the Bash script using both methods.
 
-Method 1: Using Vim in Batch Mode (Recommended)
+## Method 1: Using Vim in Batch Mode (Recommended)
 
 This method runs Vim in the background, applies your exact sequence of commands, saves the file, and exits.
+
 Create a file named `clean_log.sh` and add the following code:
 ```bash
 #!/bin/bash
@@ -962,7 +945,7 @@ vim -es -c "g!/serviceSessionId/d" \
 echo "File '$TARGET_FILE' processed successfully!"
 ```
 
-Method 2: Native Bash/Sed Translation (Faster Execution)
+## Method 2: Native Bash/Sed Translation (Faster Execution)
 
 If you are processing massive files, using standard command-line tools like sed and uniq will run significantly faster than launching Vim.
 ```bash
@@ -1003,27 +986,22 @@ chmod +x clean.sh
 ```bash
 ./clean.sh yourfile.txt
 ```
-If you want to tweak this script, let me know:
-• Do you want the script to overwrite the original file or save the results into a new, separate output file?
-• Do you need to process multiple files at once inside a folder?
-
-
-
-
 
 # how to use vim to combine the multiple lines above into 1 line?
 
 To quickly combine the SQL query into a single line using Vim, you can use either a simple command-line shortcut or a visual selection approach.
+
 The most efficient way is to use the global join command. While in Normal Mode, type the following command and press Enter:
-text
+
+## Text
+
 :%j
+
 Use code with caution.
 
-Alternative Ways in Vim
+## Alternative Ways in Vim
 
 If you prefer to see it happen step-by-step or want more control, you can use these alternatives:
-• Using Visual Mode: Press V (capital V) to enter Visual Line mode, use your arrow keys or j/k to highlight all the lines, and then press J (capital J).
-• Keeping exactly one space: By default, Vim replaces line breaks with a single space. If you want to join lines without Vim inserting any extra padding spaces, you can use :%j! instead.
-If you are running into issues, let me know:
-• Did Vim leave too many spaces or remove spaces you needed?
-• Do you want to remove the SQL comments (--) first? (Leaving them in a single line will break the SQL script).
+
+* **Using Visual Mode:** Press V (capital V) to enter Visual Line mode, use your arrow keys or j/k to highlight all the lines, and then press J (capital J).
+* **Keeping exactly one space:** By default, Vim replaces line breaks with a single space. If you want to join lines without Vim inserting any extra padding spaces, you can use:%j! instead.

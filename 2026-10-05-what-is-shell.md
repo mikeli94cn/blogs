@@ -178,7 +178,7 @@ For example:
 which ls
 ```
 
-might produce:
+Might produce:
 
 ```text
 /usr/bin/ls
@@ -190,7 +190,7 @@ You can therefore think of:
 ls
 ```
 
-as roughly:
+As roughly:
 
 ```text
 execute /usr/bin/ls
@@ -272,7 +272,7 @@ So when you open a terminal and see:
 $
 ```
 
-the program waiting for your commands may be Bash.
+The program waiting for your commands may be Bash.
 
 ---
 
@@ -302,7 +302,7 @@ You can save this as:
 hello.sh
 ```
 
-and run it.
+And run it.
 
 ---
 
@@ -335,7 +335,7 @@ cp b.txt backup/
 cp c.txt backup/
 ```
 
-you can automate the process.
+You can automate the process.
 
 This is where shell becomes much more powerful than simply being a command prompt.
 
@@ -426,7 +426,7 @@ And:
 which java
 ```
 
-might give:
+Might give:
 
 ```text
 /usr/bin/java
@@ -488,7 +488,7 @@ Then:
 ls | grep ".java"
 ```
 
-produces:
+Produces:
 
 ```text
 Main.java
@@ -511,7 +511,7 @@ For example:
 ls > files.txt
 ```
 
-means:
+Means:
 
 ```text
 ls output
@@ -533,7 +533,7 @@ There is also:
 program < input.txt
 ```
 
-which gives a program input from a file.
+Which gives a program input from a file.
 
 And:
 
@@ -541,7 +541,7 @@ And:
 program >> output.txt
 ```
 
-which appends output instead of replacing the file.
+Which appends output instead of replacing the file.
 
 ---
 
@@ -604,7 +604,7 @@ You can also press:
 ↑
 ```
 
-to retrieve previous commands.
+To retrieve previous commands.
 
 This is particularly useful when working with long commands.
 
@@ -628,13 +628,13 @@ Test.java
 User.java
 ```
 
-the shell expands:
+The shell expands:
 
 ```bash
 *.java
 ```
 
-into something like:
+Into something like:
 
 ```bash
 Main.java Test.java User.java
@@ -826,13 +826,13 @@ javac Main.java
 java Main
 ```
 
-or:
+Or:
 
 ```bash
 mvn test
 ```
 
-or:
+Or:
 
 ```bash
 docker build .
@@ -926,7 +926,7 @@ curl
 ssh
 ```
 
-and especially:
+And especially:
 
 ```bash
 |

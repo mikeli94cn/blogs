@@ -1,4 +1,5 @@
-with chatgpt
+## With chatgpt
+
 # What is Computer Graphics?
 
 **Computer graphics** is the field of computer science that studies how computers **create, store, manipulate, and display visual information**.
@@ -125,7 +126,7 @@ A 2D object usually has:
 (x, y)
 ```
 
-coordinates.
+Coordinates.
 
 Example:
 
@@ -161,7 +162,7 @@ A point has:
 (x, y, z)
 ```
 
-coordinates.
+Coordinates.
 
 Example:
 
@@ -195,7 +196,7 @@ A 3D object:
       +------+
 ```
 
-must be converted into a 2D image on the screen.
+Must be converted into a 2D image on the screen.
 
 ---
 
@@ -246,7 +247,7 @@ D(0,1,0)
 ...
 ```
 
-and connections:
+And connections:
 
 ```
 A ---- B
@@ -330,7 +331,7 @@ A triangle:
  /____\
 ```
 
-becomes:
+Becomes:
 
 ```
 00011000
@@ -437,7 +438,7 @@ A screen with:
 1920 x 1080 pixels
 ```
 
-contains:
+Contains:
 
 ```
 2,073,600 pixels
@@ -520,7 +521,7 @@ A color:
 (255,0,0)
 ```
 
-means:
+Means:
 
 ```
 Full red
@@ -536,7 +537,7 @@ Computers describe locations mathematically:
 (x,y)
 ```
 
-or
+## Or
 
 ```
 (x,y,z)
@@ -661,7 +662,7 @@ Let's examine the deeper principles.
 
 # 1. Everything Is Represented as Mathematics
 
-A computer does not store "a tree", "a car", or "a human."
+## A computer does not store "a tree", "a car", or "a human."
 
 It stores numbers.
 
@@ -798,7 +799,9 @@ After:
 Using rotation matrices:
 
 [
+
 P' = R \times P
+
 ]
 
 ---
@@ -903,7 +906,7 @@ Triangle:
   /____\
 ```
 
-becomes:
+Becomes:
 
 ```text
 00010000
@@ -1006,7 +1009,7 @@ A screen:
 1920 × 1080
 ```
 
-contains:
+Contains:
 
 ```text
 2,073,600 pixels
@@ -1024,7 +1027,7 @@ Pixel 3
 Pixel 2000000
 ```
 
-one by one:
+One by one:
 
 ```text
 GPU:
@@ -1240,13 +1243,17 @@ Learn:
 A point:
 
 [
-P=(x,y,z)
+
+## P=(x,y,z)
+
 ]
 
 A direction:
 
 [
-V=(x,y,z)
+
+## V=(x,y,z)
+
 ]
 
 Operations:
@@ -1261,7 +1268,9 @@ Example:
 Finding the angle between two directions:
 
 [
-A \cdot B = |A||B|\cos\theta
+
+## A \cdot B = |A||B|\cos\theta
+
 ]
 
 Used for:
@@ -1286,7 +1295,9 @@ Example:
 Rotation:
 
 [
+
 P'=R \times P
+
 ]
 
 Used for:
@@ -1563,7 +1574,9 @@ Learn:
 Move:
 
 [
-(x,y,z)+(a,b,c)
+
+## (x,y,z)+(a,b,c)
+
 ]
 
 ---
@@ -1583,7 +1596,9 @@ Rotate around:
 Change size:
 
 [
-(x,y,z)*s
+
+## (x,y,z)*s
+
 ]
 
 ---
@@ -1653,7 +1668,9 @@ Learn:
 ### Diffuse lighting
 
 [
+
 color = light \times surface\ angle
+
 ]
 
 Uses:
@@ -1678,7 +1695,7 @@ After understanding concepts, learn real systems.
 
 ## Beginner API
 
-OpenGL
+## OpenGL
 
 Learn:
 
@@ -1823,7 +1840,7 @@ Instead of:
 Object → Camera
 ```
 
-simulate:
+Simulate:
 
 ```text
 Light → Object → Camera
@@ -1872,7 +1889,7 @@ A practical sequence:
 
 ## Beginner
 
-Computer Graphics with OpenGL
+## Computer Graphics with OpenGL
 
 Focus:
 
@@ -1883,7 +1900,7 @@ Focus:
 
 ## Intermediate
 
-Computer Graphics: Principles and Practice
+## Computer Graphics: Principles and Practice
 
 Focus:
 
@@ -1895,7 +1912,7 @@ Focus:
 
 ## Advanced
 
-Physically Based Rendering: From Theory to Implementation
+## Physically Based Rendering: From Theory to Implementation
 
 Focus:
 

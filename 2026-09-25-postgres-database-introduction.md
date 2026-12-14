@@ -30,7 +30,7 @@ For example:
 SELECT * FROM student;
 ```
 
-or:
+Or:
 
 ```sql
 INSERT INTO student (name, age, major)
@@ -431,7 +431,7 @@ UNIQUE
 FOREIGN KEY
 ```
 
-are important constraints.
+Are important constraints.
 
 This is an important principle:
 
@@ -450,7 +450,7 @@ student
 10 million rows
 ```
 
-and frequently execute:
+And frequently execute:
 
 ```sql
 SELECT *
@@ -519,7 +519,7 @@ A = $800
 B = $500
 ```
 
-because only half of the operation succeeded.
+Because only half of the operation succeeded.
 
 You want:
 
@@ -528,7 +528,7 @@ A = $800
 B = $700
 ```
 
-or the entire operation should fail.
+Or the entire operation should fail.
 
 SQL:
 
@@ -715,7 +715,7 @@ You can then perform operations such as:
 studentRepository.findAll();
 ```
 
-or:
+Or:
 
 ```java
 studentRepository.findById(1L);
@@ -807,25 +807,25 @@ Inside `psql`:
 \l
 ```
 
-lists databases.
+Lists databases.
 
 ```sql
 \c school
 ```
 
-connects to a database.
+Connects to a database.
 
 ```sql
 \dt
 ```
 
-lists tables.
+Lists tables.
 
 ```sql
 \d student
 ```
 
-shows the structure of a table.
+Shows the structure of a table.
 
 And:
 
@@ -833,7 +833,7 @@ And:
 SELECT * FROM student;
 ```
 
-executes SQL.
+Executes SQL.
 
 A useful distinction:
 
@@ -954,7 +954,7 @@ JDBC
 PostgreSQL
 ```
 
-and eventually:
+And eventually:
 
 ```text
 Spring Boot

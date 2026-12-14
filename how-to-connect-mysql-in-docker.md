@@ -211,9 +211,9 @@ Since you're developing a Java Spring Boot application, I also recommend learnin
 
 Popular choices include:
 
-- [DBeaver](https://dbeaver.io/?utm_source=chatgpt.com) — Free, open-source database management tool.
-- [MySQL Workbench](https://www.mysql.com/products/workbench/?utm_source=chatgpt.com) — Official graphical MySQL management tool.
-- [IntelliJ IDEA](https://www.jetbrains.com/idea/?utm_source=chatgpt.com) — Includes database tooling in supported editions.
+- [DBeaver](https://dbeaver.io/) — Free, open-source database management tool.
+- [MySQL Workbench](https://www.mysql.com/products/workbench/) — Official graphical MySQL management tool.
+- [IntelliJ IDEA](https://www.jetbrains.com/idea/) — Includes database tooling in supported editions.
 
 However, your DVD rental MySQL container currently has no published host port.
 
@@ -389,6 +389,7 @@ I can then help you verify your actual database name, MySQL username, port confi
 We can also check whether Cursor generated the database tables automatically using **Hibernate/JPA, Flyway, or Liquibase**, which is an important concept in professional Java backend development.
 
 ---
+
 Your construction contract management project has three running Docker containers:
 
 | Container name | Function | Host port | Container port |

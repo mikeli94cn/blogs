@@ -1,4 +1,4 @@
-with chatgpt
+## With chatgpt
 
 # what is compiler?
 
@@ -43,8 +43,8 @@ The compiler converts this into machine code that the computer's processor can u
 
 In simple terms, **a compiler is like a translator that converts human-readable programming code into a language that computers can understand and execute.**
 
-
 # what is the history of compiler?
+
 ![Image](https://images.openai.com/static-rsc-4/UrfDFM-AjTFN8B7f0qjUhkOQdQxyTY_gBTyicbR3DslOf3ugicoKvSWktPClhby5FH2lQbVzN9vcvRC2k0nIPfqKBrxQg10qi5C1u5ZejgVBWXMfX7JkQCpPSFMe2V9lc2AMzaiut5Mzz57ax9F2_KLFVYkhL5DJ-_jQSMfiRLvkyS2Pilr-G_yKemk4R_rq?purpose=fullsize)
 
 ![Image](https://images.openai.com/static-rsc-4/lKY6n-EEkEd2jZst60NqlOPSewBJp8YqPi_baEv1CzS5fuFjZXTWziKGT8alv4BQLwAUPBR0L8aEKnir6Xvj4yVluV3JBVQAeShaFpFVr-Jk46Gkskqg5UAZ0qsp2mlgMG9g2lJlCOxM9ViqHjxkjFFl9AnHKqqvCDRslIy15ctr_Ls9o80cH6UNAZumIgmb?purpose=fullsize)
@@ -105,7 +105,7 @@ Instead of:
 10110000 01100001
 ```
 
-programmers could write:
+Programmers could write:
 
 ```asm
 MOV AL, 97
@@ -138,9 +138,9 @@ The next question became:
 
 The first widely recognized compiler was created by:
 
-Grace Hopper
+## Grace Hopper
 
-around 1952.
+Around 1952.
 
 She developed the **A-0 System** for the UNIVAC computer.
 
@@ -154,7 +154,7 @@ ADD ADDRESS 3000
 STORE ADDRESS 4000
 ```
 
-programmers could write something closer to mathematics.
+Programmers could write something closer to mathematics.
 
 The compiler would translate it into machine instructions.
 
@@ -255,7 +255,7 @@ The compiler understands:
 a + (b * c)
 ```
 
-not:
+Not:
 
 ```
 (a + b) * c
@@ -281,7 +281,7 @@ Compiler changes it to:
 x = 200;
 ```
 
-because the answer is already known.
+Because the answer is already known.
 
 ---
 
@@ -305,14 +305,14 @@ Same C program:
 printf("Hello");
 ```
 
-could run on:
+Could run on:
 
 * PDP-11
 * VAX
 * x86
 * ARM
 
-because different compilers translated it for different machines.
+Because different compilers translated it for different machines.
 
 This idea enabled modern operating systems and software ecosystems.
 
@@ -442,7 +442,7 @@ Examples:
 
 ## GCC
 
-GNU Compiler Collection
+## GNU Compiler Collection
 
 Supports:
 
@@ -456,7 +456,7 @@ Supports:
 
 ## LLVM
 
-LLVM
+## LLVM
 
 A modern compiler framework.
 
@@ -550,7 +550,7 @@ Programmers could think in:
 * data structures
 * business logic
 
-instead of:
+Instead of:
 
 * CPU registers
 * memory addresses
@@ -568,7 +568,7 @@ Without compilers, we would not have:
 * mobile apps
 * AI systems
 
-because programming at machine level would be too complex.
+Because programming at machine level would be too complex.
 
 ---
 
@@ -666,13 +666,13 @@ Example:
 int     x=10;
 ```
 
-and:
+And:
 
 ```c
 int x = 10;
 ```
 
-produce the same tokens.
+Produce the same tokens.
 
 The lexer mainly uses:
 
@@ -758,13 +758,13 @@ x = "hello";
 
 Syntax:
 
-✅ correct
+## ✅ correct
 
 Meaning:
 
-❌ wrong
+## ❌ wrong
 
-because:
+Because:
 
 ```
 integer ← string
@@ -785,7 +785,7 @@ int add(int a, int b)
 add(1, 2);
 ```
 
-correct.
+Correct.
 
 But:
 
@@ -793,7 +793,7 @@ But:
 add("hello", 2);
 ```
 
-wrong.
+Wrong.
 
 ---
 
@@ -849,7 +849,7 @@ Only:
 10 + 10 = 20 components
 ```
 
-are needed.
+Are needed.
 
 This idea made modern compiler ecosystems possible.
 
@@ -879,7 +879,7 @@ Compiler knows:
 5 * 5 = 25
 ```
 
-so transforms:
+So transforms:
 
 ```c
 x = 25;
@@ -923,7 +923,7 @@ if(false)
 }
 ```
 
-becomes:
+Becomes:
 
 ```
 nothing
@@ -1060,7 +1060,7 @@ Business rules
 Programming languages
 ```
 
-and:
+And:
 
 ## Machine world
 
@@ -1206,7 +1206,7 @@ A program written for one computer:
 IBM 704
 ```
 
-could not easily run on:
+Could not easily run on:
 
 ```
 PDP-11
@@ -1234,7 +1234,7 @@ Example:
 printf("Hello");
 ```
 
-can compile for:
+Can compile for:
 
 * x86 computers
 * ARM phones
@@ -1258,7 +1258,7 @@ Allowed scientists to write mathematics:
 C = A + B
 ```
 
-instead of machine instructions.
+Instead of machine instructions.
 
 ---
 
@@ -1286,7 +1286,7 @@ Introduced:
 Write once, run anywhere
 ```
 
-through:
+Through:
 
 ```
 Java Source
@@ -1325,7 +1325,7 @@ Imagine writing:
 * an operating system
 * a database
 
-directly in machine code.
+Directly in machine code.
 
 Almost impossible.
 
@@ -1418,7 +1418,7 @@ Compiler sees:
 100 * 200 = 20000
 ```
 
-and generates:
+And generates:
 
 ```assembly
 MOV x, 20000
@@ -1619,7 +1619,7 @@ They allowed humans to move from:
 "How does the CPU execute this?"
 ```
 
-to:
+To:
 
 ```
 "What do I want the computer to do?"
@@ -1636,8 +1636,7 @@ Without compilers, we would probably still have computers, but we would not have
 * artificial intelligence
 * cloud computing
 
-because programming would remain too close to hardware.
-
+Because programming would remain too close to hardware.
 
 # How Does a Compiler Actually Work Internally?
 
@@ -1792,7 +1791,7 @@ The lexer recognizes:
 letter + letters/digits
 ```
 
-as an identifier.
+As an identifier.
 
 ---
 
@@ -1848,13 +1847,13 @@ The compiler does not care about spaces:
 c=a+b;
 ```
 
-and:
+And:
 
 ```c
 c = a + b;
 ```
 
-produce the same AST.
+Produce the same AST.
 
 ---
 
@@ -1879,11 +1878,11 @@ x = "hello";
 
 Grammar:
 
-✅ valid
+## ✅ valid
 
 Meaning:
 
-❌ invalid
+## ❌ invalid
 
 Because:
 
@@ -1931,7 +1930,7 @@ C
 x86
 ```
 
-the compiler creates an intermediate language:
+The compiler creates an intermediate language:
 
 ```
 C
@@ -2046,7 +2045,7 @@ The compiler removes:
 x = 20
 ```
 
-because it never executes.
+Because it never executes.
 
 ---
 
@@ -2793,7 +2792,7 @@ IR:
 a = b + c
 ```
 
-x86:
+X86:
 
 ```asm
 MOV eax,b

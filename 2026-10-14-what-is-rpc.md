@@ -134,7 +134,7 @@ Conceptually, you can write:
 User user = userService.getUser(123);
 ```
 
-instead of manually constructing a network request.
+Instead of manually constructing a network request.
 
 ---
 
@@ -275,7 +275,7 @@ User {
 }
 ```
 
-must also be serialized.
+Must also be serialized.
 
 Common serialization formats include:
 
@@ -351,7 +351,7 @@ Java Service A
 Java Service B
 ```
 
-or even:
+Or even:
 
 ```text
 Java
@@ -539,7 +539,7 @@ A local call:
 getUser(123);
 ```
 
-might take:
+Might take:
 
 ```text
 nanoseconds / microseconds

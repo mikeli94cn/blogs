@@ -1,5 +1,7 @@
-with chatgpt
+## With chatgpt
+
 # what is distributed system?
+
 A **distributed system** is a collection of multiple computers (called **nodes**) that work together over a network to appear as a single system to users.
 
 Instead of one computer handling all tasks, the work is divided among several computers.
@@ -67,7 +69,6 @@ Although many computers are involved, you experience it as one website. This is 
 
 A **distributed system** is a group of networked computers that coordinate their work to provide a single, reliable, and scalable service to users.
 
-
 # History of Distributed Systems
 
 The history of distributed systems is closely connected to the history of **computer networks, operating systems, databases, and the Internet**. Distributed systems evolved because a single computer became insufficient for handling increasing amounts of computation, data, and users.
@@ -121,7 +122,8 @@ This led to the development of **time-sharing systems**.
 In the 1960s, researchers developed systems where many users could share one computer.
 
 Example:
-MIT Project MAC
+
+## MIT Project MAC
 
 A large mainframe could support many terminals:
 
@@ -169,6 +171,7 @@ Computer C ----+
 ```
 
 The creation of:
+
 ARPANET in 1969 was a major milestone.
 
 ARPANET introduced:
@@ -258,7 +261,7 @@ Mainframe
 Many terminals
 ```
 
-the model became:
+The model became:
 
 ```
 Client          Server
@@ -336,7 +339,7 @@ Instead of:
 One huge disk
 ```
 
-use:
+Use:
 
 ```
 Machine 1: Data block A
@@ -382,7 +385,7 @@ Company
 Own Data Center
 ```
 
-companies use:
+Companies use:
 
 ```
 Application
@@ -435,7 +438,7 @@ Storage
 
 Example:
 
-Netflix
+## Netflix
 
 Uses distributed systems for:
 
@@ -524,7 +527,7 @@ A website with:
 100 users
 ```
 
-can run on one server.
+Can run on one server.
 
 A website with:
 
@@ -532,7 +535,7 @@ A website with:
 1 billion users
 ```
 
-needs thousands of servers.
+Needs thousands of servers.
 
 ---
 
@@ -635,7 +638,7 @@ Unlike a single computer:
 +----------------+
 ```
 
-there is no shared physical memory.
+There is no shared physical memory.
 
 This creates the central problem:
 
@@ -811,7 +814,7 @@ Task C
 Task D
 ```
 
-use:
+Use:
 
 ```
 Computer 1: Task A
@@ -834,7 +837,7 @@ One database:
 All data
 ```
 
-use:
+Use:
 
 ```
 Database 1: Data A
@@ -966,7 +969,7 @@ They must agree:
 YES
 ```
 
-or
+## Or
 
 ```
 NO
@@ -996,7 +999,7 @@ User updates:
 Balance = $100
 ```
 
-but replicas may be:
+But replicas may be:
 
 ```
 Server A: $100

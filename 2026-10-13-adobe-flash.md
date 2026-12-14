@@ -199,7 +199,7 @@ For example:
 game.swf
 ```
 
-could contain an entire browser game.
+Could contain an entire browser game.
 
 ---
 
@@ -386,7 +386,7 @@ CSS
 JavaScript
 ```
 
-and:
+And:
 
 ### Flash
 
@@ -405,7 +405,7 @@ Flash was often much better for:
 * games
 * sophisticated graphics
 
-while JavaScript was closely integrated with:
+While JavaScript was closely integrated with:
 
 * HTML
 * DOM
@@ -501,7 +501,7 @@ Flash
 Flash Player
 ```
 
-became:
+Became:
 
 ```text
 Modern Web:
@@ -525,7 +525,7 @@ Old JavaScript
 interpreted / relatively slow
 ```
 
-became:
+Became:
 
 ```text
 Modern JavaScript
@@ -605,7 +605,7 @@ CSS
 JavaScript
 ```
 
-instead of Flash.
+Instead of Flash.
 
 ---
 

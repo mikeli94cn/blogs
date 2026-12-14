@@ -19,7 +19,7 @@ MIX binary (.mix)
 Virtual MIX computer execution
 ```
 
-([GNU][1])
+## ([GNU])
 
 ---
 
@@ -47,7 +47,7 @@ sudo apt install \
     libglade2-dev
 ```
 
-MDK requires GLIB and Flex; readline and GTK are optional features. ([GNU][1])
+## MDK requires GLIB and Flex; readline and GTK are optional features. ([GNU])
 
 ---
 
@@ -93,7 +93,7 @@ make
 make install
 ```
 
-([GNU][2])
+## ([GNU])
 
 ---
 
@@ -134,7 +134,7 @@ Create:
 hello.mixal
 ```
 
-with:
+With:
 
 ```asm
         ORIG    1000
@@ -173,7 +173,7 @@ hello.mix
 
 The `.mix` file is the executable MIX machine code.
 
-`mixasm` converts MIXAL source into this binary format. ([GNU][3])
+`mixasm` converts MIXAL source into this binary format. ([GNU])
 
 ---
 
@@ -215,7 +215,7 @@ Useful commands:
 run
 ```
 
-or:
+Or:
 
 ```
 r
@@ -253,7 +253,7 @@ mem 1000
 next
 ```
 
-or:
+Or:
 
 ```
 n
@@ -277,7 +277,7 @@ run
 
 The simulator stops at your instruction.
 
-`mixvm` supports inspecting registers, memory, stepping, and breakpoints. ([GNU][1])
+`mixvm` supports inspecting registers, memory, stepping, and breakpoints. ([GNU])
 
 ---
 
@@ -366,7 +366,7 @@ You get:
 * source code window
 * step/run controls
 
-([GNU][1])
+## ([GNU])
 
 ---
 
@@ -405,7 +405,7 @@ Start with:
 
 Examples:
 
-1. Sum 1..10
+1. Sum 1. 10
 2. Factorial
 3. Fibonacci
 4. Array maximum
@@ -425,6 +425,8 @@ program counter
 
 MIX is a great bridge between **high-level languages like Java/C** and **real CPU architecture** because every Java statement eventually becomes operations similar to these: load data, calculate, store results, and branch.
 
-[1]: https://www.gnu.org/software/mdk/manual/mdk.html?utm_source=chatgpt.com "GNU MIX Development Kit (mdk)"
-[2]: https://www.gnu.org/s/mdk/manual/html_node/Basic-installation.html?utm_source=chatgpt.com "Basic installation (GNU MIX Development Kit (mdk))"
-[3]: https://www.gnu.org/s/mdk/manual/html_node/Invoking-mixasm.html?utm_source=chatgpt.com "Invoking mixasm (GNU MIX Development Kit (mdk))"
+: https://www.gnu.org/software/mdk/manual/mdk.html "GNU MIX Development Kit (mdk)"
+
+: https://www.gnu.org/s/mdk/manual/html_node/Basic-installation.html "Basic installation (GNU MIX Development Kit (mdk))"
+
+: https://www.gnu.org/s/mdk/manual/html_node/Invoking-mixasm.html "Invoking mixasm (GNU MIX Development Kit (mdk))"

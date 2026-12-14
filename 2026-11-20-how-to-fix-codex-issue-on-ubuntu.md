@@ -30,7 +30,7 @@ The corresponding AppArmor rule would be:
 pivot_root oldroot=/newroot/ /newroot/,
 ```
 
-Ubuntu's AppArmor documentation confirms this syntax. [Ubuntu Manpages](https://manpages.ubuntu.com/manpages/noble/man5/apparmor.d.5.html?utm_source=chatgpt.com)
+Ubuntu's AppArmor documentation confirms this syntax. [Ubuntu Manpages](https://manpages.ubuntu.com/manpages/noble/man5/apparmor.d.5.html)
 
 However, I **do not recommend continuing to add rules one by one**. We have already needed `sys_admin`, `net_admin`, `setpcap`, mount permissions, and multiple `pivot_root` rules. Your experimental profile is becoming unnecessarily powerful.
 
@@ -48,7 +48,7 @@ bwrap-userns-restrict
 
 It is designed to permit Bubblewrap's initial namespace setup while restricting additional namespace creation inside the sandbox.
 
-The VS Code project documents how to install this profile on Ubuntu 24.04. An OpenAI Codex issue also reports that the same approach resolved Codex's Bubblewrap sandbox failures while keeping Ubuntu's global namespace restriction enabled. [GitHub](https://github.com/microsoft/vscode/issues/316046?utm_source=chatgpt.com)
+The VS Code project documents how to install this profile on Ubuntu 24.04. An OpenAI Codex issue also reports that the same approach resolved Codex's Bubblewrap sandbox failures while keeping Ubuntu's global namespace restriction enabled. [GitHub](https://github.com/microsoft/vscode/issues/316046)
 
 **I recommend switching to this distribution-provided profile rather than continuing to modify our experimental profile.**
 
@@ -231,7 +231,7 @@ cat ~/code/simple_weather_website/test.txt
 | Profile with `flags=(unconfined)` | Enabled | Bubblewrap is largely exempt from AppArmor confinement |
 | **Ubuntu's `bwrap-userns-restrict`** | **Enabled** | Designed to restrict processes inside Bubblewrap |
 
-One qualification: the stricter Ubuntu profile may intentionally prevent creating *nested* user namespaces inside an existing Bubblewrap sandbox. Therefore, a nested sandbox test can fail even when Codex's normal sandbox is working. This distinction has also been reported in the Codex project. [GitHub](https://github.com/openai/codex/issues/48681?utm_source=chatgpt.com)
+One qualification: the stricter Ubuntu profile may intentionally prevent creating *nested* user namespaces inside an existing Bubblewrap sandbox. Therefore, a nested sandbox test can fail even when Codex's normal sandbox is working. This distinction has also been reported in the Codex project. [GitHub](https://github.com/openai/codex/issues/48681)
 
 ---
 
@@ -241,7 +241,7 @@ We have spent several troubleshooting rounds identifying individual AppArmor den
 
 **Let's replace our manually constructed profile with Ubuntu's packaged `bwrap-userns-restrict` profile.**
 
-This is a more maintainable solution, and it has been reported to fix the same Codex sandbox problem on Ubuntu 24.04. [GitHub](https://github.com/openai/codex/issues/29908?utm_source=chatgpt.com)
+This is a more maintainable solution, and it has been reported to fix the same Codex sandbox problem on Ubuntu 24.04. [GitHub](https://github.com/openai/codex/issues/29908)
 
 Please follow Steps 1–5 and share the results, particularly:
 
@@ -249,6 +249,6 @@ Please follow Steps 1–5 and share the results, particularly:
 sudo aa-status | grep -E 'bwrap|unpriv_bwrap'
 ```
 
-and the exit codes of both Bubblewrap tests.
+And the exit codes of both Bubblewrap tests.
 
 If these tests pass, we can proceed directly to verifying Codex file creation.

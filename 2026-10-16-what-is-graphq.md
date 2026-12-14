@@ -112,7 +112,7 @@ For example, REST:
 GET /api/users/123
 ```
 
-might return:
+Might return:
 
 ```json
 {
@@ -146,7 +146,7 @@ query {
 }
 ```
 
-so the server returns only those fields.
+So the server returns only those fields.
 
 ---
 
@@ -277,7 +277,7 @@ Therefore:
 name: String!
 ```
 
-means:
+Means:
 
 > `name` must have a String value; it cannot be null.
 
@@ -315,7 +315,7 @@ GraphQL also supports:
 products: [Product]
 ```
 
-meaning:
+Meaning:
 
 ```text
 Product[]
@@ -368,7 +368,7 @@ Similar to:
 GET
 ```
 
-in REST.
+In REST.
 
 ---
 
@@ -424,7 +424,7 @@ query {
 }
 ```
 
-you can use variables:
+You can use variables:
 
 ```graphql
 query GetUser($id: ID!) {
@@ -497,7 +497,7 @@ type Query {
 }
 ```
 
-might have a resolver conceptually like:
+Might have a resolver conceptually like:
 
 ```java
 User user(Long id) {
@@ -693,13 +693,13 @@ PUT    /users/1
 DELETE /users/1
 ```
 
-you might have:
+You might have:
 
 ```text
 POST /graphql
 ```
 
-with different GraphQL operations inside the request.
+With different GraphQL operations inside the request.
 
 For example:
 
@@ -711,7 +711,7 @@ query {
 }
 ```
 
-and:
+And:
 
 ```graphql
 mutation {
@@ -759,7 +759,7 @@ Posts query
 SELECT ... FROM posts
 ```
 
-or perhaps a single optimized database query.
+Or perhaps a single optimized database query.
 
 GraphQL describes **what data the client wants**.
 
@@ -818,7 +818,7 @@ user {
 }
 ```
 
-instead of receiving a huge User object.
+Instead of receiving a huge User object.
 
 ### ② Avoid under-fetching
 
@@ -833,7 +833,7 @@ user {
 }
 ```
 
-in one logical query.
+In one logical query.
 
 ### ③ Strongly typed
 
@@ -904,7 +904,7 @@ GraphQL commonly uses:
 POST /graphql
 ```
 
-with many different queries.
+With many different queries.
 
 Therefore traditional HTTP caching isn't as straightforward.
 

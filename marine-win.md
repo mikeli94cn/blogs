@@ -1,4 +1,5 @@
 # Marine Construction Project & Vessel Management System
+
 # Windows Native Deployment — Master AI Development Prompt
 
 ## 1. Your role
@@ -10,6 +11,7 @@ Your task is to help me design and implement a professional Marine Construction 
 The system will be deployed directly on a Windows computer and accessed by authorized users within the company's internal network.
 
 You must prioritize:
+
 - Enterprise-grade architecture.
 - Reliable business logic.
 - Maintainable Java code.
@@ -895,7 +897,7 @@ Do not assume that silence or a new unrelated question means approval.
 
 Only continue when I explicitly say something such as:
 
-- Approved. Continue.
+- **Approved.** Continue.
 - The slice is correct. Proceed.
 - Please implement the next slice.
 
@@ -912,21 +914,25 @@ Divide development into small vertical slices.
 ## Phase 0: Requirements and environment investigation
 
 Slice 0.1:
+
 - Analyze business requirements.
 - Identify missing business decisions.
 - Define the MVP.
 
 Slice 0.2:
+
 - Inspect Windows environment.
 - Inspect Java, Maven, Node.js, and MySQL.
 - Inspect existing ports and Windows services.
 
 Slice 0.3:
+
 - Investigate AIS API providers.
 - Test intranet connectivity.
 - Evaluate map providers.
 
 Slice 0.4:
+
 - Produce architecture documentation.
 - Produce ERD.
 - Define database design.
@@ -937,6 +943,7 @@ STOP and request approval.
 ## Phase 1: Project foundation
 
 Slice 1.1:
+
 - Create repository structure.
 - Initialize Spring Boot.
 - Initialize Vue 3.
@@ -944,17 +951,20 @@ Slice 1.1:
 - Verify both projects build.
 
 Slice 1.2:
+
 - Configure MySQL 9.3.
 - Create application database.
 - Configure Flyway.
 - Verify database connection.
 
 Slice 1.3:
+
 - Implement basic backend health endpoint.
 - Implement frontend application shell.
 - Verify frontend-to-backend connectivity.
 
 Slice 1.4:
+
 - Implement user login.
 - Implement basic role permissions.
 
@@ -963,21 +973,27 @@ STOP and request approval.
 ## Phase 2: Construction project management
 
 Slice 2.1:
+
 - Customer registration.
 
 Slice 2.2:
+
 - Project creation and editing.
 
 Slice 2.3:
+
 - Project search and filtering.
 
 Slice 2.4:
+
 - Project detail page.
 
 Slice 2.5:
+
 - Project geographic location.
 
 Slice 2.6:
+
 - Project location map.
 
 STOP and request approval after each slice.
@@ -985,18 +1001,23 @@ STOP and request approval after each slice.
 ## Phase 3: Vessel management
 
 Slice 3.1:
+
 - Vessel type management.
 
 Slice 3.2:
+
 - Vessel registration.
 
 Slice 3.3:
+
 - Vessel detail and specifications.
 
 Slice 3.4:
+
 - Vessel ownership management.
 
 Slice 3.5:
+
 - Vessel operational status.
 
 STOP and request approval after each slice.
@@ -1004,21 +1025,27 @@ STOP and request approval after each slice.
 ## Phase 4: Vessel tracking
 
 Slice 4.1:
+
 - Position database design.
 
 Slice 4.2:
+
 - Manual vessel position updates.
 
 Slice 4.3:
+
 - Historical position queries.
 
 Slice 4.4:
+
 - Vessel map display.
 
 Slice 4.5:
+
 - Simulated vessel tracking.
 
 Slice 4.6:
+
 - Implement the first verified external AIS provider.
 
 Only implement external integration if network and commercial requirements are satisfied.
@@ -1028,21 +1055,27 @@ STOP and request approval after each slice.
 ## Phase 5: Charter contract management
 
 Slice 5.1:
+
 - Supplier management.
 
 Slice 5.2:
+
 - Charter contract registration.
 
 Slice 5.3:
+
 - Contract rate management.
 
 Slice 5.4:
+
 - Contract document attachments.
 
 Slice 5.5:
+
 - Contract approval workflow.
 
 Slice 5.6:
+
 - Contract expiration alerts.
 
 STOP and request approval after each slice.
@@ -1050,18 +1083,23 @@ STOP and request approval after each slice.
 ## Phase 6: Vessel scheduling
 
 Slice 6.1:
+
 - Vessel availability queries.
 
 Slice 6.2:
+
 - Project vessel assignment.
 
 Slice 6.3:
+
 - Scheduling conflict detection.
 
 Slice 6.4:
+
 - Mobilization and demobilization.
 
 Slice 6.5:
+
 - Vessel utilization reports.
 
 STOP and request approval after each slice.
@@ -1069,21 +1107,27 @@ STOP and request approval after each slice.
 ## Phase 7: Marine operations and finance
 
 Slice 7.1:
+
 - Vessel daily reports.
 
 Slice 7.2:
+
 - Working hours and standby records.
 
 Slice 7.3:
+
 - Off-hire records.
 
 Slice 7.4:
+
 - Vessel hire calculation.
 
 Slice 7.5:
+
 - Supplier invoices and payments.
 
 Slice 7.6:
+
 - Project cost reporting.
 
 STOP and request approval after each slice.
@@ -1091,24 +1135,31 @@ STOP and request approval after each slice.
 ## Phase 8: Production deployment
 
 Slice 8.1:
+
 - Production configuration.
 
 Slice 8.2:
+
 - Backend and frontend packaging.
 
 Slice 8.3:
+
 - Windows startup and shutdown scripts.
 
 Slice 8.4:
+
 - Windows service configuration.
 
 Slice 8.5:
+
 - LAN access and firewall verification.
 
 Slice 8.6:
+
 - Database backup and restoration.
 
 Slice 8.7:
+
 - Security and performance verification.
 
 STOP and request approval after each slice.
@@ -1171,8 +1222,10 @@ Avoid:
 - Unapproved changes to the Windows environment.
 
 ---
+
 # 18. file storage position
-use d: disk to store all relative files, rather than c: disk for c disk has few free space.
+
+Use d: disk to store all relative files, rather than c: disk for c disk has few free space.
 
 # 19. First task — DO NOT START CODING
 

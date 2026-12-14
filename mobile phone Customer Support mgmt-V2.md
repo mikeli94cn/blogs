@@ -1,6 +1,6 @@
 # Enterprise Customer Support System for a Mobile Phone Manufacturer
 
-(Enterprise architecture)
+## (Enterprise architecture)
 
 Your customized system will be a **multichannel customer support and product feedback platform for a mobile phone manufacturer**, supporting multiple departments, large customer volumes, and potentially multiple countries.
 
@@ -10,15 +10,15 @@ I recommend designing it as an enterprise-grade **modular monolith with event-dr
 
 ## 1\. Business scope
 
-Website
+## Website
 
-Email
+## Email
 
-Live Chat
+## Live Chat
 
 ---
 
-Unified Customer Support Platform
+## Unified Customer Support Platform
 
 ### Enterprise departments
 
@@ -106,23 +106,17 @@ P0 is the core platform, P1 adds manufacturer-specific operational functionality
 
 ### Manufacturer-specific workflows
 
-
-
 **Warranty verification**
 
 A customer provides the phone's serial number or IMEI. The system retrieves device details and checks warranty coverage, purchase evidence, region, and applicable warranty policy.
 
 ---
 
-
-
 **Repair and RMA management**
 
 A technical agent creates a repair request linked to the case. The customer can track repair stages, service center assignment, and completion.
 
 ---
-
-
 
 **Product quality investigation**
 
@@ -158,9 +152,7 @@ For this system, the database should reflect three distinct concepts\:
 
 ### Important relationships
 
-\#chatgpt-mermaid-\_r_5el\_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(13, 13, 13);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_5el\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_5el\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_5el\_ .error-icon{fill:rgb(243, 243, 243);}#chatgpt-mermaid-\_r_5el\_ .error-text{fill:rgb(13, 13, 13);stroke:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_5el\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_5el\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_5el\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_5el\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_5el\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_5el\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_5el\_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_5el\_ .marker.cross{stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_5el\_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-\_r_5el\_ p{margin:0;}#chatgpt-mermaid-\_r_5el\_ .entityBox{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);}#chatgpt-mermaid-\_r_5el\_ .relationshipLabelBox{fill:rgb(243, 243, 243);opacity:0.7;background-color:rgb(243, 243, 243);}#chatgpt-mermaid-\_r_5el\_ .relationshipLabelBox rect{opacity:0.5;}#chatgpt-mermaid-\_r_5el\_ .labelBkg{background-color:rgba(243, 243, 243, 0.5);}#chatgpt-mermaid-\_r_5el\_ .edgeLabel{background-color:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_5el\_ .edgeLabel .label rect{fill:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_5el\_ .edgeLabel .label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_5el\_ .edgeLabel .label{fill:rgb(83, 154, 248);font-size:14px;}#chatgpt-mermaid-\_r_5el\_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_5el\_ .edge-pattern-dashed{stroke-dasharray:8,8;}#chatgpt-mermaid-\_r_5el\_ .node rect,#chatgpt-mermaid-\_r_5el\_ .node circle,#chatgpt-mermaid-\_r_5el\_ .node ellipse,#chatgpt-mermaid-\_r_5el\_ .node polygon{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-\_r_5el\_ .relationshipLine{stroke:rgb(143, 143, 143);stroke-width:1px;fill:none;}#chatgpt-mermaid-\_r_5el\_ .marker{fill:none!important;stroke:rgb(143, 143, 143)!important;stroke-width:1;}#chatgpt-mermaid-\_r_5el\_ [data-look=neo].labelBkg{background-color:rgba(243, 243, 243, 0.5);}#chatgpt-mermaid-\_r_5el\_ .node .neo-node{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_5el\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_5el\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].node .neo-line path{stroke:rgb(83, 154, 248);filter:none;}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_5el\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_5el\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_5el\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_5el\_ :root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}CUSTOMERDEVICE_UNITPRODUCT_MODELWARRANTYSUPPORT_CASECONVERSATIONMESSAGECASE_EVENTCASE_ASSIGNMENTSUPPORT_QUEUEREPAIR_ORDERSLA_INSTANCEQUALITY_INCIDENTQUALITY_INCIDENT_CASEownsidentifiescovered_bycreatesconcernsincludescontainsrecordsassignedreceivesgeneratesgoverned_bylinkslinked_to
-
-
+\#chatgpt-mermaid-\_r_5el\_{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;fill:rgb(13, 13, 13);}@keyframes edge-animation-frame{from{stroke-dashoffset:0;}}@keyframes dash{to{stroke-dashoffset:0;}}#chatgpt-mermaid-\_r_5el\_ .edge-animation-slow{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 50s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_5el\_ .edge-animation-fast{stroke-dasharray:9,5!important;stroke-dashoffset:900;animation:dash 20s linear infinite;stroke-linecap:round;}#chatgpt-mermaid-\_r_5el\_ .error-icon{fill:rgb(243, 243, 243);}#chatgpt-mermaid-\_r_5el\_ .error-text{fill:rgb(13, 13, 13);stroke:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_5el\_ .edge-thickness-normal{stroke-width:1px;}#chatgpt-mermaid-\_r_5el\_ .edge-thickness-thick{stroke-width:3.5px;}#chatgpt-mermaid-\_r_5el\_ .edge-pattern-solid{stroke-dasharray:0;}#chatgpt-mermaid-\_r_5el\_ .edge-thickness-invisible{stroke-width:0;fill:none;}#chatgpt-mermaid-\_r_5el\_ .edge-pattern-dashed{stroke-dasharray:3;}#chatgpt-mermaid-\_r_5el\_ .edge-pattern-dotted{stroke-dasharray:2;}#chatgpt-mermaid-\_r_5el\_ .marker{fill:rgb(143, 143, 143);stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_5el\_ .marker.cross{stroke:rgb(143, 143, 143);}#chatgpt-mermaid-\_r_5el\_ svg{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";font-size:16px;}#chatgpt-mermaid-\_r_5el\_ p{margin:0;}#chatgpt-mermaid-\_r_5el\_ .entityBox{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);}#chatgpt-mermaid-\_r_5el\_ .relationshipLabelBox{fill:rgb(243, 243, 243);opacity:0.7;background-color:rgb(243, 243, 243);}#chatgpt-mermaid-\_r_5el\_ .relationshipLabelBox rect{opacity:0.5;}#chatgpt-mermaid-\_r_5el\_ .labelBkg{background-color:rgba(243, 243, 243, 0.5);}#chatgpt-mermaid-\_r_5el\_ .edgeLabel{background-color:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_5el\_ .edgeLabel .label rect{fill:rgb(252, 252, 252);}#chatgpt-mermaid-\_r_5el\_ .edgeLabel .label text{fill:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_5el\_ .edgeLabel .label{fill:rgb(83, 154, 248);font-size:14px;}#chatgpt-mermaid-\_r_5el\_ .label{font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";color:rgb(13, 13, 13);}#chatgpt-mermaid-\_r_5el\_ .edge-pattern-dashed{stroke-dasharray:8,8;}#chatgpt-mermaid-\_r_5el\_ .node rect,#chatgpt-mermaid-\_r_5el\_ .node circle,#chatgpt-mermaid-\_r_5el\_ .node ellipse,#chatgpt-mermaid-\_r_5el\_ .node polygon{fill:rgb(222, 234, 251);stroke:rgb(83, 154, 248);stroke-width:1px;}#chatgpt-mermaid-\_r_5el\_ .relationshipLine{stroke:rgb(143, 143, 143);stroke-width:1px;fill:none;}#chatgpt-mermaid-\_r_5el\_ .marker{fill:none!important;stroke:rgb(143, 143, 143)!important;stroke-width:1;}#chatgpt-mermaid-\_r_5el\_ [data-look=neo].labelBkg{background-color:rgba(243, 243, 243, 0.5);}#chatgpt-mermaid-\_r_5el\_ .node .neo-node{stroke:rgb(83, 154, 248);}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].node rect,#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].cluster rect,#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].node polygon{stroke:url(#chatgpt-mermaid-\_r_5el\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].swimlane.cluster rect{filter:none;}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].node path{stroke:url(#chatgpt-mermaid-\_r_5el\_-gradient);stroke-width:1px;}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].node .outer-path{filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].node .neo-line path{stroke:rgb(83, 154, 248);filter:none;}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].node circle{stroke:url(#chatgpt-mermaid-\_r_5el\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].node circle .state-start{fill:#000000;}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].icon-shape .icon{fill:url(#chatgpt-mermaid-\_r_5el\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_5el\_ [data-look="neo"].icon-shape .icon-neo path{stroke:url(#chatgpt-mermaid-\_r_5el\_-gradient);filter:drop-shadow( 1px 2px 2px rgba(185,185,185,1));}#chatgpt-mermaid-\_r_5el\_:root{--mermaid-font-family:-apple-system-body,ui-sans-serif,-apple-system,system-ui,"Segoe UI",Helvetica,"Apple Color Emoji",Arial,sans-serif,"Segoe UI Emoji","Segoe UI Symbol";}CUSTOMERDEVICE_UNITPRODUCT_MODELWARRANTYSUPPORT_CASECONVERSATIONMESSAGECASE_EVENTCASE_ASSIGNMENTSUPPORT_QUEUEREPAIR_ORDERSLA_INSTANCEQUALITY_INCIDENTQUALITY_INCIDENT_CASEownsidentifiescovered_bycreatesconcernsincludescontainsrecordsassignedreceivesgeneratesgoverned_bylinkslinked_to
 
 The diagram is simplified. In the implementation, device ownership should be represented through `device_registrations` or an ownership history table rather than assuming ownership never changes.
 
@@ -180,23 +172,23 @@ This is one of the most important differences between your enterprise system and
 
 **Incoming communication**
 
-Website form · Email · Live chat
+## Website form · Email · Live chat
 
 **Channel Adapter**
 
-Authenticate source, validate, normalize, deduplicate
+## Authenticate source, validate, normalize, deduplicate
 
 **Customer and Case Matching**
 
-Resolve identity and associate existing case safely
+## Resolve identity and associate existing case safely
 
 **Unified Conversation Timeline**
 
-Store messages, attachments, visibility, channel metadata
+## Store messages, attachments, visibility, channel metadata
 
 **Agent Workspace and Outbound Delivery**
 
-Reply, route, notify, audit, retry failed deliveries
+## Reply, route, notify, audit, retry failed deliveries
 
 For email, store the provider message ID, thread identifiers, ingestion status, and outbound delivery attempts. For live chat, support session reconnects, agent handoff, and transcript persistence.
 
@@ -832,32 +824,41 @@ tests/\
 e2e/\
 performance/\
 compose.yaml\
-README.md
+
+## README.md
 
 ### 20. Implementation milestones
 
 Milestone 1:\
+
 Project foundation, Spring Modulith, PostgreSQL, Flyway, OIDC integration, Docker Compose.
 
 Milestone 2:\
+
 Organization, customers, products, devices, case management.
 
 Milestone 3:\
+
 Customer website and case tracking.
 
 Milestone 4:\
+
 Email ingestion, outbound email, live chat, unified conversations.
 
 Milestone 5:\
+
 Agent queues, routing, SLA, escalation.
 
 Milestone 6:\
+
 Warranty, repair, RMA.
 
 Milestone 7:\
+
 Knowledge base, customer feedback, product quality, analytics.
 
 Milestone 8:\
+
 Security hardening, observability, load testing, deployment readiness.
 
 For each milestone:
@@ -942,8 +943,6 @@ Milestone 1 must include:
 Verify the application starts and tests pass before reporting completion.
 
 Wait for my approval before beginning Milestone 2.
-
-
 
 ## 9\. How I recommend using AI coding tools
 

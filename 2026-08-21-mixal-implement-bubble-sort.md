@@ -27,7 +27,7 @@ After:
 1  2  3  5  9
 ```
 
-genui{"computing_fundamentals_algorithms":{"type_id":"BUBBLE_SORT"}}
+## genui{"computing_fundamentals_algorithms":{"type_id":"BUBBLE_SORT"}}
 
 ---
 
@@ -120,7 +120,7 @@ Then:
 2000 + I1
 ```
 
-gives the current element.
+Gives the current element.
 
 ---
 
@@ -219,7 +219,7 @@ Initially:
 OUTER = 4
 ```
 
-because:
+Because:
 
 ```
 5 elements
@@ -256,7 +256,7 @@ LDA ARRAY,1
 CMPA ARRAY+1,1
 ```
 
-means:
+Means:
 
 ```
 load ARRAY[I1]
@@ -283,7 +283,7 @@ LDA ARRAY,1
 STA TEMP
 ```
 
-means:
+Means:
 
 ```
 TEMP = ARRAY[j]
@@ -296,7 +296,7 @@ LDA ARRAY+1,1
 STA ARRAY,1
 ```
 
-means:
+Means:
 
 ```
 ARRAY[j]=ARRAY[j+1]
@@ -309,7 +309,7 @@ LDA TEMP
 STA ARRAY+1,1
 ```
 
-means:
+Means:
 
 ```
 ARRAY[j+1]=TEMP

@@ -1,4 +1,3 @@
-
 ## 5. Configure OpenClaw to use your proxy
 
 This step is particularly important in your environment, considering the network connectivity issue you encountered during npm installation.
@@ -88,7 +87,7 @@ The expected configuration is similar to:
 }
 ```
 
-This allows OpenClaw to route its supported external HTTP and WebSocket connections through your proxy while keeping local Gateway connections direct. [OpenClaw](https://docs.openclaw.ai/security/network-proxy?utm_source=chatgpt.com)
+This allows OpenClaw to route its supported external HTTP and WebSocket connections through your proxy while keeping local Gateway connections direct. [OpenClaw](https://docs.openclaw.ai/security/network-proxy)
 
 ### Step 4: Reinstall the Gateway service configuration
 

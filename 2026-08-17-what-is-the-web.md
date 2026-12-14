@@ -1,5 +1,7 @@
-with chatgpt
+## With chatgpt
+
 # what is the web
+
 The **Web** (short for **World Wide Web**, or **WWW**) is a system of **interconnected documents and applications that people access through the internet using web browsers**.
 
 The important distinction is:
@@ -447,8 +449,8 @@ This simple design allowed billions of independent computers and organizations t
 
 That is why the Web became one of the most influential technologies in human history.
 
-
 # what is the underlying principle of the web
+
 The **underlying principle of the Web (World Wide Web)** is:
 
 > **A universal, decentralized information system where resources are identified by unique addresses, transferred using standard protocols, and connected together through hyperlinks.**
@@ -657,7 +659,7 @@ HTML:
 <h1>Hello</h1>
 ```
 
-means:
+Means:
 
 > "This is a heading."
 
@@ -669,7 +671,7 @@ h1 {
 }
 ```
 
-means:
+Means:
 
 > "Display it this way."
 
@@ -681,7 +683,7 @@ button.onclick = function(){
 }
 ```
 
-means:
+Means:
 
 > "Do something when the user interacts."
 
@@ -879,6 +881,7 @@ Together they created a **global information space** where anyone can publish, d
 That is the underlying principle that made the Web grow from a document-sharing system in 1991 into the world's largest information and application platform.
 
 # how to learn web systematically?
+
 To learn the Web systematically, it helps to understand that the Web is not just "HTML and JavaScript". It is a **layered system** built on top of the Internet.
 
 A good learning path is:

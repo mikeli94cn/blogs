@@ -1,4 +1,4 @@
-Yes — but there’s an important distinction: **Visual C++ and Qt are not the same kind of thing**.
+But there’s an important distinction: **Visual C++ and Qt are not the same kind of thing**.
 
 The cleanest way to think about it is:
 
@@ -38,7 +38,7 @@ Windows API
 Windows GUI
 ```
 
-or:
+Or:
 
 ```text
 C++
@@ -178,7 +178,7 @@ C++
  └── many others
 ```
 
-That's a very C++-like ecosystem. 😄
+## That's a very C++-like ecosystem. 😄
 
 ---
 
@@ -238,7 +238,7 @@ And in modern cross-platform C++:
 C++ + Qt
 ```
 
-is probably the concept you're looking for.
+Is probably the concept you're looking for.
 
 In other words:
 

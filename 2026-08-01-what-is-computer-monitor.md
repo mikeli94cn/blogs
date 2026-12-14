@@ -1,5 +1,7 @@
-with chatgpt
+## With chatgpt
+
 # what is computer monitor?
+
 ![Image](https://images.openai.com/static-rsc-4/OFiptJzRcvclXtcKnUrbVCWE5CY5MgoUBFWQezUaNVI2nxGbzIDElGpEvpjuuGjqBiqX2P7FB-d_EkVwsgBCxCkAfJt06C6Ny4PaLBf9MfBQgcIGczYHZ84ym0TBDUzzxWGIs2sPVhrsCI8Lxw1sCqSwbdaGlXkmT-ED8MLnKcPY6wfJX3fuw61-4062_xTH?purpose=fullsize)
 
 ![Image](https://images.openai.com/static-rsc-4/081yLc35PS0MYMCSeI5nj9HsMVHOk3e7uXaN9uq7M3_Wo9fsYGQoTiLOmKvuntdFv7CDGgW-WJzDDCJjxvQ4KnSPD7lZim9xmbjgOVFHHMwI0Y3W9cBXyh-jCCCdG5Kr2r8pBJDKkm5G0oht5JtEp-gtvJfegIP5SRbBJ3Vc_vMJtfmFIhMhLTRxDbTzwiqX?purpose=fullsize)
@@ -40,6 +42,7 @@ A **computer monitor** is an **output device** that displays visual information 
 In simple terms, **a computer monitor is the screen that displays everything your computer is doing**, allowing you to interact with it visually.
 
 # the history of computer monitor
+
 ![Image](https://images.openai.com/static-rsc-4/kB1IJNwsAHHgXJkAe20zq_PwXK5F9NkoHr9nwn1iaar59mPVl4af8f6EAIVy_CcMsJLwyGHzoX3WUns_DU696lN_xg2y86aGT5tIz1L40HdfDc4iyOoLc96WZWz0IEuhd34EP7vpqgdYoz8SLLRDiPV6z0bLQJmnXAg-pLoyP_aKmjUdd0gaael8KEHM7-ps?purpose=fullsize)
 
 ![Image](https://images.openai.com/static-rsc-4/0HsDSlxznQ2XiSu8IR6VvKCzdupHO_L9W1cQFjmK0tUiLdJrHg8mXAmyAn3wwc0Jag6jgjBuI5Hz8aTPKRb6LsXAoDERxj9SmQRH8uqxAqSt7AmJF45OWJkGYI-jP8Zb5xgBpbj7pdFKEMJOE4W23ZxO-higc1vmdz3c2VfpgcF-kxFmO0spWwX4Yr8IYfar?purpose=fullsize)
@@ -166,7 +169,7 @@ Early PCs:
 * Apple II
 * IBM Personal Computer
 
-used CRT displays.
+Used CRT displays.
 
 Major improvements:
 
@@ -218,7 +221,7 @@ Millions of colors
 
 A major milestone was the introduction of:
 
-VGA
+## VGA
 
 VGA standardized:
 
@@ -291,7 +294,7 @@ Monitors changed from:
 +--------+
 ```
 
-to:
+To:
 
 ## Widescreen 16:9
 
@@ -488,7 +491,7 @@ LED LCD
 OLED
 ```
 
-reduced:
+Reduced:
 
 * size
 * weight
@@ -887,7 +890,7 @@ Gaming monitors:
 360 Hz
 ```
 
-show more frames per second, producing smoother motion.
+Show more frames per second, producing smoother motion.
 
 ---
 
@@ -1047,4 +1050,3 @@ Human Eye
 In short:
 
 **The underlying principle of a computer monitor is precise control of millions of tiny light-producing or light-modulating elements (pixels) to transform digital information into visual images.** It is essentially a bridge between **binary computation** and **human perception**.
-

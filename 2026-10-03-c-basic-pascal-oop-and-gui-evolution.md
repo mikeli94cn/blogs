@@ -23,7 +23,7 @@ There is an important difference, though: **C → C++**, **BASIC → Visual Basi
 
 # 1. C
 
-C
+## C
 
 C was created at Bell Labs in the early 1970s, primarily by **Dennis Ritchie**, for the development of Unix.
 
@@ -84,7 +84,7 @@ It became especially important for:
 
 # 2. C++
 
-C++
+## C++
 
 C++ grew out of C.
 
@@ -125,7 +125,7 @@ public:
 };
 ```
 
-C++ eventually became much more than "C with classes."
+## C++ eventually became much more than "C with classes."
 
 Modern C++ includes:
 
@@ -182,7 +182,7 @@ C++ is therefore **not simply a replacement for C**. C remains extremely importa
 
 # 3. BASIC
 
-BASIC
+## BASIC
 
 BASIC has a very different philosophy from C.
 
@@ -232,7 +232,7 @@ So BASIC is not one single language. It is a **family of related dialects**.
 
 # 4. Visual Basic
 
-Visual Basic
+## Visual Basic
 
 Visual Basic was Microsoft's major evolution of BASIC for the **GUI era**.
 
@@ -272,7 +272,7 @@ Instead of saying:
 
 > "Execute these instructions from line 1 to line 100."
 
-you can say:
+You can say:
 
 > "When the user clicks this button, execute this code."
 
@@ -333,7 +333,7 @@ It combined:
 
 **BASIC + GUI + event programming + visual IDE + components**
 
-into one development environment.
+Into one development environment.
 
 That was revolutionary for its time.
 
@@ -341,7 +341,7 @@ That was revolutionary for its time.
 
 # 6. Pascal
 
-Pascal
+## Pascal
 
 Pascal was designed by **Niklaus Wirth** around 1970.
 
@@ -392,7 +392,7 @@ Pascal became particularly influential in **computer science education**.
 
 # 7. Object Pascal
 
-Object Pascal
+## Object Pascal
 
 Object Pascal is the extension of Pascal with **object-oriented programming**.
 

@@ -10,11 +10,9 @@ Let's connect these concepts systematically.
 
 ## 1\. Three meanings of "container"
 
-
-
 **A. System container**
 
-Operating system and deployment
+## Operating system and deployment
 
 A process-isolation environment provided using operating-system mechanisms.
 
@@ -22,11 +20,9 @@ Example: a Docker container running Nginx, PostgreSQL, or a Java application.
 
 ---
 
-
-
 **B. Data container**
 
-Data structures and algorithms
+## Data structures and algorithms
 
 An object or data structure that stores and organizes multiple values or objects.
 
@@ -34,11 +30,9 @@ Example: C++ `std::vector`, Java `ArrayList`, and Java `HashMap`\.
 
 ---
 
-
-
 **C. UI or runtime container**
 
-Application frameworks and execution environments
+## Application frameworks and execution environments
 
 A component that holds other interface components, or an environment that hosts application components.
 
@@ -67,8 +61,6 @@ int main() {
 }
 ```
 
-
-
 Here, `std::vector<int>` is a container holding integers.
 
 It provides operations to insert, access, remove, and iterate over elements.
@@ -94,8 +86,6 @@ public class Main {
 }
 ```
 
-
-
 Java's `ArrayList<Integer>` serves a similar purpose.
 
 | Concept | C++ | Java |
@@ -118,8 +108,6 @@ Consider this command\:
 docker run --rm -it debian:stable-slim bash
 ```
 
-
-
 This starts a Bash process inside an isolated Linux container environment.
 
 The container provides an isolated view of resources such as\:
@@ -140,23 +128,23 @@ This is the most useful way to understand the relationship.
 
 **Physical computer**
 
-CPU · Memory · Storage
+## CPU · Memory · Storage
 
 **Operating system**
 
-Kernel and process management
+## Kernel and process management
 
 **System container**
 
-Isolated application process and environment
+## Isolated application process and environment
 
 **Application process**
 
-Java or C++ program running inside the container
+## Java or C++ program running inside the container
 
 **Programming-language objects**
 
-Lists, maps, vectors, and other data structures
+## Lists, maps, vectors, and other data structures
 
 This is a conceptual hierarchy, not a requirement that every application must use containers.
 
@@ -182,8 +170,6 @@ Tomcat Servlet Container
           +-- Web Application
 ```
 
-
-
 Despite the word *container*, Tomcat is not the same thing as a Docker container.
 
 - Tomcat is a Java web runtime that hosts servlets.
@@ -202,8 +188,6 @@ public class StudentService {
 }
 ```
 
-
-
 Spring can create and manage a `StudentService` bean inside its application context.
 
 Conceptually\:
@@ -216,8 +200,6 @@ Spring IoC Container
           +-- Other Spring Beans
 ```
 
-
-
 This is object management, not operating-system isolation.
 
 A Spring Boot application can therefore run inside a Docker container while using Spring's IoC container internally.
@@ -228,19 +210,19 @@ Imagine deploying your Student Management System.
 
 **Docker container**
 
-Isolates the Java application environment
+## Isolates the Java application environment
 
 **JVM**
 
-Executes Java bytecode
+## Executes Java bytecode
 
 **Spring IoC container**
 
-Manages services, repositories, and other beans
+## Manages services, repositories, and other beans
 
 **Java collections**
 
-Store student records and other application data
+## Store student records and other application data
 
 In a real application, these components interact rather than forming a strict nested hierarchy. For example, the JVM executes the Spring framework, and Spring-managed objects use Java collections as needed.
 

@@ -1,5 +1,7 @@
-with chatgpt
+## With chatgpt
+
 # what is the difference and relationship between network and telecommunication?
+
 The relationship between **computer networks** and **telecommunications (1G, 2G, 3G, 4G, 5G)** is very close, but they are not the same thing.
 
 The simplest distinction:
@@ -452,7 +454,7 @@ Telephone Network
 Voice only
 ```
 
-and:
+And:
 
 ```text
 Computer Network
@@ -460,7 +462,7 @@ Computer Network
 Data only
 ```
 
-were separate.
+Were separate.
 
 Today:
 

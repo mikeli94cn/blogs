@@ -77,7 +77,7 @@ Assembler:
 mixasm
 ```
 
-produces:
+Produces:
 
 ```
 MIX machine instructions
@@ -106,7 +106,7 @@ The assembler changes:
 LOOP
 ```
 
-into an actual memory address:
+Into an actual memory address:
 
 ```
 JMP 1050
@@ -227,7 +227,7 @@ A simple task:
 calculate average of 100 numbers
 ```
 
-requires hundreds of assembly instructions.
+Requires hundreds of assembly instructions.
 
 A compiler allows:
 
@@ -274,7 +274,7 @@ Assembly:
 ADD AX, BX
 ```
 
-becomes:
+Becomes:
 
 ```
 one machine instruction
@@ -301,7 +301,7 @@ C:
 a = b + c;
 ```
 
-may become:
+May become:
 
 ```
 LOAD b
@@ -310,13 +310,13 @@ ADD
 STORE a
 ```
 
-or:
+Or:
 
 ```
 ADD register1, register2
 ```
 
-depending on optimization.
+Depending on optimization.
 
 So:
 
@@ -357,7 +357,7 @@ For example:
 gcc -O2 program.c
 ```
 
-means:
+Means:
 
 ```
 Optimize the generated machine code

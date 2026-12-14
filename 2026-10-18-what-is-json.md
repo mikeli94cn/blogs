@@ -46,7 +46,7 @@ JSON
 JavaScript
 ```
 
-or:
+Or:
 
 ```text
 Python
@@ -56,7 +56,7 @@ JSON
 Java
 ```
 
-or:
+Or:
 
 ```text
 C#
@@ -355,7 +355,7 @@ For example, JSON:
 }
 ```
 
-looks very similar to a JavaScript object:
+Looks very similar to a JavaScript object:
 
 ```javascript
 const student = {
@@ -418,7 +418,7 @@ REST
 JSON
 ```
 
-together.
+Together.
 
 ---
 
@@ -477,7 +477,7 @@ Then JSON:
 }
 ```
 
-can become:
+Can become:
 
 ```java
 Student student
@@ -491,7 +491,7 @@ This process has two important names.
 
 ### Deserialization
 
-JSON → Java object
+## JSON → Java object
 
 ```text
 JSON
@@ -518,7 +518,7 @@ This is called **deserialization**.
 
 ### Serialization
 
-Java object → JSON
+## Java object → JSON
 
 ```text
 Java Object
@@ -640,7 +640,7 @@ Java serialization historically uses things such as:
 ObjectOutputStream
 ```
 
-while JSON is a language-independent text format.
+While JSON is a language-independent text format.
 
 For example:
 
@@ -677,7 +677,7 @@ For example:
 student.json
 ```
 
-containing:
+Containing:
 
 ```json
 {
@@ -706,13 +706,13 @@ Although in Spring Boot applications you'll more commonly encounter:
 application.properties
 ```
 
-or
+## Or
 
 ```text
 application.yml
 ```
 
-for configuration.
+For configuration.
 
 ---
 
@@ -835,7 +835,7 @@ So when you learn:
 
 **JSON → HTTP → REST → RESTful API → Spring Boot → Jackson**
 
-you are learning a very important part of modern Java backend development.
+You are learning a very important part of modern Java backend development.
 
 ---
 

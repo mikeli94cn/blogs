@@ -73,7 +73,7 @@ String name = "Mike";
 int age = 25;
 ```
 
-as you would in Java.
+As you would in Java.
 
 Python determines the types at runtime.
 
@@ -157,7 +157,7 @@ int x = 10;
 String s = "hello";
 ```
 
-and the declared variable type is fixed.
+And the declared variable type is fixed.
 
 Python instead determines the object's type dynamically.
 
@@ -489,7 +489,7 @@ for i in range(10):
     numbers.append(i * 2)
 ```
 
-you can write:
+You can write:
 
 ```python
 numbers = [i * 2 for i in range(10)]
@@ -559,7 +559,7 @@ Python is sometimes described as having:
 
 > **"batteries included"**
 
-because many common tasks can be done without installing third-party libraries.
+Because many common tasks can be done without installing third-party libraries.
 
 ---
 
@@ -587,13 +587,13 @@ This is similar to:
 npm install ...
 ```
 
-in JavaScript or:
+In JavaScript or:
 
 ```bash
 mvn ...
 ```
 
-in Java, although Maven also handles project builds and dependency management more broadly.
+In Java, although Maven also handles project builds and dependency management more broadly.
 
 Modern Python projects commonly use tools such as:
 
@@ -637,7 +637,7 @@ A client can request:
 GET /hello
 ```
 
-and receive JSON:
+And receive JSON:
 
 ```json
 {
@@ -798,7 +798,7 @@ For example:
 print("Hello")
 ```
 
-is not normally compiled directly into native machine code in the same way a C program is.
+Is not normally compiled directly into native machine code in the same way a C program is.
 
 CPython first compiles Python source into **bytecode**, which is then executed by the Python runtime.
 
@@ -894,7 +894,7 @@ experiment
 application
 ```
 
-very quickly.
+Very quickly.
 
 ---
 

@@ -18,7 +18,7 @@ If JavaScript's historical role was:
 
 > **bringing programming into the browser**
 
-then PHP's historical role was:
+Then PHP's historical role was:
 
 > **bringing programming into the Web server.**
 
@@ -192,7 +192,7 @@ echo "Hello";
 ?>
 ```
 
-and produces:
+And produces:
 
 ```html
 Hello
@@ -437,7 +437,7 @@ So there is a significant difference between:
 1990s PHP
 ```
 
-and:
+And:
 
 ```text
 Modern PHP
@@ -477,7 +477,7 @@ This combination became extremely common:
 
 > **Linux + Apache + MySQL + PHP**
 
-which became known as the **LAMP stack**.
+Which became known as the **LAMP stack**.
 
 ---
 
@@ -972,7 +972,7 @@ Java
  └── Spring / Spring Boot
 ```
 
-So PHP was not merely "another scripting language."
+## So PHP was not merely "another scripting language."
 
 It was one of the languages that helped establish the **dynamic Web application model**.
 
@@ -990,7 +990,7 @@ You could write:
 <?php echo "Hello"; ?>
 ```
 
-and put it into a Web page.
+And put it into a Web page.
 
 ### 2. Cheap hosting
 

@@ -113,7 +113,7 @@ You might hear:
 
 > "CUDA programming language"
 
-but technically CUDA is better understood as an **ecosystem/platform and programming model**.
+But technically CUDA is better understood as an **ecosystem/platform and programming model**.
 
 It includes things such as:
 
@@ -247,7 +247,7 @@ The special keyword:
 __global__
 ```
 
-means that this function is a CUDA kernel.
+Means that this function is a CUDA kernel.
 
 The CPU can launch it:
 
@@ -261,7 +261,7 @@ The syntax:
 <<<grid, block>>>
 ```
 
-specifies the execution configuration.
+Specifies the execution configuration.
 
 ---
 

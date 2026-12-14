@@ -324,7 +324,7 @@ MySQL commonly represents boolean values using:
 BOOLEAN
 ```
 
-which is essentially an alias for a numeric type.
+Which is essentially an alias for a numeric type.
 
 ---
 
@@ -423,7 +423,7 @@ Again, be careful:
 DELETE FROM students;
 ```
 
-deletes all rows from the table.
+Deletes all rows from the table.
 
 ---
 
@@ -496,7 +496,7 @@ You cannot have:
 1 Bob
 ```
 
-because two rows cannot have the same primary-key value.
+Because two rows cannot have the same primary-key value.
 
 ---
 
@@ -638,7 +638,7 @@ id   name
 2    Bob
 ```
 
-and:
+And:
 
 ```text
 enrollments
@@ -693,7 +693,7 @@ FROM users
 WHERE email = 'alice@example.com';
 ```
 
-you might create an index:
+You might create an index:
 
 ```sql
 CREATE INDEX idx_users_email
@@ -1081,7 +1081,7 @@ Replace:
 List<Student>
 ```
 
-with:
+With:
 
 ```text
 Java

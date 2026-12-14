@@ -1,4 +1,4 @@
-  Here is a bash script that loops through every directory inside ~/code, checks if it's a Git repository, and runs git pull:
+Here is a bash script that loops through every directory inside ~/code, checks if it's a Git repository, and runs git pull:
 ```bash
     #!/usr/bin/env bash
 
@@ -26,24 +26,24 @@
     echo "========================================"
     echo "Done!"
 ```
-  ### Key Details
+### Key Details
 
-  • git -C "$dir" pull: Runs git pull inside "$dir" without needing to cd back and forth (which avoids directory change
-  issues if a folder fails).
-  • if [ -d "$dir/.git" ]: Safely skips folders in ~/code that aren't Git repositories.
+```
+  * git -C "$dir" pull: Runs git pull inside "$dir" without needing to cd back and forth (which avoids directory change
+  Issues if a folder fails).
+  * if [ -d "$dir/.git"]: Safely skips folders in ~/code that aren't Git repositories.
   ──────
   ### How to use it
+```
 
-  1. Save it to a file (for example, ~/code/pull_all.sh).
-  2. Make it executable:
-    chmod +x ~/code/pull_all.sh
+1. Save it to a file (for example, ~/code/pull_all.sh).
+2. Make it executable:
+    Chmod +x ~/code/pull_all.sh
 
-  3. Run it:
+3. Run it:
     ~/code/pull_all.sh
 
-
-  Would you like me to save this script to your workspace (e.g., ~/code/pull_all.sh) and make it executable for you, or do
-  you also need it to search nested subdirectories (maxdepth > 1)?
+  You also need it to search nested subdirectories (maxdepth > 1)?
 
 ---
 

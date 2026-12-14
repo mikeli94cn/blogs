@@ -71,7 +71,9 @@ assembly language
 Suppose a scientist wanted to calculate:
 
 $$
-y = ax + b
+
+## Y = ax + b
+
 $$
 
 In assembly, this could require many low-level instructions.
@@ -151,7 +153,9 @@ The original purpose of Fortran can be understood from its name:
 Consider a mathematical expression:
 
 $$
+
 x = \frac{-b + \sqrt{b^2 - 4ac}}{2a}
+
 $$
 
 In Fortran:
@@ -235,7 +239,7 @@ The interesting one is:
 a ** b
 ```
 
-which means exponentiation.
+Which means exponentiation.
 
 For example:
 
@@ -243,7 +247,7 @@ For example:
 x = 2 ** 10
 ```
 
-gives:
+Gives:
 
 ```text
 1024
@@ -427,12 +431,15 @@ This is where Fortran becomes particularly interesting.
 Suppose you have a huge matrix:
 
 $$
-A =
+
+## A =
+
 \begin{bmatrix}
 a_{11} & a_{12} & \cdots \\
 a_{21} & a_{22} & \cdots \\
 \vdots & \vdots & \ddots
 \end{bmatrix}
+
 $$
 
 Fortran has powerful built-in support for multidimensional arrays.
@@ -454,10 +461,12 @@ A = A * 2.0
 This is conceptually:
 
 $$
+
 A_{ij} = 2A_{ij}
+
 $$
 
-for every element.
+For every element.
 
 This style is extremely convenient for numerical algorithms.
 
@@ -601,7 +610,7 @@ data
 procedures
 ```
 
-rather than:
+Rather than:
 
 ```text
 registers

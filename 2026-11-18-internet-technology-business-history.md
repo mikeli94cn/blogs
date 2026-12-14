@@ -8,12 +8,12 @@ During this period, computers evolved from relatively isolated machines into glo
 
 Several companies played particularly important roles:
 
-- **[Microsoft](https://www.microsoft.com?utm_source=chatgpt.com)** — Dominated the personal computer software industry and fought to control the Internet through browsers and online services.
-- **[Yahoo](https://www.yahoo.com?utm_source=chatgpt.com)** — One of the earliest Internet giants, pioneering web directories, portals, and online advertising.
-- **[Google](https://www.google.com?utm_source=chatgpt.com)** — Revolutionized Internet search and developed one of history's most successful advertising businesses.
-- **[Amazon](https://www.amazon.com?utm_source=chatgpt.com)** — Started as an online bookstore and transformed into an e-commerce and cloud computing giant.
-- **[Meta (originally Facebook)](https://about.meta.com?utm_source=chatgpt.com)** — Helped move the Internet from information discovery toward social networking.
-- **[Apple](https://www.apple.com?utm_source=chatgpt.com)** — Transformed Internet access through smartphones and the mobile application ecosystem.
+- **[Microsoft](https://www.microsoft.com)** — Dominated the personal computer software industry and fought to control the Internet through browsers and online services.
+- **[Yahoo](https://www.yahoo.com)** — One of the earliest Internet giants, pioneering web directories, portals, and online advertising.
+- **[Google](https://www.google.com)** — Revolutionized Internet search and developed one of history's most successful advertising businesses.
+- **[Amazon](https://www.amazon.com)** — Started as an online bookstore and transformed into an e-commerce and cloud computing giant.
+- **[Meta (originally Facebook)](https://about.meta.com)** — Helped move the Internet from information discovery toward social networking.
+- **[Apple](https://www.apple.com)** — Transformed Internet access through smartphones and the mobile application ecosystem.
 
 These companies illustrate a fascinating pattern:
 
@@ -69,8 +69,6 @@ He introduced three foundational technologies:
 These technologies made the Internet much easier for ordinary people to use.
 
 ### The Browser Revolution
-
-
 
 In 1993, the Mosaic browser helped popularize graphical web browsing.
 
@@ -192,8 +190,6 @@ Two developments transformed the Internet again.
 
 ### The Smartphone Revolution
 
-
-
 In 2007, Apple introduced the iPhone.
 
 In 2008, the first commercial Android smartphone appeared.
@@ -222,15 +218,16 @@ It also created enormous opportunities for Java, distributed systems, databases,
 
 # 3. Yahoo: The First Great Internet Portal
 
-
-
 Yahoo is one of the most interesting companies in Internet history because its story demonstrates how a market leader can lose its position during a technological transition.
 
 ## 3.1 How Yahoo Originated
 
-**Founded:** 1994  
-**Founders:** Jerry Yang and David Filo  
-**University:** Stanford University  
+**Founded:** 1994
+
+**Founders:** Jerry Yang and David Filo
+
+**University:** Stanford University
+
 **Original product:** A directory of websites
 
 In 1994, Jerry Yang and David Filo were graduate students at Stanford.
@@ -432,7 +429,7 @@ Yahoo did not disappear.
 
 Its original publicly traded corporate structure was dismantled, but the Yahoo brand and many services survived.
 
-In 2021, Apollo-managed funds acquired Yahoo in a transaction valuing the business at approximately $5 billion. [Yahoo Inc.](https://www.yahooinc.com/press/apollo-funds-complete-acquisition-of-yahoo?utm_source=chatgpt.com)
+In 2021, Apollo-managed funds acquired Yahoo in a transaction valuing the business at approximately $5 billion. [Yahoo Inc.](https://www.yahooinc.com/press/apollo-funds-complete-acquisition-of-yahoo)
 
 ### The Lesson from Yahoo
 
@@ -448,8 +445,6 @@ Yahoo's decline illustrates the danger of allowing an initially successful busin
 
 # 4. Google: The Company That Defeated Yahoo
 
-
-
 Google's history is almost the opposite of Yahoo's.
 
 Yahoo began with a directory and expanded into many services.
@@ -458,9 +453,12 @@ Google began with a sophisticated search technology and built an enormous busine
 
 ## 4.1 How Google Originated
 
-**Founded:** 1998  
-**Founders:** Larry Page and Sergey Brin  
-**University:** Stanford University  
+**Founded:** 1998
+
+**Founders:** Larry Page and Sergey Brin
+
+**University:** Stanford University
+
 **Original product:** Web search engine
 
 Larry Page and Sergey Brin met at Stanford University in 1995.
@@ -508,7 +506,9 @@ This creates a recursive ranking system.
 In simplified mathematical form:
 
 \[
+
 PR(A)=\frac{1-d}{N}+d\sum_{i=1}^{k}\frac{PR(T_i)}{L(T_i)}
+
 \]
 
 Where:
@@ -523,7 +523,7 @@ PageRank was not the only reason Google succeeded, and modern Google Search uses
 
 But it was a major early innovation.
 
-Google's own company history confirms that its founders originally developed a search engine called Backrub that used links to estimate page importance. [About Google](https://about.google/company-info/our-story/?utm_source=chatgpt.com)
+Google's own company history confirms that its founders originally developed a search engine called Backrub that used links to estimate page importance. [About Google](https://about.google/company-info/our-story/)
 
 ## 4.3 Why Google Became Successful
 
@@ -575,7 +575,7 @@ An advertisement for laptops reaches someone actively searching for a laptop.
 
 This made advertising more measurable and potentially more valuable.
 
-Google's combination of search quality and advertising became the foundation of its commercial success. [GovInfo](https://www.govinfo.gov/content/pkg/CPRT-117HPRT47832/pdf/CPRT-117HPRT47832.pdf?utm_source=chatgpt.com)
+Google's combination of search quality and advertising became the foundation of its commercial success. [GovInfo](https://www.govinfo.gov/content/pkg/CPRT-117HPRT47832/pdf/CPRT-117HPRT47832.pdf)
 
 ### Advantage 3: Massive computing infrastructure
 
@@ -670,7 +670,7 @@ Google's continued success depends on responding to several changes:
 - Changes in how people access online information.
 - The economic costs of large-scale AI infrastructure.
 
-Google's parent company, Alphabet, was established in 2015. Sundar Pichai became Google's CEO that year and Alphabet's CEO in 2019. [Alphabet Investor Relations](https://abc.xyz/investor/news/news-details/2019/Alphabet-management-change-12-03-2019/default.aspx?utm_source=chatgpt.com)
+Google's parent company, Alphabet, was established in 2015. Sundar Pichai became Google's CEO that year and Alphabet's CEO in 2019. [Alphabet Investor Relations](https://abc.xyz/investor/news/news-details/2019/Alphabet-management-change-12-03-2019/default.aspx)
 
 ### The Lesson from Google
 
@@ -685,8 +685,6 @@ Google developed a stronger system for satisfying users' information needs and g
 ---
 
 # 5. Microsoft: From Desktop Monopoly to Internet Competition
-
-
 
 Microsoft has one of the most remarkable histories in the technology industry.
 
@@ -705,8 +703,10 @@ Microsoft has experienced both major successes and major failures.
 
 ## 5.1 How Microsoft Originated
 
-**Founded:** 1975  
-**Founders:** Bill Gates and Paul Allen  
+**Founded:** 1975
+
+**Founders:** Bill Gates and Paul Allen
+
 **Original business:** Software for personal computers
 
 Microsoft began by developing BASIC software for the Altair 8800 microcomputer.
@@ -875,7 +875,7 @@ The U.S. Department of Justice brought an antitrust case against Microsoft in 19
 
 The case concerned Microsoft's use of its operating-system monopoly to restrict competition in the browser market.
 
-The court found that Microsoft had engaged in anticompetitive conduct. [Justice.gov](https://www.justice.gov/atr/us-v-microsoft-courts-findings-fact?trk=article-ssr-frontend-pulse_little-text-block\&utm_source=chatgpt.com)
+The court found that Microsoft had engaged in anticompetitive conduct. [Justice.gov](https://www.justice.gov/atr/us-v-microsoft-courts-findings-fact?trk=article-ssr-frontend-pulse_little-text-block\)
 
 ## 6.3 Why Netscape Lost
 
@@ -912,7 +912,7 @@ It eventually overtook Internet Explorer.
 
 Microsoft later introduced Edge and retired Internet Explorer.
 
-Support for Internet Explorer 11 on certain Windows versions ended in June 2022. [Microsoft](https://www.microsoft.com/en-us/edge/learning-center/how-internet-explorer-once-took-over-the-web?msockid=03a01f803cf169f41d3309f63ddf68cd\&utm_source=chatgpt.com)
+Support for Internet Explorer 11 on certain Windows versions ended in June 2022. [Microsoft](https://www.microsoft.com/en-us/edge/learning-center/how-internet-explorer-once-took-over-the-web?msockid=03a01f803cf169f41d3309f63ddf68cd\)
 
 ### The Lesson from the Browser Wars
 
@@ -1019,7 +1019,7 @@ Examples include:
 | Locally hosted databases | Azure database services |
 | On-premises development infrastructure | Cloud development services |
 
-Microsoft launched Windows Azure commercially in 2010, and Office 365 followed in 2011. [Source](https://news.microsoft.com/about/?utm_source=chatgpt.com)
+Microsoft launched Windows Azure commercially in 2010, and Office 365 followed in 2011. [Source](https://news.microsoft.com/about/)
 
 ## 8.2 Why Azure Became Important
 
@@ -1082,14 +1082,14 @@ Unlike Yahoo, Microsoft found a powerful new growth engine.
 
 # 9. Amazon: From Online Bookstore to Cloud Computing Giant
 
-
-
 Amazon provides another fascinating example of a company that successfully transformed itself.
 
 ## 9.1 How Amazon Originated
 
-**Founded:** 1994  
-**Founder:** Jeff Bezos  
+**Founded:** 1994
+
+**Founder:** Jeff Bezos
+
 **Original business:** Online bookstore
 
 Jeff Bezos recognized that the Internet could fundamentally change retail.
@@ -1174,8 +1174,6 @@ However, these failures did not threaten the company's core businesses.
 
 # 10. Facebook: The Rise of the Social Internet
 
-
-
 Facebook represented a different stage in Internet evolution.
 
 Google helped people find information.
@@ -1184,8 +1182,10 @@ Facebook helped people connect with one another.
 
 ## 10.1 How Facebook Originated
 
-**Founded:** 2004  
-**Founder:** Mark Zuckerberg, together with several Harvard collaborators  
+**Founded:** 2004
+
+**Founder:** Mark Zuckerberg, together with several Harvard collaborators
+
 **Original product:** University social network
 
 Facebook initially served Harvard students.
@@ -1377,8 +1377,6 @@ Several other companies deserve attention because they helped shape the Internet
 Two additional stories are particularly instructive.
 
 ## 12.1 AOL: The Internet Giant That Lost Its Position
-
-
 
 AOL was one of the most important companies during the early consumer Internet era.
 

@@ -8,7 +8,7 @@ The idea:
 2. Recursively sort each half.
 3. Merge the two sorted halves.
 
-genui{"learning_viz":{"type_id":"MERGE_SORT"}}
+## genui{"learning_viz":{"type_id":"MERGE_SORT"}}
 
 Example:
 
@@ -169,7 +169,7 @@ This function:
 mergeSort(array, temp, left, right);
 ```
 
-keeps splitting:
+Keeps splitting:
 
 ```
 [8,3,5,1,9,2,7]
@@ -192,7 +192,7 @@ if (left >= right)
     return;
 ```
 
-means:
+Means:
 
 ```
 one element = already sorted
@@ -208,7 +208,7 @@ The important function:
 merge()
 ```
 
-combines two sorted arrays.
+Combines two sorted arrays.
 
 Example:
 
@@ -295,7 +295,7 @@ So:
 O(n)
 ```
 
-extra memory.
+Extra memory.
 
 ---
 
@@ -626,7 +626,7 @@ Same as recursive merge sort:
 
 Advantages:
 
-1. **No recursion stack**
+### 1. **No recursion stack**
 
 For very large arrays:
 
@@ -638,7 +638,7 @@ Iterative:
 normal loops → no stack growth
 ```
 
-2. **Good for low-level programming**
+### 2. **Good for low-level programming**
 
 The iterative version is closer to assembly/MIXAL thinking:
 
@@ -650,7 +650,7 @@ loop
   repeat
 ```
 
-3. **Useful in embedded systems**
+### 3. **Useful in embedded systems**
 
 Since you were exploring MIXAL and computer history, this style is closer to how algorithms were implemented on early computers with limited stack support.
 

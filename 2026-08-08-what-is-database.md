@@ -1,5 +1,7 @@
-with chatgpt
+## With chatgpt
+
 # what is database?
+
 A **database** is an organized collection of data that is stored electronically so it can be easily accessed, managed, updated, and retrieved.
 
 For example:
@@ -28,6 +30,7 @@ This table is an example of data stored in a database.
 A **Database Management System (DBMS)**, such as MySQL, Oracle, SQL Server, or PostgreSQL, is software used to create, manage, and maintain databases.
 
 # what is the history of database? why database grew to today's shape
+
 ![Image](https://images.openai.com/static-rsc-4/pemRUTawpnNQROxgViXdLcLIBuftsOd98OitPeUYiLJUEC64F-dwXn1GYHqCXTuXftOK5ExvijnqoJFRgb4noobIAVj6DI4LleHLLjBFDbJJcIvq1mKigZrqT6OQ6Vd6VNIl0q3UAaeMfFdZE34TYlTWqc86Ue0VJAGT8CBB_ZmuiBf_hzpKazI6h9VEvNFM?purpose=fullsize)
 
 ![Image](https://images.openai.com/static-rsc-4/uNGX_3cm8ehe5dsGzPp0t1Kn7cwnhR_gBynqC7PKBwfmvf4QVIQi-lA42Pbv5XM0o-TDNRZJmp5PUi0eZZgTGScr-BKBif6pC33lM6UhOIvthBwgOKtHtSDIEw_5Au6oM7plO5q-fN5VldAHwzzBxvnysUL0zHaZ4EAyts6CSH9JRPuh1lUeFv2m88ICuF79?purpose=fullsize)
@@ -651,9 +654,8 @@ The fundamental goal never changed:
 
 So the history of databases is really the history of **abstraction**: moving from "programs directly managing files" to "applications declaring what information they need while the database system handles the complexity underneath."
 
-
-
 # what is the underlying principle of database?
+
 The **underlying principle of a database** is:
 
 > **A database is a system that organizes, stores, and manages information by separating the logical structure of data from the physical storage, while providing efficient, reliable, and secure access to that data.**
@@ -673,7 +675,7 @@ Alice, 1001, Computer Science, 90
 Bob, 1002, Mathematics, 85
 ```
 
-is difficult to manage.
+Is difficult to manage.
 
 A database organizes it into meaningful structures:
 
@@ -711,7 +713,7 @@ Users think about:
 Find all students whose score > 90
 ```
 
-but the computer handles:
+But the computer handles:
 
 ```
 - Which disk blocks contain the data?
@@ -1099,7 +1101,7 @@ Compare values
 Return result
 ```
 
-you describe **what you want**, not **how to get it**.
+You describe **what you want**, not **how to get it**.
 
 This is called **declarative programming**.
 
@@ -1141,6 +1143,7 @@ A database combines:
 In computer science, a database is essentially the combination of **data structures + algorithms + operating system concepts + distributed systems + mathematical models** designed to manage information reliably at scale.
 
 # what did database bring to programming?
+
 Database brought a fundamental change to programming: **it separated data management from application logic**.
 
 Before databases, programs were responsible for both:
@@ -1266,8 +1269,6 @@ WHERE age > 20;
 
 You say:
 
-> What result do you want?
-
 The database decides:
 
 > How to get it.
@@ -1363,7 +1364,7 @@ Database provides:
 * concurrency control
 * replication
 
-allowing:
+Allowing:
 
 ```
 Millions of users
@@ -1473,7 +1474,7 @@ Add money to B
 COMMIT
 ```
 
-or:
+Or:
 
 ```
 ROLLBACK
@@ -1685,7 +1686,7 @@ Database was one of the technologies that allowed programming to move from:
 
 > "Tell the computer exactly how to manipulate data"
 
-to:
+To:
 
 > "Describe information and let powerful systems manage complexity."
 
@@ -1706,6 +1707,7 @@ This change was as important to programming as:
 Database is one of the fundamental abstractions that made modern software possible.
 
 # How to learn database systematically?
+
 To learn databases systematically, it is best to study them in layers, from **data concepts → database theory → practical systems → distributed databases → modern AI databases**.
 
 A database is not just SQL. It combines:

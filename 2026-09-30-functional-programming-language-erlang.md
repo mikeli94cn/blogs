@@ -130,7 +130,7 @@ Calling:
 square(5).
 ```
 
-produces:
+Produces:
 
 ```text
 25
@@ -174,7 +174,7 @@ Then:
 X = 20.
 ```
 
-will fail.
+Will fail.
 
 Why?
 
@@ -186,7 +186,7 @@ Once:
 X = 10.
 ```
 
-has matched `X` with `10`, you cannot make `X` refer to another value.
+Has matched `X` with `10`, you cannot make `X` refer to another value.
 
 This is different from traditional imperative variables.
 
@@ -222,7 +222,7 @@ bind once
 value
 ```
 
-rather than:
+Rather than:
 
 ```text
 variable
@@ -258,7 +258,7 @@ But:
 {ok, Value} = {error, failed}.
 ```
 
-doesn't match.
+Doesn't match.
 
 Pattern matching is used everywhere in Erlang:
 
@@ -680,7 +680,7 @@ Application
 GenStateMachine
 ```
 
-and standardized behaviors for building concurrent systems.
+And standardized behaviors for building concurrent systems.
 
 The relationship is roughly:
 
@@ -764,7 +764,7 @@ hot upgrades
 distributed execution
 ```
 
-was designed to help achieve this kind of reliability.
+Was designed to help achieve this kind of reliability.
 
 ---
 
@@ -829,7 +829,7 @@ message
 process
 ```
 
-even when processes are running on different machines.
+Even when processes are running on different machines.
 
 That's a powerful abstraction.
 
@@ -885,7 +885,7 @@ bytecode
 JVM
 ```
 
-and:
+And:
 
 ```text
 Erlang
@@ -1073,7 +1073,7 @@ def square(x) do
 end
 ```
 
-while still using the Erlang ecosystem and BEAM runtime.
+While still using the Erlang ecosystem and BEAM runtime.
 
 Elixir became popular for:
 

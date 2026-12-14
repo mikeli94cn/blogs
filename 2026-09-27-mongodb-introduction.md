@@ -186,7 +186,7 @@ You can think of `_id` as playing a role similar to:
 PRIMARY KEY
 ```
 
-in MySQL.
+In MySQL.
 
 ---
 
@@ -279,7 +279,7 @@ students
 addresses
 ```
 
-and connect them with foreign keys.
+And connect them with foreign keys.
 
 MongoDB allows you to represent the data naturally as a nested document.
 
@@ -333,7 +333,7 @@ Suppose you have:
 }
 ```
 
-and:
+And:
 
 ```json
 {

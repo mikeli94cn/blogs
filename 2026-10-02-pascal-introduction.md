@@ -143,7 +143,7 @@ For example:
 age := 20;
 ```
 
-rather than:
+Rather than:
 
 ```text
 age = 20
@@ -245,7 +245,7 @@ begin
 end;
 ```
 
-to group statements.
+To group statements.
 
 For example:
 
@@ -460,7 +460,7 @@ For example:
 array[1..100] of integer
 ```
 
-or:
+Or:
 
 ```pascal
 array[0..99] of integer
@@ -810,7 +810,7 @@ run
 debug
 ```
 
-quickly on personal computers.
+Quickly on personal computers.
 
 This made Pascal extremely popular among students and hobbyist programmers.
 

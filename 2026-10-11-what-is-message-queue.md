@@ -290,7 +290,7 @@ Then it publishes:
 }
 ```
 
-to a queue.
+To a queue.
 
 Several services can process the event:
 
@@ -474,7 +474,7 @@ The consumer receives:
 Message #123
 ```
 
-and processes it.
+And processes it.
 
 After successful processing:
 
@@ -495,7 +495,7 @@ Consumer
 crash
 ```
 
-the message may be delivered again.
+The message may be delivered again.
 
 This gives us mechanisms for **reliability and retry**.
 
