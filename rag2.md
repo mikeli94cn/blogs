@@ -767,4 +767,38 @@ Defer GraphRAG, autonomous agents, Kubernetes, distributed vector databases and 
 
 Considering your existing Java enterprise application projects and your multi-agent AI coding team, I think this would be a particularly valuable project for you.
 
-It would allow you to combine several tech
+It would allow you to combine several technical domains:
+
+|Domain|Knowledge gained|
+|---|---|
+|Enterprise software engineering|Spring Boot, modular architecture|
+|Artificial intelligence|LLM inference and embeddings|
+|Information retrieval|Vector search, BM25, reranking|
+|Data engineering|Document ingestion and processing|
+|Database engineering|Relational and vector databases|
+|Cybersecurity|Authorization, AI security, data protection|
+|Distributed systems|Asynchronous tasks and service communication|
+|DevOps|GPU servers, Docker, monitoring|
+|AI engineering|Prompt management and RAG evaluation|
+
+I would also recommend treating the enterprise RAG platform as an independent shared infrastructure platform that can eventually support your other business applications.
+
+```
+Enterprise RAG / AI Platform
+                     │
+       ┌─────────────┼─────────────┐
+       │             │             │
+ Construction     Financial     Customer
+ Contract         Accounting    Support
+ Management       System        System
+       │             │             │
+       └─────────────┼─────────────┘
+                     │
+            Marine Construction
+             Management System
+```
+Instead of implementing separate AI infrastructure inside every business system, each application could consume the shared enterprise AI platform through authenticated APIs.
+
+This is a scalable architectural direction for your portfolio of enterprise applications.
+
+The guiding principle is: build a secure, reliable enterprise knowledge retrieval system first, and then progressively transform it into an enterprise AI platform.
