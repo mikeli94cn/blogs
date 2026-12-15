@@ -517,3 +517,26 @@ If you're looking into Tenstorrent further, let me know:
 • Whether you're interested in local/developer hardware (like PCIe cards or QuietBox) vs. data center systems
 • What workloads you're aiming for (running open LLMs, custom kernels, or comparing against NVIDIA/AMD)
 I can share more specific details on how it stacks up for that use case.
+
+---
+
+Vortex is a full-stack, open-source GPU and general-purpose GPU (GPGPU) platform built by extending the open RISC-V instruction set for parallel compute, AI, and 3D graphics. [1] (https://vortex.cc.gatech.edu/), [2] (https://www.jonpeddie.com/news/vortex-expands-open-risc-v-graphics/)
+Originating in computer architecture research at Georgia Tech, Vortex pairs a customizable, synthesizable GPU microarchitecture with an open-source software stack—including compilers, drivers, runtimes, simulators, and FPGA/ASIC flows. [1] (https://github.com/vortexgpgpu/vortex), [2] (https://vortex.cc.gatech.edu/)
+
+How Vortex Works
+
+• Minimal RISC-V SIMT extensions. Rather than inventing an entirely closed GPU instruction set from scratch, Vortex adds a small set of custom instructions on top of standard RISC-V (RV32/RV64) to support Single-Instruction, Multiple-Threads (SIMT) execution—handling warp/wavefront spawning, active thread masks, branch divergence/reconvergence, and barrier synchronization. [1] (https://dl.acm.org/doi/10.1145/3466752.3480128), [2] (https://github.com/vortexgpgpu/vortex), [3] (https://www.cs.umd.edu/~bahar/papers/carrv2019_paper_10.pdf)
+• Configurable GPU microarchitecture. Designs can scale across cores, warps, threads, caches, and execution units, with support for tensor-style matrix operations (including warp-group matrix multiply and structured sparsity), hardware scheduling, and a 3D graphics pipeline (rasterization, texture units, and ray-tracing support). [1] (https://www.jonpeddie.com/news/vortex-expands-open-risc-v-graphics/), [2] (https://github.com/vortexgpgpu/vortex), [3] (https://vortex.cc.gatech.edu/)
+• Simulation to FPGA and silicon. Developers can test kernels in Vortex's C++ simulator (SimX) or RTL simulators before synthesizing onto Altera/Intel or AMD/Xilinx FPGAs—or using ASIC synthesis flows toward custom silicon. [1] (https://github.com/vortexgpgpu/vortex), [2] (https://vortex.cc.gatech.edu/)
+
+Software Stack & API Support
+
+• VOLT compiler & OpenCL. Vortex uses VOLT (Vortex-Optimized Lightweight Toolchain), built on LLVM and PoCL, to compile OpenCL and parallel compute workloads. [1] (https://github.com/vortexgpgpu/vortex), [2] (https://vortex.cc.gatech.edu/)
+• Vulkan and HIP support. Newer releases (such as Vortex 3.0) expand beyond OpenCL-focused compute with a Mesa/Lavapipe-based Vulkan backend (vortexpipe) and HIP compatibility (via layers like chipStar) alongside 3D graphics capabilities. You can explore the architecture and repositories on the Vortex GPU Project Page or the vortexgpgpu/vortex GitHub Repository. [1] (https://www.phoronix.com/news/Vortex-3.0-RISC-V-GPGPU), [2] (https://github.com/vortexgpgpu/vortex), [3] (https://vortex.cc.gatech.edu/), [4] (https://www.jonpeddie.com/news/vortex-expands-open-risc-v-graphics/)
+
+Where Vortex Fits in the Landscape
+
+Unlike commercial platforms such as CUDA (NVIDIA GPUs) or ROCm (AMD GPUs), or cross-vendor software standards like OpenCL, SYCL, and Vulkan, Vortex is primarily an open-hardware and open-software research and prototyping platform. Like Tenstorrent, it leans into open standards and RISC-V—though Vortex focuses on academic/open-source GPU architecture research, custom ISA/microarchitecture experimentation, and FPGA/ASIC prototyping rather than off-the-shelf commercial AI systems. [1] (https://vortex.cc.gatech.edu/), [2] (https://www.jonpeddie.com/news/vortex-expands-open-risc-v-graphics/)
+If you want to dig deeper into Vortex, let me know:
+Whether you're interested in how its RISC-V SIMT extensions work under the hoodHow to run a quick test kernel using its simulator (SimX) or FPGA flowHow Vortex compares to other open-hardware approaches like RISC-V vector extensions or Tenstorrent
+
