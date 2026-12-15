@@ -540,3 +540,25 @@ Unlike commercial platforms such as CUDA (NVIDIA GPUs) or ROCm (AMD GPUs), or cr
 If you want to dig deeper into Vortex, let me know:
 Whether you're interested in how its RISC-V SIMT extensions work under the hoodHow to run a quick test kernel using its simulator (SimX) or FPGA flowHow Vortex compares to other open-hardware approaches like RISC-V vector extensions or Tenstorrent
 
+---
+
+
+
+AMD ROCm (Radeon Open Compute) is AMD’s open-source software platform for GPU-accelerated computing, serving as AMD’s direct answer to NVIDIA’s CUDA. It bundles the drivers, compilers, runtimes, profilers, and math libraries needed to run AI, machine learning, and high-performance computing (HPC) workloads on supported AMD hardware. [1] (https://github.com/ROCm/legacy-rocm-build), [2] (https://learn.microsoft.com/ka-ge/azure/virtual-machines/accelerator-technologies/rocm-overview)
+
+Core Architecture & Components
+
+• HIP (Heterogeneous-compute Interface for Portability). ROCm’s primary C++ runtime API and kernel programming language. Its syntax mirrors CUDA closely, and code written in HIP can compile natively for both AMD and NVIDIA GPUs. [1] (https://www.youtube.com/watch?v=oq-StJbODY8), [2] (https://github.com/ROCm/legacy-rocm-build)
+• HIPIFY. A translation tool that automatically converts existing CUDA C++ source code into portable HIP code, reducing the manual effort needed to migrate projects from NVIDIA to AMD. [1] (https://www.amd.com/en/products/software/rocm.html), [2] (https://www.youtube.com/shorts/-MnHCTShMMY)
+• Domain libraries & AI frameworks. ROCm provides low-level math, deep learning, and multi-GPU communication libraries (such as rocBLAS, MIOpen, and RCCL). On top of those, it integrates directly with major frameworks like PyTorch, TensorFlow, JAX, vLLM, and SGLang. [1] (https://cgmb-rocm-docs.readthedocs.io/en/latest/index.html), [2] (https://www.amd.com/en/products/software/rocm.html), [3] (https://www.nhr.kit.edu/userdocs/ftp/amd-rocm/)
+• Modular delivery & AI tooling. Modern releases—through the ROCm 10 generation (such as ROCm 10.2)—use a modular build system called TheRock alongside ROCm.AI, which adds the ROCm CLI for setup/diagnostics and Hyperloom for automated, AI-assisted kernel and inference tuning. You can explore compatibility tables and setup guides in the AMD ROCm Documentation or browse the main AMD ROCm Software Portal. [1] (https://rocm.docs.amd.com/en/latest/about/what-is-rocm.html), [2] (https://www.amd.com/en/products/software/rocm.html), [3] (https://www.hpcwire.com/off-the-wire/amd-releases-rocm-10-and-makes-rocm-ai-generally-available/)
+
+Supported Hardware & Platforms
+
+• Hardware. Built primarily for AMD Instinct data center accelerators (such as the MI300 and MI350 series), while also supporting select AMD Radeon discrete GPUs (RDNA 3 and RDNA 4 architectures) and Ryzen AI processors/APUs. [1] (https://www.amd.com/en/products/software/rocm/whats-new.html), [2] (https://www.amd.com/en/products/software/rocm.html), [3] (https://github.com/ROCm/legacy-rocm-build)
+• Operating systems. Linux is the primary, full-featured target (supporting Ubuntu, RHEL, SLES, and Debian), while Windows is supported through a narrower HIP SDK subset for workstation and consumer GPU workloads. [1] (https://learn.microsoft.com/ka-ge/azure/virtual-machines/accelerator-technologies/rocm-overview), [2] (https://github.com/ROCm/legacy-rocm-build), [3] (https://rocm-team.pages.debian.net/rocm-doc/)
+Since you've already asked about CUDA, oneAPI, OpenCL, SYCL, and Vulkan, would you like to:
+• Compare ROCm vs. Vulkan or SYCL specifically on consumer AMD Radeon GPUs
+• Walk through how to check compatibility and install ROCm for a specific AMD GPU and OS
+• See how HIP code compares line-by-line to a CUDA kernel
+Copying...
