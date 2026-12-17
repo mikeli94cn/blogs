@@ -326,7 +326,7 @@ AI Provider Layer
 | Security policies | Control which information may be transmitted |
 | Health monitoring | Monitor LLM service availability |
 
-For Java, [Spring AI](https://docs.spring.io/spring-ai/reference/?utm_source=chatgpt.com) and [LangChain4j](https://docs.langchain4j.dev/?utm_source=chatgpt.com) are both suitable frameworks to investigate.
+For Java, [Spring AI](https://docs.spring.io/spring-ai/reference/) and [LangChain4j](https://docs.langchain4j.dev/) are both suitable frameworks to investigate.
 
 You can also use Spring WebClient directly if the company provides a proprietary REST API.
 
@@ -334,7 +334,7 @@ This architecture means that if your company replaces its LLM in the future, you
 
 # 7. Do you still need local AI models?
 
-Yes, potentially. RAG requires more than a generation LLM.
+Potentially. RAG requires more than a generation LLM.
 
 However, embedding and reranking models are generally much smaller than generation LLMs and can often run on CPUs for modest workloads.
 
@@ -352,7 +352,7 @@ The embedding model converts document chunks and user questions into vectors.
 
 For an enterprise containing both English and Chinese documents, I would start by evaluating BGE-M3.
 
-Official resource: [BGE-M3 model repository](https://huggingface.co/BAAI/bge-m3?utm_source=chatgpt.com).
+Official resource: [BGE-M3 model repository](https://huggingface.co/BAAI/bge-m3).
 
 ## 7.2 Reranking model
 
@@ -364,13 +364,13 @@ The reranking model improves the relevance of retrieved documents before they ar
 | BGE-reranker-base | Relatively lightweight reranking |
 | Cross-encoder MiniLM | Lightweight English reranking |
 
-Official resource: [BGE-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3?utm_source=chatgpt.com).
+Official resource: [BGE-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3).
 
 ## 7.3 OCR model
 
 If the company has scanned contracts, invoices, engineering documents or historical paper records, OCR will be important.
 
-I would evaluate [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR?utm_source=chatgpt.com) and [Docling](https://github.com/docling-project/docling?utm_source=chatgpt.com).
+I would evaluate [PaddleOCR](https://github.com/PaddlePaddle/PaddleOCR) and [Docling](https://github.com/docling-project/docling).
 
 | AI component | Deployment location | GPU requirement |
 |---|---|---|

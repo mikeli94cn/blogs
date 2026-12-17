@@ -204,15 +204,15 @@ Considering your Java backend development background, I recommend the following 
 
 | Technology | Official resource |
 |---|---|
-| Spring AI | [Documentation](https://docs.spring.io/spring-ai/reference/?utm_source=chatgpt.com) |
-| LangChain4j | [Documentation](https://docs.langchain4j.dev/?utm_source=chatgpt.com) |
-| LlamaIndex | [Official website](https://www.llamaindex.ai/?utm_source=chatgpt.com) |
-| Haystack | [Official website](https://haystack.deepset.ai/?utm_source=chatgpt.com) |
-| Qdrant | [Documentation](https://qdrant.tech/documentation/?utm_source=chatgpt.com) |
-| OpenSearch | [Official website](https://opensearch.org/?utm_source=chatgpt.com) |
-| vLLM | [Documentation](https://docs.vllm.ai/?utm_source=chatgpt.com) |
-| Docling | [Official repository](https://github.com/docling-project/docling?utm_source=chatgpt.com) |
-| Langfuse | [Official website](https://langfuse.com/?utm_source=chatgpt.com) |
+| Spring AI | [Documentation](https://docs.spring.io/spring-ai/reference/) |
+| LangChain4j | [Documentation](https://docs.langchain4j.dev/) |
+| LlamaIndex | [Official website](https://www.llamaindex.ai/) |
+| Haystack | [Official website](https://haystack.deepset.ai/) |
+| Qdrant | [Documentation](https://qdrant.tech/documentation/) |
+| OpenSearch | [Official website](https://opensearch.org/) |
+| vLLM | [Documentation](https://docs.vllm.ai/) |
+| Docling | [Official repository](https://github.com/docling-project/docling) |
+| Langfuse | [Official website](https://langfuse.com/) |
 
 You do not need to deploy every component in the first release. PostgreSQL with pgvector and PostgreSQL full-text search can significantly simplify the initial architecture.
 
@@ -234,13 +234,13 @@ There are three mainstream implementation approaches.
 
 | Platform | Main advantage |
 |---|---|
-| [Dify](https://dify.ai/?utm_source=chatgpt.com) | Visual AI application and workflow development |
-| [RAGFlow](https://github.com/infiniflow/ragflow?utm_source=chatgpt.com) | Document parsing and knowledge retrieval |
-| [AnythingLLM](https://anythingllm.com/?utm_source=chatgpt.com) | Relatively simple knowledge workspace deployment |
-| [Open WebUI](https://github.com/open-webui/open-webui?utm_source=chatgpt.com) | Self-hosted AI conversation interface |
-| [Onyx](https://github.com/onyx-dot-app/onyx?utm_source=chatgpt.com) | Enterprise search and knowledge connectors |
-| [FastGPT](https://github.com/labring/FastGPT?utm_source=chatgpt.com) | Knowledge bases and AI workflows |
-| [MaxKB](https://github.com/1Panel-dev/MaxKB?utm_source=chatgpt.com) | Knowledge base and enterprise Q&A applications |
+| [Dify](https://dify.ai/) | Visual AI application and workflow development |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | Document parsing and knowledge retrieval |
+| [AnythingLLM](https://anythingllm.com/) | Relatively simple knowledge workspace deployment |
+| [Open WebUI](https://github.com/open-webui/open-webui) | Self-hosted AI conversation interface |
+| [Onyx](https://github.com/onyx-dot-app/onyx) | Enterprise search and knowledge connectors |
+| [FastGPT](https://github.com/labring/FastGPT) | Knowledge bases and AI workflows |
+| [MaxKB](https://github.com/1Panel-dev/MaxKB) | Knowledge base and enterprise Q&A applications |
 
 These are good starting points for understanding RAG and validating business requirements. Enterprise features, licensing and permission capabilities should be evaluated individually.
 
@@ -576,7 +576,7 @@ The second design risks exposing confidential information through generated answ
 
 A system prompt alone cannot provide reliable security. Security must be enforced at the application, retrieval, storage and infrastructure layers.
 
-You can reference the [OWASP GenAI Security Project](https://genai.owasp.org/?utm_source=chatgpt.com) when designing the security architecture.
+You can reference the [OWASP GenAI Security Project](https://genai.owasp.org/) when designing the security architecture.
 
 # 12. Hardware and deployment architecture
 
