@@ -4,17 +4,19 @@ Option 1: Remove Specific Files or Folders
 
 If you only need to remove a few specific files or directories that were already committed before you added them to .gitignore:
 
-1. Untrack the file or folder locally (the --cached flag keeps the file on your computer):bash
+1. Untrack the file or folder locally (the --cached flag keeps the file on your computer):
+```bash
 
 git rm --cached path/to/file.txt
-
+```
 # Or for an entire folder:
 
 git rm -r --cached path/to/folder/
 
 Use code with caution.
 
-2. Commit the removal:bash
+2. Commit the removal:
+```bash
 
 git commit -m "Remove ignored files from repository"
 
@@ -39,11 +41,12 @@ git ls-files -ci --exclude-standard
 ```
 
 2. Untrack all listed files (as recommended by users on Stack Overflow):
-    * macOS / Linux / Git Bash:bash
+    * macOS / Linux / Git Bash:
+```bash
 
 git ls-files -i -c --exclude-standard -z | xargs -0 --no-run-if-empty git rm --cached --
+```
 
-Use code with caution.
 
     * Windows PowerShell (shared on GitHub Gist):
 
