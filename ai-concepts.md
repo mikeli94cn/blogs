@@ -383,6 +383,23 @@ For a quick visual breakdown of how CUDA splits work between the CPU and GPU, wa
 I can walk you through the exact next steps.
 
 ---
+# ROCm
+
+AMD ROCm (Radeon Open Compute) is AMD’s open-source software platform for GPU-accelerated computing, serving as AMD’s direct answer to NVIDIA’s CUDA. It bundles the drivers, compilers, runtimes, profilers, and math libraries needed to run AI, machine learning, and high-performance computing (HPC) workloads on supported AMD hardware.
+
+## Core Architecture & Components
+
+* **HIP (Heterogeneous-compute Interface for Portability).** ROCm’s primary C++ runtime API and kernel programming language. Its syntax mirrors CUDA closely, and code written in HIP can compile natively for both AMD and NVIDIA GPUs.
+* **HIPIFY.** A translation tool that automatically converts existing CUDA C++ source code into portable HIP code, reducing the manual effort needed to migrate projects from NVIDIA to AMD.
+* **Domain libraries & AI frameworks.** ROCm provides low-level math, deep learning, and multi-GPU communication libraries (such as rocBLAS, MIOpen, and RCCL). On top of those, it integrates directly with major frameworks like PyTorch, TensorFlow, JAX, vLLM, and SGLang.
+* **Modular delivery & AI tooling.** Modern releases—through the ROCm 10 generation (such as ROCm 10.2)—use a modular build system called TheRock alongside ROCm. AI, which adds the ROCm CLI for setup/diagnostics and Hyperloom for automated, AI-assisted kernel and inference tuning. You can explore compatibility tables and setup guides in the AMD ROCm Documentation or browse the main AMD ROCm Software Portal.
+
+## Supported Hardware & Platforms
+
+* **Hardware.** Built primarily for AMD Instinct data center accelerators (such as the MI300 and MI350 series), while also supporting select AMD Radeon discrete GPUs (RDNA 3 and RDNA 4 architectures) and Ryzen AI processors/APUs.
+* **Operating systems.** Linux is the primary, full-featured target (supporting Ubuntu, RHEL, SLES, and Debian), while Windows is supported through a narrower HIP SDK subset for workstation and consumer GPU workloads.
+
+---
 # oneAPI
 
 oneAPI is an open, cross-architecture programming model and software ecosystem designed to run accelerated compute workloads across different processor types and hardware vendors—including CPUs, GPUs, FPGAs, and AI accelerators—using a single codebase.
@@ -535,18 +552,3 @@ Unlike commercial platforms such as CUDA (NVIDIA GPUs) or ROCm (AMD GPUs), or cr
 Whether you're interested in how its RISC-V SIMT extensions work under the hoodHow to run a quick test kernel using its simulator (SimX) or FPGA flowHow Vortex compares to other open-hardware approaches like RISC-V vector extensions or Tenstorrent
 
 ---
-# ROCm
-
-AMD ROCm (Radeon Open Compute) is AMD’s open-source software platform for GPU-accelerated computing, serving as AMD’s direct answer to NVIDIA’s CUDA. It bundles the drivers, compilers, runtimes, profilers, and math libraries needed to run AI, machine learning, and high-performance computing (HPC) workloads on supported AMD hardware.
-
-## Core Architecture & Components
-
-* **HIP (Heterogeneous-compute Interface for Portability).** ROCm’s primary C++ runtime API and kernel programming language. Its syntax mirrors CUDA closely, and code written in HIP can compile natively for both AMD and NVIDIA GPUs.
-* **HIPIFY.** A translation tool that automatically converts existing CUDA C++ source code into portable HIP code, reducing the manual effort needed to migrate projects from NVIDIA to AMD.
-* **Domain libraries & AI frameworks.** ROCm provides low-level math, deep learning, and multi-GPU communication libraries (such as rocBLAS, MIOpen, and RCCL). On top of those, it integrates directly with major frameworks like PyTorch, TensorFlow, JAX, vLLM, and SGLang.
-* **Modular delivery & AI tooling.** Modern releases—through the ROCm 10 generation (such as ROCm 10.2)—use a modular build system called TheRock alongside ROCm. AI, which adds the ROCm CLI for setup/diagnostics and Hyperloom for automated, AI-assisted kernel and inference tuning. You can explore compatibility tables and setup guides in the AMD ROCm Documentation or browse the main AMD ROCm Software Portal.
-
-## Supported Hardware & Platforms
-
-* **Hardware.** Built primarily for AMD Instinct data center accelerators (such as the MI300 and MI350 series), while also supporting select AMD Radeon discrete GPUs (RDNA 3 and RDNA 4 architectures) and Ryzen AI processors/APUs.
-* **Operating systems.** Linux is the primary, full-featured target (supporting Ubuntu, RHEL, SLES, and Debian), while Windows is supported through a narrower HIP SDK subset for workstation and consumer GPU workloads.
