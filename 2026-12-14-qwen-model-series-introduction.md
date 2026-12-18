@@ -80,34 +80,12 @@ To make a fair comparison, it helps to contrast the flagship open-weight release
 
 | Model Family & Flagship | Total / Active Params | Context Window | Modalities | Weight License | API Price (In / Out per 1M) |
 | --- | --- | --- | --- | --- | --- |
-| Qwen (Qwen3.8-2.4T / Qwen4-35B-A3B) | 2.4T / 95B (flagship) | | | | |
-| 35B / 3B (+20B N-gram) | 1M | Native Text, Vision, Audio, Video | Apache 2.0 (35B/27B) | | |
-| Custom (2.4T) | $2.00 / $6.00 (3.8 Max) | | | | |
-
-## ~$0.15 / $0.55 (4-35B)
-
-| DeepSeek (V4 Pro / V4.1 Flash) | 1.6T / 49B (Pro) | |
-| --- | --- | --- |
-| 552B / 8–16B (Flash) | 1M (384K out) | Text (Pro) |
-| Text + Vision (4.1 Flash) | MIT (Fully permissive) | $0.66 / $1.98 (Pro off-peak) |
-
-## $0.15 / $0.60 (Flash off-peak)
-
-| MiniMax (M4 / M3.1 Flash) | 2.74T / 66B (M4) | | | |
-| --- | --- | --- | --- | --- |
-| 428B / 23B (M3.1 Flash) | 1M | Native Multimodal (Text + Vision) | Open-Weight (M4 weights rolling out / Community) | ~$1.74 blended (M4) |
-
-## $0.15 / $0.60 (M3.1 Flash)
-
+| Qwen (Qwen3.8-2.4T / Qwen4-35B-A3B) | 2.4T / 95B (flagship); 35B / 3B (+20B N-gram) | 1M | Native Text, Vision, Audio, Video | Custom (2.4T); Apache 2.0 (35B/27B) | $2.00 / $6.00 (3.8 Max); ~$0.15 / $0.55 (4-35B) |
+| DeepSeek (V4 Pro / V4.1 Flash) | 1.6T / 49B (Pro); 552B / 8–16B (Flash) | 1M (384K out) | Text (Pro); Text + Vision (4.1 Flash) | MIT (Fully permissive) | $0.66 / $1.98 (Pro off-peak); $0.15 / $0.60 (Flash off-peak) |
+| MiniMax (M4 / M3.1 Flash) | 2.74T / 66B (M4); 428B / 23B (M3.1 Flash) | 1M | Native Multimodal (Text + Vision) | Open-Weight (M4 weights rolling out / Community) | ~$1.74 blended (M4); $0.15 / $0.60 (M3.1 Flash) |
 | Kimi (K3 / K3.1 Pro) | 2.8T / 104B | 1M (up to 1M out) | Native Vision + Video (via API) | Kimi K3.1 Pro License (Commercial restrictions) | $2.00 / $10.00 |
-| --- | --- | --- | --- | --- | --- |
-| GLM (GLM-5.3 / 5.3-Flash) | 753B / 40B (5.3) | | | | |
-| 320B / 18B (Flash) | 1M (128K out) | Text (5.3) | | | |
-| Text + Vision (Flash) | GLM-5.3 License ($10B rev cap) / MIT (Flash) | $1.40 / $4.40 (5.3) | | | |
-
-## $0.15 / $0.50 (Flash)
-
-Mistral AI (Mistral Large 4 "Le Chonk")	1.05T / 49–52B	1M	Native Multimodal (1.6B Vision encoder)	Mistral Ecosystem License (No competing MaaS)	$0.70 / $2.10
+| GLM (GLM-5.3 / 5.3-Flash) | 753B / 40B (5.3); 320B / 18B (Flash) | 1M (128K out) | Text (5.3); Text + Vision (Flash) | GLM-5.3 License ($10B rev cap) / MIT (Flash) | $1.40 / $4.40 (5.3); $0.15 / $0.50 (Flash) |
+| Mistral AI (Mistral Large 4 "Le Chonk") | 1.05T / 49–52B | 1M | Native Multimodal (1.6B Vision encoder) | Mistral Ecosystem License (No competing MaaS) | $0.70 / $2.10 |
 
 ### 2. Where Each Competitor Beats Qwen (and Where Qwen Wins)
 
