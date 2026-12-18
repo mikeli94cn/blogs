@@ -22,11 +22,10 @@ Use code with caution.
 
 3. Push to GitHub:
 
-bash
+```bash
 
 git push origin main
-
-Use code with caution.
+```
 
 Option 2: Remove All .gitignore Files at Once
 
@@ -34,11 +33,10 @@ If you have many tracked files that match your .gitignore rules, you can untrack
 
 1. Check which files will be removed (dry run):
 
-bash
+```bash
 
 git ls-files -ci --exclude-standard
-
-Use code with caution.
+```
 
 2. Untrack all listed files (as recommended by users on Stack Overflow):
     * macOS / Linux / Git Bash:bash
@@ -49,21 +47,19 @@ Use code with caution.
 
     * Windows PowerShell (shared on GitHub Gist):
 
-powershell
+```powershell
 
 git ls-files -ci --exclude-standard | ForEach-Object { git rm --cached $_ }
-
-Use code with caution.
+```
 
 3. Commit and push the changes:
 
-bash
+```bash
 
 git commit -m "Stop tracking files listed in .gitignore"
 
 git push origin main
-
-Use code with caution.
+```
 
 Note on sensitive data: These steps remove the files from the current version of your repository, but they will still exist in your older commit history. If you accidentally pushed passwords, API keys, or .env files, you should revoke/rotate those credentials immediately and scrub your commit history using a tool like git-filter-repo or BFG Repo-Cleaner.
 
