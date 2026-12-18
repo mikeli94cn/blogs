@@ -25,7 +25,7 @@ For a clear visual breakdown of how GPUs render 3D graphics and handle parallel 
 
 ---
 
-## TPU
+# TPU
 
 A TPU (Tensor Processing Unit) is a custom-built microchip developed by Google specifically to accelerate artificial intelligence and machine learning workloads. Unlike CPUs or GPUs, a TPU is an Application-Specific Integrated Circuit (ASIC) designed from the ground up to perform the massive matrix and tensor multiplications that power neural networks.
 
@@ -54,7 +54,7 @@ For a visual explanation of how a TPU's systolic array streams data to bypass me
 
 ---
 
-## NPU
+# NPU
 
 An NPU (Neural Processing Unit) is a specialized microchip built directly into consumer devices like smartphones and laptops to run artificial intelligence tasks locally with very little power. While GPUs and TPUs handle heavy AI training in data centers, an NPU is optimized for AI inference—running already-trained AI models directly on your device without draining the battery.
 
@@ -85,7 +85,7 @@ For a visual walkthrough of how NPUs handle background AI tasks with minimal pow
 
 ---
 
-## DPU
+# DPU
 
 A DPU (Data Processing Unit) is a specialized, programmable processor designed to move, secure, and manage massive amounts of data inside servers and data centers**.** While CPUs run applications and GPUs/TPUs crunch AI math, a DPU offloads heavy infrastructure tasks—like networking, storage routing, and encryption—so the main CPU isn't bogged down.
 
@@ -122,7 +122,7 @@ I can break down whichever direction interests you most.
 
 ---
 
-## XPU
+# XPU
 
 An XPU is not a single type of chip, but an umbrella term where "X" acts like an algebraic variable standing for any specialized processing unit—such as a CPU, GPU, TPU, NPU, or DPU. Depending on the context, the tech industry uses "XPU" in two distinct ways:
 
@@ -149,7 +149,7 @@ I can break down whichever angle fits what you're researching.
 
 ---
 
-## AI accelerator
+# AI accelerator
 
 An AI accelerator is any specialized computer hardware designed specifically to speed up artificial intelligence and machine learning workloads—such as training neural networks and running real-time AI inference—far faster and more efficiently than a standard CPU.
 
@@ -190,7 +190,7 @@ I can tailor a deeper breakdown to your specific area of interest.
 
 ---
 
-## FPGA
+# FPGA
 
 An FPGA (Field-Programmable Gate Array) is a reconfigurable microchip whose physical internal circuitry can be rewired by engineers after manufacturing. Unlike standard CPUs or GPUs that run software instructions on fixed hardware, an FPGA lets you reshape the actual digital logic gates on the silicon to become almost any custom circuit you need.
 
@@ -230,7 +230,7 @@ I can tailor the next explanation to what you're looking into.
 
 ---
 
-## ASIC
+# ASIC
 
 An ASIC (Application-Specific Integrated Circuit) is a custom-designed microchip built to perform one specific task or narrow set of functions rather than general-purpose computing. Unlike a CPU or GPU that executes general software, or an FPGA that can be rewired after manufacturing, an ASIC's physical transistors are permanently etched at the factory for maximum speed, tiny size, and ultra-low power consumption.
 
@@ -269,7 +269,7 @@ I can dive into whichever topic interests you next.
 
 ---
 
-## PYTORCH
+# PyTorch
 
 PyTorch is an open-source deep learning framework used to build, train, and deploy artificial intelligence models in Python. Originally created by Meta AI and now governed by the Linux Foundation, it acts as the bridge between human-written Python code and high-speed AI hardware like GPUs, TPUs, and NPUs.
 
@@ -300,6 +300,8 @@ I can tailor the next steps to whatever you are working on.
 
 ---
 
+# TensorFlow
+
 TensorFlow is an open-source machine learning and deep learning framework developed by Google (initially released in 2015) that lets developers build, train, and deploy AI models across CPUs, GPUs, TPUs, and edge devices.
 
 Its name comes from how data moves through it: tensors (multi-dimensional arrays of numbers) flow through a graph of mathematical operations.
@@ -319,6 +321,7 @@ For official tutorials and documentation, see TensorFlow.
 I can tailor the next steps to what you're working on.
 
 ---
+# JAX
 
 JAX is an open-source Python library developed by Google for high-performance numerical computing and large-scale machine learning. Rather than acting as an all-in-one deep learning framework like PyTorch or TensorFlow, JAX functions like "NumPy on steroids"—allowing you to write standard Python and NumPy-style math and automatically compile it to run at massive scale on GPUs and TPUs.
 
@@ -359,7 +362,7 @@ I can tailor the next breakdown to whatever you want to focus on.
 
 ---
 
-## Cuda
+# Cuda
 
 CUDA (Compute Unified Device Architecture) is a parallel computing platform and programming model created by NVIDIA that enables software to use NVIDIA graphics processing units (GPUs) for general-purpose processing.
 
@@ -380,6 +383,7 @@ For a quick visual breakdown of how CUDA splits work between the CPU and GPU, wa
 I can walk you through the exact next steps.
 
 ---
+# oneAPI
 
 oneAPI is an open, cross-architecture programming model and software ecosystem designed to run accelerated compute workloads across different processor types and hardware vendors—including CPUs, GPUs, FPGAs, and AI accelerators—using a single codebase.
 
@@ -399,6 +403,7 @@ As AI and high-performance computing mix CPUs, GPUs, and specialized accelerator
 (Note: In telecom and mobile networks, "OneAPI" also refers to an older GSMA/OMA set of standardized web APIs for things like SMS, location, and billing—a completely separate concept from compute acceleration.)
 
 ---
+# OpenCL
 
 OpenCL (Open Computing Language) is an open, royalty-free standard for writing parallel programs that run across different types of hardware—including CPUs, GPUs, DSPs, and FPGAs—from multiple vendors.
 
@@ -430,6 +435,7 @@ Because you've been exploring the major compute stacks, here is how they fit tog
 * **Less focus on modern AI.** Unlike CUDA, ROCm, and oneAPI, OpenCL lacks a massive, actively maintained suite of high-level deep learning libraries, so frameworks like PyTorch rarely target it directly.
 
 ---
+# SYCL
 
 SYCL (pronounced "sickle") is an open, royalty-free, cross-platform C++ programming model maintained by the Khronos Group for writing parallel code across heterogeneous processors—such as CPUs, GPUs, and FPGAs—from multiple vendors.
 
@@ -455,6 +461,7 @@ Because SYCL is an open specification rather than a single tool, different compi
 * **Versus CUDA and ROCm:** CUDA and ROCm are vendor-specific ecosystems. SYCL aims to give developers a single C++ codebase that approaches native CUDA or HIP performance across any vendor's silicon. You can explore the official specification and ecosystem resources on the Khronos SYCL Overview or read Intel's What is SYCL? Guide for hands-on examples.
 
 ---
+# Vulkan
 
 Vulkan is a low-overhead, cross-platform 3D graphics and parallel compute API (Application Programming Interface) created and maintained by the Khronos Group.
 
@@ -476,6 +483,7 @@ Introduced in 2016 (built on foundations from AMD's Mantle API), Vulkan is the m
 A quick wrap-up comparing all five (CUDA, ROCm, oneAPI, OpenCL, and Vulkan) by use case and hardwareHow Vulkan compute works in practice for local AI/LLM inference vs. CUDA or ROCmWhere to start if you're looking at 3D graphics/game development vs. GPU compute
 
 ---
+# Tenstorrent
 
 Tenstorrent is an AI hardware and open-source software company—led by CEO Jim Keller—that builds AI accelerators, RISC-V processors, and scalable compute systems designed as an open alternative to proprietary GPU ecosystems like NVIDIA.
 
@@ -503,6 +511,7 @@ Tenstorrent publishes much of its software stack openly on GitHub (via the Tenst
 I can share more specific details on how it stacks up for that use case.
 
 ---
+# Vortex
 
 Vortex is a full-stack, open-source GPU and general-purpose GPU (GPGPU) platform built by extending the open RISC-V instruction set for parallel compute, AI, and 3D graphics.
 
@@ -526,6 +535,7 @@ Unlike commercial platforms such as CUDA (NVIDIA GPUs) or ROCm (AMD GPUs), or cr
 Whether you're interested in how its RISC-V SIMT extensions work under the hoodHow to run a quick test kernel using its simulator (SimX) or FPGA flowHow Vortex compares to other open-hardware approaches like RISC-V vector extensions or Tenstorrent
 
 ---
+# ROCm
 
 AMD ROCm (Radeon Open Compute) is AMD’s open-source software platform for GPU-accelerated computing, serving as AMD’s direct answer to NVIDIA’s CUDA. It bundles the drivers, compilers, runtimes, profilers, and math libraries needed to run AI, machine learning, and high-performance computing (HPC) workloads on supported AMD hardware.
 
