@@ -53,19 +53,17 @@ ssh-add $env:USERPROFILE\.ssh\id_ed25519
 
 3. Verify the Setup
 
-1. Check that the remote uses SSH (not HTTPS):bash
-
+1. Check that the remote uses SSH (not HTTPS):
+```bash
 git remote -v
-
-Use code with caution.
+```
 
 It should look like git@github.com:user/repo.git. If it starts with https://, switch it using git remote set-url origin git@github.com:user/repo.git.
 
-### 2. Test the connection without prompts:bash
-
+### 2. Test the connection without prompts:
+```bash
 ssh -T git@github.com
-
-Use code with caution.
+```
 
 3. Launch your coding agent from that exact terminal so it inherits the active SSH_AUTH_SOCK environment variable.
 
